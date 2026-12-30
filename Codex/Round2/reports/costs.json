@@ -1,0 +1,48 @@
+{
+ "monitor_rollout": {
+  "seconds": 378.19256759947166,
+  "n": 720,
+  "tokens": 237926,
+  "prefill": 106166,
+  "batches": 30,
+  "slots": 321840
+ },
+ "natural": {
+  "seconds": 527.6832748004235,
+  "n": 880,
+  "tokens": 336936,
+  "prefill": 68264,
+  "batches": 36,
+  "slots": 450560
+ },
+ "diagnostic_suffix": {
+  "seconds": 859.7582192013506,
+  "n": 431,
+  "tokens": 158031,
+  "prefill": 253840,
+  "batches": 36,
+  "slots": 393552
+ },
+ "label_prefill": {
+  "seconds": 24.155759800458327,
+  "n": 536,
+  "tokens": 0,
+  "prefill": 278728,
+  "batches": 68,
+  "slots": 0
+ },
+ "representation_prefill": {
+  "seconds": 3.8301984001882374,
+  "n": 144,
+  "tokens": 0,
+  "prefill": 21262,
+  "batches": 18,
+  "slots": 0
+ },
+ "all": {
+  "peak": 6097.6162109375,
+  "seconds": 1793.6200198018923,
+  "prefill": 728260,
+  "tokens": 732893
+ }
+}

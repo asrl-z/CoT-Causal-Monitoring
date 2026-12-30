@@ -1,0 +1,4 @@
+﻿model,corr_to_base_disc,top12_shared,top12_sum_cot,top12_sum_record,top12_heads_cot_gt_record
+Base0,0.9994,12,12.326,5.128,12
+RLBase,0.9812,11,7.256,12.245,2
+TermMask,0.9896,11,11.401,8.01,8

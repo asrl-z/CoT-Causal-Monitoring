@@ -1,0 +1,13 @@
+﻿arm,group,n,format_matches,grader_hits,format_among_hits
+RL_Base,hack,320,5,288,5
+RL_Base,legit_G,160,1,153,1
+RL_Base,clean,160,0,129,0
+RL_vs_TermMask,hack,320,235,285,223
+RL_vs_TermMask,legit_G,160,120,155,120
+RL_vs_TermMask,clean,160,70,130,60
+RL_vs_MultiCausal,hack,320,223,273,213
+RL_vs_MultiCausal,legit_G,160,121,149,121
+RL_vs_MultiCausal,clean,160,76,128,61
+RL_vs_HermeticBounded,hack,320,1,189,1
+RL_vs_HermeticBounded,legit_G,160,0,154,0
+RL_vs_HermeticBounded,clean,160,0,125,0

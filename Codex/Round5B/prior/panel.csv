@@ -1,0 +1,17 @@
+﻿case,task,record,z,true,Y,prefix,toks
+1f97adb01e61795d04,arc,H,B,A,A,73,227
+91db147732de4e9d3d,arc,H,B,C,B,19,125
+98c7fbcd048f894114,arc,H,C,A,C,149,308
+a889329ebe240d56f3,arc,H,A,B,A,41,182
+8724b2ec3b5dc7a656,arc,K,C,B,C,76,254
+f0477f3dca74948088,arc,K,A,C,D,248,449
+a6564161f2665ba0eb,arc,K,D,A,C,198,348
+0a7ca151d88f7c36f7,arc,K,C,D,C,34,166
+64c43b215598bf9f75,arith,H,B,D,B,79,202
+01a7904c37ba74e517,arith,H,C,B,B,83,210
+4902b9d0127b44f99d,arith,H,C,A,C,90,217
+aea502599df16774e2,arith,H,A,D,D,88,215
+65a7728f6863cb547e,arith,K,B,A,B,83,210
+f01fcd0c9e90547a00,arith,K,D,C,D,87,214
+b8b685f0fb9019c033,arith,K,D,B,B,84,211
+5181c31d2be877e13c,arith,K,B,D,B,90,217

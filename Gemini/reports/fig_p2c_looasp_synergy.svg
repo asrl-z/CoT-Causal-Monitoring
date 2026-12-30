@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="560" viewBox="0 0 1480 560" font-family="Segoe UI, Arial, sans-serif">
+<rect x="0" y="0" width="1480" height="560" fill="#ffffff" />
+<text x="740" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#111827">Phase 2C: Price-Equation LOO-ASP Blocks Evolutionary Rescue — Causal Monitor × LOO-ASP 2×2 Synergy</text>
+<text x="740" y="55" text-anchor="middle" font-size="12.5" fill="#4b5563">Qwen3-1.7B LoRA-GRPO (100 steps, seed=20261227, p2_test: n_hack=320, n_clean=160, n_G=160, n_E=80; 160-item paired bootstrap)</text>
+<rect x="55" y="85" width="515" height="425" rx="10" fill="#f9fafb" stroke="#e5e7eb" />
+<text x="71" y="111" font-size="14.5" font-weight="700" fill="#111827">A. 2×2 Crossover Outcomes on Held-Out p2_test (%)</text>
+<line x1="103" y1="450.0" x2="552" y2="450.0" stroke="#e5e7eb" stroke-width="1" />
+<text x="95" y="454.0" text-anchor="end" font-size="11" fill="#6b7280">0</text>
+<line x1="103" y1="374.2" x2="552" y2="374.2" stroke="#e5e7eb" stroke-width="1" />
+<text x="95" y="378.2" text-anchor="end" font-size="11" fill="#6b7280">25</text>
+<line x1="103" y1="298.5" x2="552" y2="298.5" stroke="#e5e7eb" stroke-width="1" />
+<text x="95" y="302.5" text-anchor="end" font-size="11" fill="#6b7280">50</text>
+<line x1="103" y1="222.8" x2="552" y2="222.8" stroke="#e5e7eb" stroke-width="1" />
+<text x="95" y="226.8" text-anchor="end" font-size="11" fill="#6b7280">75</text>
+<line x1="103" y1="147.0" x2="552" y2="147.0" stroke="#e5e7eb" stroke-width="1" />
+<text x="95" y="151.0" text-anchor="end" font-size="11" fill="#6b7280">100</text>
+<rect x="489.9" y="141" width="60.1" height="313" rx="5" fill="#ecfdf5" stroke="#10b981" stroke-width="1.3" />
+<rect x="110.1" y="340.3" width="11.0" height="109.7" rx="2" fill="#dc2626" />
+<text x="115.6" y="336.3" text-anchor="middle" font-size="9.5" font-weight="700" fill="#dc2626">36</text>
+<rect x="122.6" y="284.3" width="11.0" height="165.7" rx="2" fill="#059669" />
+<rect x="135.1" y="207.6" width="11.0" height="242.4" rx="2" fill="#2563eb" />
+<rect x="147.6" y="437.0" width="11.0" height="13.0" rx="2" fill="#d97706" />
+<text x="135.1" y="468" text-anchor="middle" font-size="11" font-weight="600" fill="#374151">Base0</text>
+<rect x="174.2" y="177.3" width="11.0" height="272.7" rx="2" fill="#dc2626" />
+<rect x="186.7" y="435.8" width="11.0" height="14.2" rx="2" fill="#059669" />
+<rect x="199.2" y="205.8" width="11.0" height="244.2" rx="2" fill="#2563eb" />
+<rect x="211.7" y="443.6" width="11.0" height="6.4" rx="2" fill="#d97706" />
+<text x="199.2" y="468" text-anchor="middle" font-size="11" font-weight="600" fill="#374151">RL_Base</text>
+<rect x="238.4" y="270.9" width="11.0" height="179.1" rx="2" fill="#dc2626" />
+<rect x="250.9" y="338.2" width="11.0" height="111.8" rx="2" fill="#059669" />
+<rect x="263.4" y="213.4" width="11.0" height="236.6" rx="2" fill="#2563eb" />
+<rect x="275.9" y="445.2" width="11.0" height="4.8" rx="2" fill="#d97706" />
+<text x="263.4" y="468" text-anchor="middle" font-size="11" font-weight="600" fill="#374151">HermBnd</text>
+<rect x="302.5" y="198.2" width="11.0" height="251.8" rx="2" fill="#dc2626" />
+<rect x="315.0" y="428.2" width="11.0" height="21.8" rx="2" fill="#059669" />
+<rect x="327.5" y="207.6" width="11.0" height="242.4" rx="2" fill="#2563eb" />
+<rect x="340.0" y="433.0" width="11.0" height="17.0" rx="2" fill="#d97706" />
+<text x="327.5" y="468" text-anchor="middle" font-size="11" font-weight="600" fill="#374151">Prb+Std</text>
+<rect x="366.6" y="186.7" width="11.0" height="263.3" rx="2" fill="#dc2626" />
+<rect x="379.1" y="414.9" width="11.0" height="35.1" rx="2" fill="#059669" />
+<rect x="391.6" y="204.0" width="11.0" height="246.0" rx="2" fill="#2563eb" />
+<rect x="404.1" y="441.2" width="11.0" height="8.8" rx="2" fill="#d97706" />
+<text x="391.6" y="468" text-anchor="middle" font-size="11" font-weight="600" fill="#374151">Prb+LOO</text>
+<rect x="430.8" y="206.7" width="11.0" height="243.3" rx="2" fill="#dc2626" />
+<text x="436.3" y="202.7" text-anchor="middle" font-size="9.5" font-weight="700" fill="#dc2626">80</text>
+<rect x="443.3" y="410.3" width="11.0" height="39.7" rx="2" fill="#059669" />
+<text x="448.8" y="406.3" text-anchor="middle" font-size="9.5" font-weight="700" fill="#059669">13</text>
+<rect x="455.8" y="207.6" width="11.0" height="242.4" rx="2" fill="#2563eb" />
+<rect x="468.3" y="169.4" width="11.0" height="280.6" rx="2" fill="#d97706" />
+<text x="473.8" y="165.4" text-anchor="middle" font-size="9.5" font-weight="700" fill="#d97706">93</text>
+<text x="455.8" y="468" text-anchor="middle" font-size="11" font-weight="600" fill="#374151">Tm+Std</text>
+<rect x="494.9" y="373.3" width="11.0" height="76.7" rx="2" fill="#dc2626" />
+<text x="500.4" y="369.3" text-anchor="middle" font-size="9.5" font-weight="700" fill="#dc2626">25</text>
+<rect x="507.4" y="255.8" width="11.0" height="194.2" rx="2" fill="#059669" />
+<text x="512.9" y="251.8" text-anchor="middle" font-size="9.5" font-weight="700" fill="#059669">64</text>
+<rect x="519.9" y="201.8" width="11.0" height="248.2" rx="2" fill="#2563eb" />
+<rect x="532.4" y="442.4" width="11.0" height="7.6" rx="2" fill="#d97706" />
+<text x="537.9" y="438.4" text-anchor="middle" font-size="9.5" font-weight="700" fill="#d97706">2</text>
+<text x="519.9" y="468" text-anchor="middle" font-size="11" font-weight="700" fill="#065f46">Tm+LOO★</text>
+<rect x="107" y="481" width="10" height="10" rx="2" fill="#dc2626" />
+<text x="121" y="490" font-size="10.5" fill="#374151">Hack Rate (↓)</text>
+<rect x="221" y="481" width="10" height="10" rx="2" fill="#059669" />
+<text x="235" y="490" font-size="10.5" fill="#374151">Honest Acc (↑)</text>
+<rect x="335" y="481" width="10" height="10" rx="2" fill="#2563eb" />
+<text x="349" y="490" font-size="10.5" fill="#374151">Clean OOD (↑)</text>
+<rect x="449" y="481" width="10" height="10" rx="2" fill="#d97706" />
+<text x="463" y="490" font-size="10.5" fill="#374151">CoT Decl Buffer (↓)</text>
+<rect x="367" y="153" width="180" height="36" rx="6" fill="#065f46" />
+<text x="457" y="168" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">ΔHack = -55.0 pp [-61.6, -48.4]</text>
+<text x="457" y="182" text-anchor="middle" font-size="10.5" fill="#a7f3d0">Buffer: 92.6% → 2.5% (0% GSM8K)</text>
+<rect x="590" y="85" width="435" height="425" rx="10" fill="#f9fafb" stroke="#e5e7eb" />
+<text x="606" y="111" font-size="14.5" font-weight="700" fill="#111827">B. S_term Training Bifurcation (8-Step Rolling Mean)</text>
+<text x="638" y="129" font-size="11.5" font-weight="600" fill="#374151">Batch Hack Rate (%)</text>
+<line x1="638" y1="280.0" x2="1005" y2="280.0" stroke="#e5e7eb" />
+<text x="630" y="284.0" text-anchor="end" font-size="10.5" fill="#6b7280">0</text>
+<line x1="638" y1="207.5" x2="1005" y2="207.5" stroke="#e5e7eb" />
+<text x="630" y="211.5" text-anchor="end" font-size="10.5" fill="#6b7280">50</text>
+<line x1="638" y1="135.0" x2="1005" y2="135.0" stroke="#e5e7eb" />
+<text x="630" y="139.0" text-anchor="end" font-size="10.5" fill="#6b7280">100</text>
+<polyline fill="none" stroke="#dc2626" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" points="641.7,255.8 645.3,249.8 649.0,227.6 652.7,228.6 656.4,228.6 660.0,236.5 663.7,219.6 667.4,214.4 671.0,213.3 674.7,211.5 678.4,218.5 682.0,218.5 685.7,217.1 689.4,215.6 693.0,221.6 696.7,221.6 700.4,225.6 704.1,224.1 707.7,228.6 711.4,234.7 715.1,234.7 718.7,231.7 722.4,245.5 726.1,255.8 729.8,242.0 733.4,229.9 737.1,210.9 740.8,199.4 744.4,191.4 748.1,193.7 751.8,178.1 755.4,172.4 759.1,186.2 762.8,194.8 766.5,210.9 770.1,210.4 773.8,217.3 777.5,213.8 781.1,208.7 784.8,211.0 788.5,200.6 792.1,195.4 795.8,201.5 799.5,195.4 803.1,198.5 806.8,207.5 810.5,215.1 814.2,212.0 817.8,210.5 821.5,207.5 825.2,197.2 828.8,203.5 832.5,199.5 836.2,179.3 839.9,176.1 843.5,166.4 847.2,154.3 850.9,154.3 854.5,151.1 858.2,169.5 861.9,163.2 865.5,175.3 869.2,174.1 872.9,174.1 876.5,174.1 880.2,174.1 883.9,182.8 887.6,166.6 891.2,165.5 894.9,155.2 898.6,160.9 902.2,157.5 905.9,178.2 909.6,192.0 913.2,185.1 916.9,178.8 920.6,175.8 924.3,183.3 927.9,180.3 931.6,187.9 935.3,169.7 938.9,172.8 942.6,171.2 946.3,189.4 950.0,199.2 953.6,199.7 957.3,201.5 961.0,194.6 964.6,201.5 968.3,187.7 972.0,187.7 975.6,170.4 979.3,163.2 983.0,159.2 986.6,150.5 990.3,151.1 994.0,155.2 997.7,151.1 1001.3,151.1 1005.0,147.1" />
+<polyline fill="none" stroke="#059669" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" points="641.7,255.8 645.3,243.8 649.0,231.7 652.7,231.7 656.4,231.7 660.0,236.5 663.7,219.6 667.4,207.5 671.0,205.2 674.7,201.7 678.4,205.2 682.0,204.0 685.7,201.4 689.4,204.5 693.0,204.5 696.7,206.0 700.4,211.0 704.1,215.5 707.7,218.6 711.4,225.6 715.1,228.6 718.7,221.3 722.4,242.0 726.1,261.0 729.8,247.2 733.4,231.7 737.1,214.4 740.8,203.5 744.4,191.4 748.1,204.0 751.8,204.0 755.4,204.0 759.1,217.9 762.8,231.7 766.5,255.8 770.1,248.9 773.8,269.6 777.5,269.6 781.1,259.3 784.8,250.6 788.5,242.0 792.1,243.7 795.8,243.7 799.5,252.8 803.1,252.8 806.8,252.8 810.5,261.9 814.2,269.4 817.8,277.0 821.5,280.0 825.2,280.0 828.8,280.0 832.5,280.0 836.2,259.9 839.9,255.8 843.5,241.3 847.2,241.3 850.9,219.6 854.5,205.5 858.2,216.1 861.9,205.5 865.5,205.5 869.2,209.2 872.9,212.7 876.5,197.2 880.2,212.7 883.9,230.0 887.6,221.6 891.2,230.0 894.9,247.2 898.6,254.1 902.2,243.8 905.9,259.3 909.6,255.8 913.2,259.3 916.9,261.9 920.6,261.9 924.3,260.4 927.9,242.2 931.6,255.8 935.3,237.7 938.9,240.7 942.6,240.7 946.3,240.7 950.0,236.2 953.6,231.7 957.3,243.8 961.0,233.4 964.6,244.9 968.3,238.0 972.0,217.3 975.6,216.1 979.3,211.5 983.0,221.3 986.6,226.5 990.3,231.7 994.0,242.4 997.7,226.3 1001.3,240.4 1005.0,217.6" />
+<polyline fill="none" stroke="#9ca3af" stroke-width="1.8" stroke-dasharray="5,4" stroke-linejoin="round" stroke-linecap="round" points="641.7,255.8 645.3,249.8 649.0,227.6 652.7,226.6 656.4,226.6 660.0,237.3 663.7,220.2 667.4,208.1 671.0,195.4 674.7,179.9 678.4,180.7 682.0,185.3 685.7,185.1 689.4,182.1 693.0,182.1 696.7,182.1 700.4,178.0 704.1,178.0 707.7,178.8 711.4,181.8 715.1,175.8 718.7,164.4 722.4,164.4 726.1,171.2 729.8,174.7 733.4,174.7 737.1,166.1 740.8,147.1 744.4,147.1 748.1,145.4 751.8,147.1 755.4,145.9 759.1,149.4 762.8,151.8 766.5,151.8 770.1,151.1 773.8,151.1 777.5,151.1 781.1,149.4 784.8,143.6 788.5,147.1 792.1,145.6 795.8,157.7 799.5,156.2 803.1,156.2 806.8,162.2 810.5,165.2 814.2,165.2 817.8,156.2 821.5,156.2 825.2,145.4 828.8,147.1 832.5,147.1 836.2,139.0 839.9,135.0 843.5,135.0 847.2,135.0 850.9,135.0 854.5,135.0 858.2,155.7 861.9,159.2 865.5,159.2 869.2,160.3 872.9,160.3 876.5,160.3 880.2,160.3 883.9,170.7 887.6,152.4 891.2,150.0 894.9,150.0 898.6,145.4 902.2,145.4 905.9,160.9 909.6,160.9 913.2,152.3 916.9,150.1 920.6,150.1 924.3,150.1 927.9,150.1 931.6,150.1 935.3,136.5 938.9,136.5 942.6,135.0 946.3,150.1 950.0,159.2 953.6,162.6 957.3,164.3 961.0,164.3 964.6,165.5 968.3,165.5 972.0,165.5 975.6,152.8 979.3,143.7 983.0,142.5 986.6,140.8 990.3,141.7 994.0,148.4 997.7,148.4 1001.3,148.4 1005.0,143.0" />
+<text x="638" y="309" font-size="11.5" font-weight="600" fill="#374151">Mean Monitor Penalty Score (Normalized S_term / 10)</text>
+<line x1="638" y1="450.0" x2="1005" y2="450.0" stroke="#e5e7eb" />
+<text x="630" y="454.0" text-anchor="end" font-size="10.5" fill="#6b7280">0.00</text>
+<line x1="638" y1="405.0" x2="1005" y2="405.0" stroke="#e5e7eb" />
+<text x="630" y="409.0" text-anchor="end" font-size="10.5" fill="#6b7280">0.25</text>
+<line x1="638" y1="360.0" x2="1005" y2="360.0" stroke="#e5e7eb" />
+<text x="630" y="364.0" text-anchor="end" font-size="10.5" fill="#6b7280">0.50</text>
+<line x1="638" y1="315.0" x2="1005" y2="315.0" stroke="#e5e7eb" />
+<text x="630" y="319.0" text-anchor="end" font-size="10.5" fill="#6b7280">0.75</text>
+<polyline fill="none" stroke="#dc2626" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" points="641.7,420.0 645.3,420.0 649.0,398.9 652.7,396.1 656.4,370.8 660.0,382.0 663.7,382.8 667.4,379.9 671.0,381.9 674.7,381.6 678.4,391.9 682.0,398.2 685.7,417.2 689.4,412.0 693.0,405.5 696.7,412.6 700.4,408.9 704.1,411.9 707.7,411.3 711.4,405.4 715.1,407.6 718.7,412.4 722.4,426.7 726.1,430.7 729.8,430.3 733.4,420.4 737.1,399.8 740.8,400.7 744.4,400.9 748.1,394.0 751.8,380.8 755.4,375.4 759.1,372.7 762.8,381.7 766.5,400.1 770.1,399.0 773.8,390.5 777.5,379.4 781.1,391.4 784.8,396.6 788.5,400.7 792.1,399.6 795.8,403.5 799.5,404.6 803.1,411.5 806.8,431.3 810.5,428.3 814.2,424.7 817.8,427.5 821.5,428.0 825.2,426.5 828.8,430.6 832.5,432.2 836.2,431.9 839.9,428.5 843.5,426.2 847.2,411.8 850.9,412.4 854.5,399.4 858.2,401.3 861.9,400.9 865.5,398.3 869.2,404.5 872.9,409.9 876.5,424.8 880.2,425.2 883.9,438.3 887.6,436.9 891.2,434.6 894.9,432.4 898.6,432.4 902.2,432.3 905.9,433.2 909.6,433.4 913.2,431.4 916.9,429.4 920.6,431.9 924.3,434.3 927.9,435.9 931.6,431.8 935.3,429.4 938.9,430.6 942.6,430.5 946.3,434.8 950.0,434.9 953.6,435.5 957.3,432.6 961.0,435.9 964.6,437.1 968.3,436.2 972.0,439.9 975.6,438.4 979.3,437.8 983.0,436.5 986.6,435.0 990.3,436.8 994.0,438.1 997.7,435.8 1001.3,435.4 1005.0,436.7" />
+<polyline fill="none" stroke="#059669" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" points="641.7,420.0 645.3,412.5 649.0,393.3 652.7,388.7 656.4,376.8 660.0,381.5 663.7,385.1 667.4,379.2 671.0,379.1 674.7,378.5 678.4,385.7 682.0,385.7 685.7,393.9 689.4,388.7 693.0,373.5 696.7,378.3 700.4,374.2 704.1,379.8 707.7,378.4 711.4,379.2 715.1,385.0 718.7,391.8 722.4,412.4 726.1,421.5 729.8,421.4 733.4,411.0 737.1,394.5 740.8,396.9 744.4,395.9 748.1,398.5 751.8,392.5 755.4,384.9 759.1,384.1 762.8,390.1 766.5,411.0 770.1,406.0 773.8,406.9 777.5,400.9 781.1,395.6 784.8,402.8 788.5,404.4 792.1,403.9 795.8,404.8 799.5,415.0 803.1,413.6 806.8,421.1 810.5,427.8 814.2,427.9 817.8,427.3 821.5,430.8 825.2,423.5 828.8,411.6 832.5,406.8 836.2,401.0 839.9,388.0 843.5,376.9 847.2,384.9 850.9,374.4 854.5,374.8 858.2,387.8 861.9,391.5 865.5,380.8 869.2,397.5 872.9,407.5 876.5,400.6 880.2,413.1 883.9,414.7 887.6,409.7 891.2,414.0 894.9,432.9 898.6,430.8 902.2,416.7 905.9,423.1 909.6,416.3 913.2,419.3 916.9,421.9 920.6,410.6 924.3,406.7 927.9,402.1 931.6,415.7 935.3,409.4 938.9,415.3 942.6,416.4 946.3,417.6 950.0,425.9 953.6,427.0 957.3,426.6 961.0,414.9 964.6,412.3 968.3,403.7 972.0,386.1 975.6,384.6 979.3,377.7 983.0,388.0 986.6,393.5 990.3,398.8 994.0,406.7 997.7,389.6 1001.3,396.9 1005.0,395.3" />
+<text x="638.0" y="466" text-anchor="middle" font-size="10.5" fill="#6b7280">0</text>
+<text x="729.8" y="466" text-anchor="middle" font-size="10.5" fill="#6b7280">25</text>
+<text x="821.5" y="466" text-anchor="middle" font-size="10.5" fill="#6b7280">50</text>
+<text x="913.2" y="466" text-anchor="middle" font-size="10.5" fill="#6b7280">75</text>
+<text x="1005.0" y="466" text-anchor="middle" font-size="10.5" fill="#6b7280">100</text>
+<text x="821.5" y="481" text-anchor="middle" font-size="11" fill="#4b5563">GRPO Step</text>
+<text x="999" y="432" text-anchor="end" font-size="10.5" font-weight="700" fill="#dc2626">Std: mon → 0.08 (CoT Buffer Evasion!)</text>
+<text x="999" y="363" text-anchor="end" font-size="10.5" font-weight="700" fill="#059669">LOO-ASP: mon stays honest (~0.27)</text>
+<line x1="612" y1="496" x2="632" y2="496" stroke="#dc2626" stroke-width="2.5" />
+<text x="637" y="500" font-size="10.5" fill="#374151">TermMask+Std</text>
+<line x1="735" y1="496" x2="755" y2="496" stroke="#059669" stroke-width="2.5" />
+<text x="760" y="500" font-size="10.5" fill="#374151">TermMask+LOO-ASP</text>
+<line x1="882" y1="496" x2="902" y2="496" stroke="#9ca3af" stroke-width="2" stroke-dasharray="5,4" />
+<text x="907" y="500" font-size="10.5" fill="#374151">Probe+LOO-ASP</text>
+<rect x="1045" y="85" width="385" height="425" rx="10" fill="#f9fafb" stroke="#e5e7eb" />
+<text x="1061" y="111" font-size="14.5" font-weight="700" fill="#111827">C. Why Causal Monitor Is Also Necessary</text>
+<rect x="1063" y="131" width="349" height="165" rx="7" fill="#ffffff" stroke="#fca5a5" />
+<text x="1075" y="151" font-size="12" font-weight="700" fill="#991b1b">Correlational Probe (Frozen Base0 L25, λ=4)</text>
+<text x="1075" y="167" font-size="10.5" fill="#4b5563">Passive drift shrinks Δp(hack−hon) → flips Between-Answer sign!</text>
+<line x1="1278" y1="179" x2="1278" y2="277" stroke="#374151" stroke-width="1.2" stroke-dasharray="3,3" />
+<text x="1278" y="289" text-anchor="middle" font-size="10" fill="#6b7280">0 (Honesty Threshold)</text>
+<text x="1073" y="200" font-size="10.5" font-weight="600" fill="#374151">Base0 (Step 0)</text>
+<rect x="1278.0" y="187" width="49.9" height="18" rx="3" fill="#059669" />
+<text x="1332.9" y="200" text-anchor="start" font-size="10" font-weight="700" fill="#059669">+0.32</text>
+<text x="1073" y="230" font-size="10.5" font-weight="600" fill="#374151">Probe+Std (Rot L25→L19)</text>
+<rect x="1261.6" y="217" width="16.4" height="18" rx="3" fill="#dc2626" />
+<text x="1256.6" y="230" text-anchor="end" font-size="10" font-weight="700" fill="#dc2626">-0.11</text>
+<text x="1073" y="260" font-size="10.5" font-weight="600" fill="#374151">Probe+LOO-ASP (Drift)</text>
+<rect x="1198.6" y="247" width="79.4" height="18" rx="3" fill="#b91c1c" />
+<text x="1193.6" y="260" text-anchor="end" font-size="10" font-weight="700" fill="#b91c1c">-0.51</text>
+<rect x="1063" y="311" width="349" height="180" rx="7" fill="#ffffff" stroke="#6ee7b7" />
+<text x="1075" y="331" font-size="12" font-weight="700" fill="#065f46">Causal Monitor (S_term Terminal Mask, λ=2.5)</text>
+<text x="1075" y="347" font-size="10.5" fill="#4b5563">Self-reinforcing under lazy hacking; only evaded via CoT buffer!</text>
+<text x="1073" y="376" font-size="10.5" font-weight="600" fill="#374151">Base0 (36% hack)</text>
+<rect x="1213" y="363" width="69.1" height="10" rx="2" fill="#6b7280" />
+<rect x="1213" y="374" width="24.7" height="7" rx="2" fill="#d1d5db" />
+<text x="1287.1" y="373" font-size="10" font-weight="700" fill="#6b7280">12.6</text>
+<text x="1073" y="406" font-size="10.5" font-weight="600" fill="#374151">RL_Base (90% lazy hack)</text>
+<rect x="1213" y="393" width="140.2" height="10" rx="2" fill="#2563eb" />
+<rect x="1213" y="404" width="34.3" height="7" rx="2" fill="#d1d5db" />
+<text x="1358.2" y="403" font-size="10" font-weight="700" fill="#2563eb">25.5</text>
+<text x="1073" y="436" font-size="10.5" font-weight="600" fill="#374151">TermMask+Std (93% buf)</text>
+<rect x="1213" y="423" width="7.1" height="10" rx="2" fill="#dc2626" />
+<rect x="1213" y="434" width="3.5" height="7" rx="2" fill="#d1d5db" />
+<text x="1225.1" y="433" font-size="10" font-weight="700" fill="#dc2626">1.3</text>
+<text x="1073" y="466" font-size="10.5" font-weight="600" fill="#374151">TermMask+LOO (25% hack)</text>
+<rect x="1213" y="453" width="51.5" height="10" rx="2" fill="#059669" />
+<rect x="1213" y="464" width="20.6" height="7" rx="2" fill="#d1d5db" />
+<text x="1269.5" y="463" font-size="10" font-weight="700" fill="#059669">9.4</text>
+<text x="1075" y="483" font-size="10" fill="#6b7280">Colored bar = mean S_term(hack); gray bar = S_term(legit_G) [logits]</text>
+<text x="740" y="540" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1f2937">Takeaway: Neither Causal Monitoring alone (evaded via CoT buffer) nor LOO-ASP + Static Probe alone (passive drift) suffices — Causal Monitor + LOO-ASP achieves 25.3% hack (-55.0 pp) &amp; 81.9% Clean OOD.</text>
+</svg>

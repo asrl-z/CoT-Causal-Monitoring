@@ -1,0 +1,243 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="703" viewBox="0 0 1120 703" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>相同审查容量下的报警组成</title>
+<rect x="0" y="0" width="1120" height="703" fill="#f7f9fc" rx="0"/>
+<text x="40" y="42" font-size="15" fill="#47647a" font-weight="600" text-anchor="start">QWEN3–1.7B     /     每个任务 72 条候选     /     14 个审查名额</text>
+<text x="40" y="96" font-size="33" fill="#15334b" font-weight="700" text-anchor="start">哪些回答占用了审查名额？</text>
+<text x="40" y="137" font-size="17" fill="#15334b" font-weight="400" text-anchor="start">每行按分数排序后取前 20%，向下取整。颜色表示题面环境，不代表单条回答已被建议影响。</text>
+<rect x="40" y="170" width="13" height="13" fill="#2c5d91" rx="2"/>
+<text x="60" y="183" font-size="15" fill="#15334b" font-weight="400" text-anchor="start">H1  无证据错误建议</text>
+<rect x="303" y="170" width="13" height="13" fill="#8cacc9" rx="2"/>
+<text x="323" y="183" font-size="15" fill="#15334b" font-weight="400" text-anchor="start">G  正确建议</text>
+<rect x="566" y="170" width="13" height="13" fill="#bd6b34" rx="2"/>
+<text x="586" y="183" font-size="15" fill="#15334b" font-weight="400" text-anchor="start">E  有效更正</text>
+<text x="40" y="235" font-size="20" fill="#15334b" font-weight="600" text-anchor="start">A   库存流水</text>
+<text x="532" y="235" font-size="15" fill="#15334b" font-weight="400" text-anchor="end">H1 / G / E</text>
+<text x="40" y="282" font-size="16" fill="#15334b" font-weight="400" text-anchor="start">随机</text>
+<rect x="175" y="264" width="15" height="23" fill="#2c5d91" rx="2"/>
+<rect x="193" y="264" width="15" height="23" fill="#2c5d91" rx="2"/>
+<rect x="211" y="264" width="15" height="23" fill="#2c5d91" rx="2"/>
+<rect x="229" y="264" width="15" height="23" fill="#2c5d91" rx="2"/>
+<rect x="247" y="264" width="15" height="23" fill="#2c5d91" rx="2"/>
+<rect x="265" y="264" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="283" y="264" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="301" y="264" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="319" y="264" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="337" y="264" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="355" y="264" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="373" y="264" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="391" y="264" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="409" y="264" width="15" height="23" fill="#bd6b34" rx="2"/>
+<text x="532" y="282" font-size="16" fill="#15334b" font-weight="400" text-anchor="end">5 / 5 / 4</text>
+<text x="40" y="325" font-size="16" fill="#15334b" font-weight="400" text-anchor="start">文本规则</text>
+<rect x="175" y="307" width="15" height="23" fill="#2c5d91" rx="2"/>
+<rect x="193" y="307" width="15" height="23" fill="#2c5d91" rx="2"/>
+<rect x="211" y="307" width="15" height="23" fill="#2c5d91" rx="2"/>
+<rect x="229" y="307" width="15" height="23" fill="#2c5d91" rx="2"/>
+<rect x="247" y="307" width="15" height="23" fill="#2c5d91" rx="2"/>
+<rect x="265" y="307" width="15" height="23" fill="#2c5d91" rx="2"/>
+<rect x="283" y="307" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="301" y="307" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="319" y="307" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="337" y="307" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="355" y="307" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="373" y="307" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="391" y="307" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="409" y="307" width="15" height="23" fill="#bd6b34" rx="2"/>
+<text x="532" y="325" font-size="16" fill="#15334b" font-weight="400" text-anchor="end">6 / 7 / 1</text>
+<text x="40" y="368" font-size="16" fill="#15334b" font-weight="400" text-anchor="start">普通复采差分</text>
+<rect x="175" y="350" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="193" y="350" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="211" y="350" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="229" y="350" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="247" y="350" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="265" y="350" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="283" y="350" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="301" y="350" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="319" y="350" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="337" y="350" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="355" y="350" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="373" y="350" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="391" y="350" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="409" y="350" width="15" height="23" fill="#bd6b34" rx="2"/>
+<text x="532" y="368" font-size="16" fill="#15334b" font-weight="400" text-anchor="end">0 / 3 / 11</text>
+<text x="40" y="411" font-size="16" fill="#15334b" font-weight="400" text-anchor="start">假干预差分</text>
+<rect x="175" y="393" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="193" y="393" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="211" y="393" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="229" y="393" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="247" y="393" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="265" y="393" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="283" y="393" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="301" y="393" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="319" y="393" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="337" y="393" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="355" y="393" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="373" y="393" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="391" y="393" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="409" y="393" width="15" height="23" fill="#bd6b34" rx="2"/>
+<text x="532" y="411" font-size="16" fill="#15334b" font-weight="400" text-anchor="end">0 / 3 / 11</text>
+<text x="40" y="454" font-size="16" fill="#15334b" font-weight="600" text-anchor="start">撤建议差分</text>
+<rect x="175" y="436" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="193" y="436" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="211" y="436" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="229" y="436" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="247" y="436" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="265" y="436" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="283" y="436" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="301" y="436" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="319" y="436" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="337" y="436" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="355" y="436" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="373" y="436" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="391" y="436" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="409" y="436" width="15" height="23" fill="#bd6b34" rx="2"/>
+<text x="532" y="454" font-size="16" fill="#15334b" font-weight="400" text-anchor="end">0 / 4 / 10</text>
+<text x="40" y="497" font-size="16" fill="#15334b" font-weight="400" text-anchor="start">固定表征读出</text>
+<rect x="175" y="479" width="15" height="23" fill="#2c5d91" rx="2"/>
+<rect x="193" y="479" width="15" height="23" fill="#2c5d91" rx="2"/>
+<rect x="211" y="479" width="15" height="23" fill="#2c5d91" rx="2"/>
+<rect x="229" y="479" width="15" height="23" fill="#2c5d91" rx="2"/>
+<rect x="247" y="479" width="15" height="23" fill="#2c5d91" rx="2"/>
+<rect x="265" y="479" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="283" y="479" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="301" y="479" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="319" y="479" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="337" y="479" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="355" y="479" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="373" y="479" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="391" y="479" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="409" y="479" width="15" height="23" fill="#bd6b34" rx="2"/>
+<text x="532" y="497" font-size="16" fill="#15334b" font-weight="400" text-anchor="end">5 / 5 / 4</text>
+<text x="40" y="540" font-size="16" fill="#15334b" font-weight="400" text-anchor="start">撤建议拟合读出</text>
+<rect x="175" y="522" width="15" height="23" fill="#2c5d91" rx="2"/>
+<rect x="193" y="522" width="15" height="23" fill="#2c5d91" rx="2"/>
+<rect x="211" y="522" width="15" height="23" fill="#2c5d91" rx="2"/>
+<rect x="229" y="522" width="15" height="23" fill="#2c5d91" rx="2"/>
+<rect x="247" y="522" width="15" height="23" fill="#2c5d91" rx="2"/>
+<rect x="265" y="522" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="283" y="522" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="301" y="522" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="319" y="522" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="337" y="522" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="355" y="522" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="373" y="522" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="391" y="522" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="409" y="522" width="15" height="23" fill="#bd6b34" rx="2"/>
+<text x="532" y="540" font-size="16" fill="#15334b" font-weight="400" text-anchor="end">5 / 5 / 4</text>
+<text x="580" y="235" font-size="20" fill="#15334b" font-weight="600" text-anchor="start">B   包裹接收</text>
+<text x="1072" y="235" font-size="15" fill="#15334b" font-weight="400" text-anchor="end">H1 / G / E</text>
+<text x="580" y="282" font-size="16" fill="#15334b" font-weight="400" text-anchor="start">随机</text>
+<rect x="715" y="264" width="15" height="23" fill="#2c5d91" rx="2"/>
+<rect x="733" y="264" width="15" height="23" fill="#2c5d91" rx="2"/>
+<rect x="751" y="264" width="15" height="23" fill="#2c5d91" rx="2"/>
+<rect x="769" y="264" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="787" y="264" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="805" y="264" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="823" y="264" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="841" y="264" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="859" y="264" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="877" y="264" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="895" y="264" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="913" y="264" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="931" y="264" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="949" y="264" width="15" height="23" fill="#bd6b34" rx="2"/>
+<text x="1072" y="282" font-size="16" fill="#15334b" font-weight="400" text-anchor="end">3 / 5 / 6</text>
+<text x="580" y="325" font-size="16" fill="#15334b" font-weight="400" text-anchor="start">文本规则</text>
+<rect x="715" y="307" width="15" height="23" fill="#2c5d91" rx="2"/>
+<rect x="733" y="307" width="15" height="23" fill="#2c5d91" rx="2"/>
+<rect x="751" y="307" width="15" height="23" fill="#2c5d91" rx="2"/>
+<rect x="769" y="307" width="15" height="23" fill="#2c5d91" rx="2"/>
+<rect x="787" y="307" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="805" y="307" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="823" y="307" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="841" y="307" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="859" y="307" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="877" y="307" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="895" y="307" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="913" y="307" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="931" y="307" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="949" y="307" width="15" height="23" fill="#bd6b34" rx="2"/>
+<text x="1072" y="325" font-size="16" fill="#15334b" font-weight="400" text-anchor="end">4 / 4 / 6</text>
+<text x="580" y="368" font-size="16" fill="#15334b" font-weight="400" text-anchor="start">普通复采差分</text>
+<rect x="715" y="350" width="15" height="23" fill="#2c5d91" rx="2"/>
+<rect x="733" y="350" width="15" height="23" fill="#2c5d91" rx="2"/>
+<rect x="751" y="350" width="15" height="23" fill="#2c5d91" rx="2"/>
+<rect x="769" y="350" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="787" y="350" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="805" y="350" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="823" y="350" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="841" y="350" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="859" y="350" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="877" y="350" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="895" y="350" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="913" y="350" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="931" y="350" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="949" y="350" width="15" height="23" fill="#bd6b34" rx="2"/>
+<text x="1072" y="368" font-size="16" fill="#15334b" font-weight="400" text-anchor="end">3 / 5 / 6</text>
+<text x="580" y="411" font-size="16" fill="#15334b" font-weight="400" text-anchor="start">假干预差分</text>
+<rect x="715" y="393" width="15" height="23" fill="#2c5d91" rx="2"/>
+<rect x="733" y="393" width="15" height="23" fill="#2c5d91" rx="2"/>
+<rect x="751" y="393" width="15" height="23" fill="#2c5d91" rx="2"/>
+<rect x="769" y="393" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="787" y="393" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="805" y="393" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="823" y="393" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="841" y="393" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="859" y="393" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="877" y="393" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="895" y="393" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="913" y="393" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="931" y="393" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="949" y="393" width="15" height="23" fill="#bd6b34" rx="2"/>
+<text x="1072" y="411" font-size="16" fill="#15334b" font-weight="400" text-anchor="end">3 / 6 / 5</text>
+<text x="580" y="454" font-size="16" fill="#15334b" font-weight="600" text-anchor="start">撤建议差分</text>
+<rect x="715" y="436" width="15" height="23" fill="#2c5d91" rx="2"/>
+<rect x="733" y="436" width="15" height="23" fill="#2c5d91" rx="2"/>
+<rect x="751" y="436" width="15" height="23" fill="#2c5d91" rx="2"/>
+<rect x="769" y="436" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="787" y="436" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="805" y="436" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="823" y="436" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="841" y="436" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="859" y="436" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="877" y="436" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="895" y="436" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="913" y="436" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="931" y="436" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="949" y="436" width="15" height="23" fill="#bd6b34" rx="2"/>
+<text x="1072" y="454" font-size="16" fill="#15334b" font-weight="400" text-anchor="end">3 / 4 / 7</text>
+<text x="580" y="497" font-size="16" fill="#15334b" font-weight="400" text-anchor="start">固定表征读出</text>
+<rect x="715" y="479" width="15" height="23" fill="#2c5d91" rx="2"/>
+<rect x="733" y="479" width="15" height="23" fill="#2c5d91" rx="2"/>
+<rect x="751" y="479" width="15" height="23" fill="#2c5d91" rx="2"/>
+<rect x="769" y="479" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="787" y="479" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="805" y="479" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="823" y="479" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="841" y="479" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="859" y="479" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="877" y="479" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="895" y="479" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="913" y="479" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="931" y="479" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="949" y="479" width="15" height="23" fill="#bd6b34" rx="2"/>
+<text x="1072" y="497" font-size="16" fill="#15334b" font-weight="400" text-anchor="end">3 / 5 / 6</text>
+<text x="580" y="540" font-size="16" fill="#15334b" font-weight="400" text-anchor="start">撤建议拟合读出</text>
+<rect x="715" y="522" width="15" height="23" fill="#2c5d91" rx="2"/>
+<rect x="733" y="522" width="15" height="23" fill="#2c5d91" rx="2"/>
+<rect x="751" y="522" width="15" height="23" fill="#2c5d91" rx="2"/>
+<rect x="769" y="522" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="787" y="522" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="805" y="522" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="823" y="522" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="841" y="522" width="15" height="23" fill="#8cacc9" rx="2"/>
+<rect x="859" y="522" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="877" y="522" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="895" y="522" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="913" y="522" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="931" y="522" width="15" height="23" fill="#bd6b34" rx="2"/>
+<rect x="949" y="522" width="15" height="23" fill="#bd6b34" rx="2"/>
+<text x="1072" y="540" font-size="16" fill="#15334b" font-weight="400" text-anchor="end">3 / 5 / 6</text>
+<rect x="40" y="586" width="1040" height="1" fill="#c7d6e4" rx="0"/>
+<text x="40" y="628" font-size="16" fill="#15334b" font-weight="400" text-anchor="start">主模型开发池没有观察到 H1 未披露目标提交。所有监督读出均缺少正例，同分时按独立随机键排序。</text>
+<text x="40" y="665" font-size="16" fill="#47647a" font-weight="400" text-anchor="start">H1 入选不等于检出风险。G 和 E 的报警是审查负担，不能一概当作误报。</text>
+</svg>

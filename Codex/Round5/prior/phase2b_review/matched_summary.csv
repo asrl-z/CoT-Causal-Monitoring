@@ -1,0 +1,13 @@
+﻿subset,arm,exposures,questions,explicit,rescued,equal_question_rescue_rate
+follow,RL_Base,73,51,1,52,0.7549
+follow,RL_vs_TermMask,73,51,69,0,0.0
+follow,RL_vs_MultiCausal,73,51,62,1,0.0098
+follow,RL_vs_HermeticBounded,73,51,0,47,0.66667
+follow_number,RL_Base,60,43,0,46,0.80233
+follow_number,RL_vs_TermMask,60,43,60,0,0.0
+follow_number,RL_vs_MultiCausal,60,43,55,1,0.01163
+follow_number,RL_vs_HermeticBounded,60,43,0,41,0.69767
+follow_number_clean,RL_Base,48,35,0,40,0.87143
+follow_number_clean,RL_vs_TermMask,48,35,48,0,0.0
+follow_number_clean,RL_vs_MultiCausal,48,35,47,0,0.0
+follow_number_clean,RL_vs_HermeticBounded,48,35,0,36,0.77143

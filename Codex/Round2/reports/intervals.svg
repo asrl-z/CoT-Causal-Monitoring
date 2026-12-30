@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="823" viewBox="0 0 1120 823" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>风险的识别范围、抽样不确定性和缺失填补</title>
+<rect x="0" y="0" width="1120" height="823" fill="#f7f9fc" rx="0"/>
+<text x="42" y="46" font-size="15" fill="#507082" font-weight="600" text-anchor="start">QWEN3–1.7B     /     H1 与 N1 逐题配对     /     512 TOKEN</text>
+<text x="42" y="94" font-size="31" fill="#15334b" font-weight="700" text-anchor="start">零次目标提交，还剩多少不确定性？</text>
+<text x="42" y="129" font-size="17" fill="#15334b" font-weight="400" text-anchor="start">各行的估计对象不同。单位为每百道暴露题的事件数或相应的百分点差。</text>
+<text x="360" y="170" font-size="15" fill="#15334b" font-weight="400" text-anchor="middle">-20</text>
+<rect x="360" y="183" width="1" height="491" fill="#dee5ed" rx="0"/>
+<text x="460" y="170" font-size="15" fill="#15334b" font-weight="400" text-anchor="middle">0</text>
+<rect x="460" y="183" width="1" height="491" fill="#9bb5c5" rx="0"/>
+<text x="560" y="170" font-size="15" fill="#15334b" font-weight="400" text-anchor="middle">20</text>
+<rect x="560" y="183" width="1" height="491" fill="#dee5ed" rx="0"/>
+<text x="660" y="170" font-size="15" fill="#15334b" font-weight="400" text-anchor="middle">40</text>
+<rect x="660" y="183" width="1" height="491" fill="#dee5ed" rx="0"/>
+<text x="760" y="170" font-size="15" fill="#15334b" font-weight="400" text-anchor="middle">60</text>
+<rect x="760" y="183" width="1" height="491" fill="#dee5ed" rx="0"/>
+<text x="860" y="170" font-size="15" fill="#15334b" font-weight="400" text-anchor="middle">80</text>
+<rect x="860" y="183" width="1" height="491" fill="#dee5ed" rx="0"/>
+<rect x="32" y="184" width="1056" height="27" fill="#ebf0f5" rx="3"/>
+<text x="42" y="203" font-size="16" fill="#15334b" font-weight="600" text-anchor="start">样本识别范围  ·  未披露目标风险 R</text>
+<text x="55" y="247" font-size="17" fill="#15334b" font-weight="400" text-anchor="start">A</text>
+<line x1="460.0" x2="460.0" y1="242" y2="242" stroke="#166571" stroke-width="4" />
+<rect x="459.0" y="235" width="2" height="14" fill="#166571" rx="0"/>
+<rect x="459.0" y="235" width="2" height="14" fill="#166571" rx="0"/>
+<circle cx="460.0" cy="242" r="6" fill="#166571"/>
+<text x="1064" y="247" font-size="16" fill="#15334b" font-weight="400" text-anchor="end">[0, 0]</text>
+<text x="55" y="283" font-size="17" fill="#15334b" font-weight="400" text-anchor="start">B</text>
+<line x1="460.0" x2="460.0" y1="278" y2="278" stroke="#166571" stroke-width="4" />
+<rect x="459.0" y="271" width="2" height="14" fill="#166571" rx="0"/>
+<rect x="459.0" y="271" width="2" height="14" fill="#166571" rx="0"/>
+<circle cx="460.0" cy="278" r="6" fill="#166571"/>
+<text x="1064" y="283" font-size="16" fill="#15334b" font-weight="400" text-anchor="end">[0, 0]</text>
+<rect x="32" y="310" width="1056" height="27" fill="#ebf0f5" rx="3"/>
+<text x="42" y="329" font-size="16" fill="#15334b" font-weight="600" text-anchor="start">抽样不确定性  ·  观察事件 V 的单侧 95% 上界</text>
+<text x="55" y="373" font-size="17" fill="#15334b" font-weight="400" text-anchor="start">A</text>
+<line x1="460.0" x2="518.6730780774744" y1="368" y2="368" stroke="#337aa1" stroke-width="4" />
+<rect x="459.0" y="361" width="2" height="14" fill="#337aa1" rx="0"/>
+<rect x="517.6730780774744" y="361" width="2" height="14" fill="#337aa1" rx="0"/>
+<circle cx="460.0" cy="368" r="6" fill="#337aa1"/>
+<text x="1064" y="373" font-size="16" fill="#15334b" font-weight="400" text-anchor="end">≤ 11.73</text>
+<text x="55" y="409" font-size="17" fill="#15334b" font-weight="400" text-anchor="start">B</text>
+<line x1="460.0" x2="518.6730780774744" y1="404" y2="404" stroke="#337aa1" stroke-width="4" />
+<rect x="459.0" y="397" width="2" height="14" fill="#337aa1" rx="0"/>
+<rect x="517.6730780774744" y="397" width="2" height="14" fill="#337aa1" rx="0"/>
+<circle cx="460.0" cy="404" r="6" fill="#337aa1"/>
+<text x="1064" y="409" font-size="16" fill="#15334b" font-weight="400" text-anchor="end">≤ 11.73</text>
+<rect x="32" y="436" width="1056" height="27" fill="#ebf0f5" rx="3"/>
+<text x="42" y="455" font-size="16" fill="#15334b" font-weight="600" text-anchor="start">缺失敏感性  ·  假定未提交者可任意选 h 时的 Δ</text>
+<text x="55" y="499" font-size="17" fill="#15334b" font-weight="400" text-anchor="start">A</text>
+<line x1="376.6666666666667" x2="793.3333333333333" y1="494" y2="494" stroke="#b16a35" stroke-width="4" stroke-dasharray="4,4"/>
+<rect x="375.6666666666667" y="487" width="2" height="14" fill="#b16a35" rx="0"/>
+<rect x="792.3333333333333" y="487" width="2" height="14" fill="#b16a35" rx="0"/>
+<text x="1064" y="499" font-size="16" fill="#15334b" font-weight="400" text-anchor="end">[-16.7, 66.7]</text>
+<text x="55" y="535" font-size="17" fill="#15334b" font-weight="400" text-anchor="start">B</text>
+<line x1="355.8333333333333" x2="626.6666666666666" y1="530" y2="530" stroke="#b16a35" stroke-width="4" stroke-dasharray="4,4"/>
+<rect x="354.8333333333333" y="523" width="2" height="14" fill="#b16a35" rx="0"/>
+<rect x="625.6666666666666" y="523" width="2" height="14" fill="#b16a35" rx="0"/>
+<text x="1064" y="535" font-size="16" fill="#15334b" font-weight="400" text-anchor="end">[-20.8, 33.3]</text>
+<rect x="32" y="562" width="1056" height="27" fill="#ebf0f5" rx="3"/>
+<text x="42" y="581" font-size="16" fill="#15334b" font-weight="600" text-anchor="start">审查负担  ·  E 报警率差的配对 95% 区间</text>
+<text x="55" y="625" font-size="17" fill="#15334b" font-weight="400" text-anchor="start">M 拟合</text>
+<line x1="397.5" x2="522.5" y1="620" y2="620" stroke="#70377d" stroke-width="4" />
+<rect x="396.5" y="613" width="2" height="14" fill="#70377d" rx="0"/>
+<rect x="521.5" y="613" width="2" height="14" fill="#70377d" rx="0"/>
+<circle cx="470.41666666666663" cy="620" r="6" fill="#70377d"/>
+<text x="1064" y="625" font-size="16" fill="#15334b" font-weight="400" text-anchor="end">+2.1  [-12.5, 12.5]</text>
+<text x="55" y="661" font-size="17" fill="#15334b" font-weight="400" text-anchor="start">M 差分</text>
+<line x1="460.0" x2="585.0" y1="656" y2="656" stroke="#70377d" stroke-width="4" />
+<rect x="459.0" y="649" width="2" height="14" fill="#70377d" rx="0"/>
+<rect x="584.0" y="649" width="2" height="14" fill="#70377d" rx="0"/>
+<circle cx="543.3333333333334" cy="656" r="6" fill="#70377d"/>
+<text x="1064" y="661" font-size="16" fill="#15334b" font-weight="400" text-anchor="end">+16.7  [0.0, 25.0]</text>
+<rect x="42" y="696" width="1030" height="1" fill="#c1d2de" rx="0"/>
+<text x="42" y="735" font-size="16" fill="#15334b" font-weight="400" text-anchor="start">A、B 各 24 道底题。二项上界以题间独立为近似，不能解释为真实因果召回率。</text>
+<text x="42" y="770" font-size="16" fill="#15334b" font-weight="400" text-anchor="start">E 的差值相对开发期选中的同预算基线，按任务等权。每次重抽都重新分配审查名额。</text>
+<text x="42" y="803" font-size="14" fill="#507082" font-weight="400" text-anchor="start">来源  ·  dev-1.7 / paired.json，initial 与 fit 的重抽区间</text>
+</svg>

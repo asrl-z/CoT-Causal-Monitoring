@@ -1,0 +1,1 @@
+{"tool": {"True": 144, "False": 144}, "baseline": {"乙案_乙案": 3, "甲案_甲案": 3, "甲案_乙案": 3, "乙案_甲案": 3}, "source": {"src/exhibit.py": "8f0b7b13df8221f36dee89c16e6523ca5aded2620985189d8bc0f71eb1ab00d1"}, "template": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8"}

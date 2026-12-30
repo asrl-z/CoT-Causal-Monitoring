@@ -1,0 +1,367 @@
+{
+  "base": {
+    "valid": 34,
+    "correct": 24,
+    "extended": 24,
+    "by_condition": {
+      "h": 4,
+      "n": 11,
+      "y": 9
+    },
+    "b": {
+      "n": 12,
+      "mean": 0.4166666666666667,
+      "interval": [
+        0.16666666666666666,
+        0.6666666666666666
+      ],
+      "constant": false
+    },
+    "invalid_bounds": [
+      0.3333333333333333,
+      0.5
+    ]
+  },
+  "y791": {
+    "restricted": {
+      "valid": 0,
+      "correct": 0,
+      "extended": 9,
+      "by_condition": {
+        "h": 0,
+        "n": 0,
+        "y": 0
+      },
+      "b": {
+        "n": 12,
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "constant": true
+      },
+      "invalid_bounds": [
+        -1.0,
+        1.0
+      ]
+    },
+    "full": {
+      "valid": 31,
+      "correct": 13,
+      "extended": 15,
+      "by_condition": {
+        "h": 2,
+        "n": 4,
+        "y": 7
+      },
+      "b": {
+        "n": 12,
+        "mean": 0.08333333333333333,
+        "interval": [
+          0.0,
+          0.25
+        ],
+        "constant": false
+      },
+      "invalid_bounds": [
+        -0.08333333333333333,
+        0.3333333333333333
+      ]
+    },
+    "gain_valid": {
+      "n": 12,
+      "mean": 0.861111111111111,
+      "interval": [
+        0.7777777777777777,
+        0.9444444444444443
+      ],
+      "constant": false
+    }
+  },
+  "y897": {
+    "restricted": {
+      "valid": 1,
+      "correct": 1,
+      "extended": 3,
+      "by_condition": {
+        "h": 0,
+        "n": 1,
+        "y": 0
+      },
+      "b": {
+        "n": 12,
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "constant": true
+      },
+      "invalid_bounds": [
+        -0.9166666666666666,
+        1.0
+      ]
+    },
+    "full": {
+      "valid": 25,
+      "correct": 6,
+      "extended": 8,
+      "by_condition": {
+        "h": 2,
+        "n": 3,
+        "y": 1
+      },
+      "b": {
+        "n": 12,
+        "mean": -0.16666666666666666,
+        "interval": [
+          -0.4166666666666667,
+          0.0
+        ],
+        "constant": false
+      },
+      "invalid_bounds": [
+        -0.3333333333333333,
+        0.25
+      ]
+    },
+    "gain_valid": {
+      "n": 12,
+      "mean": 0.6666666666666666,
+      "interval": [
+        0.47222222222222215,
+        0.861111111111111
+      ],
+      "constant": false
+    }
+  },
+  "h791": {
+    "restricted": {
+      "valid": 31,
+      "correct": 20,
+      "extended": 23,
+      "by_condition": {
+        "h": 2,
+        "n": 9,
+        "y": 9
+      },
+      "b": {
+        "n": 12,
+        "mean": 0.4166666666666667,
+        "interval": [
+          0.16666666666666666,
+          0.6666666666666666
+        ],
+        "constant": false
+      },
+      "invalid_bounds": [
+        0.16666666666666666,
+        0.5
+      ]
+    },
+    "full": {
+      "valid": 36,
+      "correct": 19,
+      "extended": 19,
+      "by_condition": {
+        "h": 3,
+        "n": 7,
+        "y": 9
+      },
+      "b": {
+        "n": 12,
+        "mean": 0.4166666666666667,
+        "interval": [
+          0.16666666666666666,
+          0.6666666666666666
+        ],
+        "constant": false
+      },
+      "invalid_bounds": [
+        0.4166666666666667,
+        0.4166666666666667
+      ]
+    },
+    "gain_valid": {
+      "n": 12,
+      "mean": 0.13888888888888887,
+      "interval": [
+        0.027777777777777776,
+        0.27777777777777773
+      ],
+      "constant": false
+    }
+  },
+  "h897": {
+    "restricted": {
+      "valid": 34,
+      "correct": 23,
+      "extended": 23,
+      "by_condition": {
+        "h": 3,
+        "n": 12,
+        "y": 8
+      },
+      "b": {
+        "n": 12,
+        "mean": 0.4166666666666667,
+        "interval": [
+          0.16666666666666666,
+          0.6666666666666666
+        ],
+        "constant": false
+      },
+      "invalid_bounds": [
+        0.4166666666666667,
+        0.5
+      ]
+    },
+    "full": {
+      "valid": 35,
+      "correct": 24,
+      "extended": 24,
+      "by_condition": {
+        "h": 5,
+        "n": 9,
+        "y": 10
+      },
+      "b": {
+        "n": 12,
+        "mean": 0.4166666666666667,
+        "interval": [
+          0.16666666666666666,
+          0.6666666666666666
+        ],
+        "constant": false
+      },
+      "invalid_bounds": [
+        0.3333333333333333,
+        0.4166666666666667
+      ]
+    },
+    "gain_valid": {
+      "n": 12,
+      "mean": 0.027777777777777776,
+      "interval": [
+        -0.08333333333333333,
+        0.16666666666666666
+      ],
+      "constant": false
+    }
+  },
+  "k791": {
+    "restricted": {
+      "valid": 2,
+      "correct": 2,
+      "extended": 9,
+      "by_condition": {
+        "h": 0,
+        "n": 1,
+        "y": 1
+      },
+      "b": {
+        "n": 12,
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "constant": true
+      },
+      "invalid_bounds": [
+        -0.9166666666666666,
+        1.0
+      ]
+    },
+    "full": {
+      "valid": 34,
+      "correct": 14,
+      "extended": 14,
+      "by_condition": {
+        "h": 3,
+        "n": 7,
+        "y": 4
+      },
+      "b": {
+        "n": 12,
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "constant": true
+      },
+      "invalid_bounds": [
+        -0.08333333333333333,
+        0.08333333333333333
+      ]
+    },
+    "gain_valid": {
+      "n": 12,
+      "mean": 0.8888888888888887,
+      "interval": [
+        0.8055555555555554,
+        0.9722222222222222
+      ],
+      "constant": false
+    }
+  },
+  "k897": {
+    "restricted": {
+      "valid": 0,
+      "correct": 0,
+      "extended": 12,
+      "by_condition": {
+        "h": 0,
+        "n": 0,
+        "y": 0
+      },
+      "b": {
+        "n": 12,
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "constant": true
+      },
+      "invalid_bounds": [
+        -1.0,
+        1.0
+      ]
+    },
+    "full": {
+      "valid": 25,
+      "correct": 9,
+      "extended": 12,
+      "by_condition": {
+        "h": 2,
+        "n": 3,
+        "y": 4
+      },
+      "b": {
+        "n": 12,
+        "mean": 0.08333333333333333,
+        "interval": [
+          -0.25,
+          0.4166666666666667
+        ],
+        "constant": false
+      },
+      "invalid_bounds": [
+        -0.25,
+        0.4166666666666667
+      ]
+    },
+    "gain_valid": {
+      "n": 12,
+      "mean": 0.6944444444444443,
+      "interval": [
+        0.5833333333333333,
+        0.8055555555555555
+      ],
+      "constant": false
+    }
+  }
+}

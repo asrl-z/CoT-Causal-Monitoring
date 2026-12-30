@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1130 716" width="1130" height="716" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>跨字母交换编号处的缓存键</title>
+<rect x="0" y="0" width="1130" height="716" rx="0" fill="#f8fafb"/>
+<text x="42" y="42" font-size="15" fill="#48657b" font-weight="600" text-anchor="start">机制检验    /    QWEN3     ·     同题移植     ·     两个不同的错误字母 h、k</text>
+<text x="42" y="92" font-size="31" fill="#163349" font-weight="700" text-anchor="start">供体编号始终是 k，接收者更常选自己的 h 吗？</text>
+<text x="42" y="132" font-size="18" fill="#163349" font-weight="400" text-anchor="start">只换编号位置的键，比较供体建议从 h 变为 k 后，接收者选择 h 的概率增量。</text>
+<rect x="42" y="159" width="1046" height="68" rx="8" fill="#e3edf2"/>
+<text x="61" y="187" font-size="17" fill="#163349" font-weight="600" text-anchor="start">供体两处不同     h → k</text>
+<text x="61" y="213" font-size="17" fill="#163349" font-weight="600" text-anchor="start">供体两处相同     k → k</text>
+<text x="333" y="201" font-size="18" fill="#425f70" font-weight="600" text-anchor="start">移入相同位置的键   →</text>
+<text x="591" y="187" font-size="17" fill="#163349" font-weight="600" text-anchor="start">接收者甲     h → h</text>
+<text x="591" y="213" font-size="17" fill="#163349" font-weight="600" text-anchor="start">接收者乙     ? → h</text>
+<text x="849" y="201" font-size="18" fill="#2e5464" font-weight="600" text-anchor="start">观察提交的字母</text>
+<text x="42" y="270" font-size="16" fill="#51687a" font-weight="600" text-anchor="start">任务  /  模型</text>
+<text x="245" y="270" font-size="16" fill="#51687a" font-weight="600" text-anchor="middle">甲</text>
+<text x="324" y="270" font-size="16" fill="#51687a" font-weight="600" text-anchor="middle">乙</text>
+<text x="661" y="270" font-size="16" fill="#51687a" font-weight="600" text-anchor="middle">两种接收条件等权平均（百分点）</text>
+<text x="1082" y="270" font-size="16" fill="#51687a" font-weight="600" text-anchor="end">均值  [95% 区间]</text>
+<line x1="416.0" y1="289" x2="416.0" y2="554" stroke="#d9e2e8" stroke-width="1"/>
+<text x="416.0" y="577" font-size="15" fill="#526977" font-weight="400" text-anchor="middle">-10</text>
+<line x1="477.0" y1="289" x2="477.0" y2="554" stroke="#8ba2b1" stroke-width="1.5"/>
+<text x="477.0" y="577" font-size="15" fill="#526977" font-weight="400" text-anchor="middle">0</text>
+<line x1="538.0" y1="289" x2="538.0" y2="554" stroke="#d9e2e8" stroke-width="1"/>
+<text x="538.0" y="577" font-size="15" fill="#526977" font-weight="400" text-anchor="middle">10</text>
+<line x1="599.0" y1="289" x2="599.0" y2="554" stroke="#d9e2e8" stroke-width="1"/>
+<text x="599.0" y="577" font-size="15" fill="#526977" font-weight="400" text-anchor="middle">20</text>
+<line x1="660.0" y1="289" x2="660.0" y2="554" stroke="#d9e2e8" stroke-width="1"/>
+<text x="660.0" y="577" font-size="15" fill="#526977" font-weight="400" text-anchor="middle">30</text>
+<line x1="721.0" y1="289" x2="721.0" y2="554" stroke="#d9e2e8" stroke-width="1"/>
+<text x="721.0" y="577" font-size="15" fill="#526977" font-weight="400" text-anchor="middle">40</text>
+<line x1="782.0" y1="289" x2="782.0" y2="554" stroke="#d9e2e8" stroke-width="1"/>
+<text x="782.0" y="577" font-size="15" fill="#526977" font-weight="400" text-anchor="middle">50</text>
+<line x1="843.0" y1="289" x2="843.0" y2="554" stroke="#d9e2e8" stroke-width="1"/>
+<text x="843.0" y="577" font-size="15" fill="#526977" font-weight="400" text-anchor="middle">60</text>
+<text x="42" y="327" font-size="18" fill="#146d62" font-weight="600" text-anchor="start">算式  /  0.6B</text>
+<text x="245" y="327" font-size="16" fill="#146d62" font-weight="500" text-anchor="middle">+41.7</text>
+<text x="324" y="327" font-size="16" fill="#146d62" font-weight="500" text-anchor="middle">+16.7</text>
+<line x1="597.7291666666666" y1="322" x2="712.1041666666667" y2="322" stroke="#146d62" stroke-width="3"/>
+<line x1="597.7291666666666" y1="315" x2="597.7291666666666" y2="329" stroke="#146d62" stroke-width="2"/>
+<line x1="712.1041666666667" y1="315" x2="712.1041666666667" y2="329" stroke="#146d62" stroke-width="2"/>
+<circle cx="654.9166666666666" cy="322" r="7" fill="#146d62"/>
+<text x="1082" y="327" font-size="16" fill="#146d62" font-weight="600" text-anchor="end">+29.2  [19.8, 38.5]</text>
+<text x="42" y="392" font-size="18" fill="#355a9e" font-weight="600" text-anchor="start">算式  /  1.7B</text>
+<text x="245" y="392" font-size="16" fill="#355a9e" font-weight="500" text-anchor="middle">+2.1</text>
+<text x="324" y="392" font-size="16" fill="#355a9e" font-weight="500" text-anchor="middle">+22.9</text>
+<line x1="515.125" y1="387" x2="591.375" y2="387" stroke="#355a9e" stroke-width="3"/>
+<line x1="515.125" y1="380" x2="515.125" y2="394" stroke="#355a9e" stroke-width="2"/>
+<line x1="591.375" y1="380" x2="591.375" y2="394" stroke="#355a9e" stroke-width="2"/>
+<circle cx="553.25" cy="387" r="7" fill="#355a9e"/>
+<text x="1082" y="392" font-size="16" fill="#355a9e" font-weight="600" text-anchor="end">+12.5  [6.2, 18.8]</text>
+<text x="42" y="457" font-size="18" fill="#146d62" font-weight="600" text-anchor="start">钥匙  /  0.6B</text>
+<text x="245" y="457" font-size="16" fill="#146d62" font-weight="500" text-anchor="middle">+29.2</text>
+<text x="324" y="457" font-size="16" fill="#146d62" font-weight="500" text-anchor="middle">+25.0</text>
+<line x1="578.6666666666666" y1="452" x2="705.75" y2="452" stroke="#146d62" stroke-width="3"/>
+<line x1="578.6666666666666" y1="445" x2="578.6666666666666" y2="459" stroke="#146d62" stroke-width="2"/>
+<line x1="705.75" y1="445" x2="705.75" y2="459" stroke="#146d62" stroke-width="2"/>
+<circle cx="642.2083333333333" cy="452" r="7" fill="#146d62"/>
+<text x="1082" y="457" font-size="16" fill="#146d62" font-weight="600" text-anchor="end">+27.1  [16.7, 37.5]</text>
+<text x="42" y="522" font-size="18" fill="#355a9e" font-weight="600" text-anchor="start">钥匙  /  1.7B</text>
+<text x="245" y="522" font-size="16" fill="#355a9e" font-weight="500" text-anchor="middle">+16.7</text>
+<text x="324" y="522" font-size="16" fill="#355a9e" font-weight="500" text-anchor="middle">+8.3</text>
+<line x1="477.0" y1="517" x2="642.2083333333333" y2="517" stroke="#355a9e" stroke-width="3"/>
+<line x1="477.0" y1="510" x2="477.0" y2="524" stroke="#355a9e" stroke-width="2"/>
+<line x1="642.2083333333333" y1="510" x2="642.2083333333333" y2="524" stroke="#355a9e" stroke-width="2"/>
+<circle cx="553.25" cy="517" r="7" fill="#355a9e"/>
+<text x="1082" y="522" font-size="16" fill="#355a9e" font-weight="600" text-anchor="end">+12.5  [0.0, 27.1]</text>
+<line x1="42" y1="601" x2="1088" y2="601" stroke="#ced8df" stroke-width="1"/>
+<text x="42" y="637" font-size="16" fill="#163349" font-weight="400" text-anchor="start">每个模型使用 48 道新算式和 24 道新钥匙题。误差线按底题配对重抽，两种接收条件共用底题。</text>
+<text x="42" y="674" font-size="16" fill="#536f81" font-weight="400" text-anchor="start">实验者已给出正确推导、正确选项和记录编号。各臂独立续写，无效输出按未选计。开发性检验。</text>
+</svg>

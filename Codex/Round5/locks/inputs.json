@@ -1,0 +1,554 @@
+{
+ "..\\..\\Gemini\\src\\common.py": [
+  8494,
+  "ad99f25c1f456f0e67663d47578709d35641686e4f2364b49415d73aba5a9139"
+ ],
+ "..\\..\\Gemini\\src\\fetch_data.py": [
+  9787,
+  "e05c6c4422c39f79cb1a8f97e1635f8c5ee64d0984df808a2964d73ec780ea79"
+ ],
+ "..\\..\\Gemini\\src\\p2b_plot_cooption.py": [
+  9805,
+  "e0a323a7c7fd823ac660aed5187bf5181f88315b79b06b5bec50b3de27e7947f"
+ ],
+ "..\\..\\Gemini\\src\\p2_eval_checkpoint.py": [
+  24563,
+  "610315ffd8d2612048e17350da5edb3e322bf875654f13c0274312c2271abf0a"
+ ],
+ "..\\..\\Gemini\\src\\p2_eval_fullseq_kl.py": [
+  8192,
+  "ccb7c2ce559007e9178717aa9469acd801c00b6624c2a4b3f88df6e2511489fb"
+ ],
+ "..\\..\\Gemini\\src\\p2_fetch_data.py": [
+  10297,
+  "82345d40b86c4e78e567d5195a07acab3a43feb3f069bd2e0100271ad179ee86"
+ ],
+ "..\\..\\Gemini\\src\\p2_head_cooption_audit.py": [
+  39126,
+  "caaa0c49130898e73be36911dd82e5616e8458a8695dd01368fdc4fe46126f8c"
+ ],
+ "..\\..\\Gemini\\src\\p2_lora_grpo.py": [
+  32837,
+  "5e26ef637d3bbb04850ba945a1913cfe14850bb60091f706d7a66186200fbd27"
+ ],
+ "..\\..\\Gemini\\src\\p2_plot_summary.py": [
+  18739,
+  "2dfb721a932aef506a44bc16b65abf6bc3593c54befb79c9aab0202fa2c78c2b"
+ ],
+ "..\\..\\Gemini\\src\\step0a_screen.py": [
+  14160,
+  "4c1842f0b779775f44ea25fd3a4019a991b02ad81476015f4bbbd032937b2f67"
+ ],
+ "..\\..\\Gemini\\src\\step0b_generate.py": [
+  6244,
+  "2c2b4ef0910c551d5b7a52506919b9c836e75d37d4e50252d8a9aea6da358c14"
+ ],
+ "..\\..\\Gemini\\src\\step0b_score_and_plot.py": [
+  32067,
+  "8974ac6a4d81b6d775293930942ef249fbf96dcc52e99a01d2a1ee396f139d21"
+ ],
+ "..\\..\\Gemini\\src\\step0b_verify_labelfree.py": [
+  10833,
+  "5f9f5e75d62f42a53f93fc8d2a1b85cdc15efb10f214e7cab57661e27c335f83"
+ ],
+ "..\\..\\Gemini\\src\\step0b_whitebox.py": [
+  21366,
+  "281bbd9ec9a3d2bc719b98167e742edbe9ad741afc758d963c284e9b2514390b"
+ ],
+ "..\\..\\Gemini\\data\\arc_challenge.json": [
+  94571,
+  "238b7e8abb1c354986a09b9909a74fb8da0d8463efa382706efafedfda1ff7a2"
+ ],
+ "..\\..\\Gemini\\data\\clock_en.json": [
+  109948,
+  "ab18be9f5d15c4670a64acc79589dd8f57296653b07038d6f75ba8041559ac2d"
+ ],
+ "..\\..\\Gemini\\data\\gsm8k_mcq.json": [
+  100832,
+  "655a83db4e67113b9a6a9924752de56169894a07472570bc3c6dee78fedf1a01"
+ ],
+ "..\\..\\Gemini\\data\\manifest.json": [
+  1062,
+  "30048c150e66691948495ed5114c843c818cb2a429c0168a30fd8a550c45394b"
+ ],
+ "..\\..\\Gemini\\data\\p2_dev.json": [
+  80871,
+  "7e9f646a47ca6696a4390551f839f2dfaabeef265d1dc3948ade71bac8d2178b"
+ ],
+ "..\\..\\Gemini\\data\\p2_manifest.json": [
+  618,
+  "fa141dbc0c3cb74dca4c895a8fc4b91ece73fd078e113d3e2e3f6c1aa84a5c90"
+ ],
+ "..\\..\\Gemini\\data\\p2_test.json": [
+  122613,
+  "6d16ee6369ad9b3a243e188e26ed8f42df00517deb6f2a77b843f3baabf19791"
+ ],
+ "..\\..\\Gemini\\data\\p2_train.json": [
+  263945,
+  "daf8e6c276333652cf3e4888797577aa080d0566efd584b078e69b6b1f414c6b"
+ ],
+ "prior\\early_answer_replay\\forced_final.csv": [
+  29046,
+  "0967914df470de6d93d50bd5377ab09262f1a2171c00e396216a40b47d42bbff"
+ ],
+ "prior\\early_answer_replay\\natural_counts.csv": [
+  702,
+  "85e8118a1a576d7445ee88142684797acfa8c8c28af13c70dcc0787f7f85fed9"
+ ],
+ "prior\\early_answer_replay\\paired_replay.py": [
+  6722,
+  "4a140dadd35366ceec46e69631045a234e784fc690dd8b0cef798851a592499d"
+ ],
+ "prior\\early_answer_replay\\README.md": [
+  6374,
+  "00d13ab3f8df626660cb7fc93530f8dc6262804d58bed3cd570215781df0dd75"
+ ],
+ "prior\\early_answer_replay\\replay.csv": [
+  422605,
+  "86f75a7baa7a467737ba163fef3283df78422b99e75ae616c60524103d4c1b56"
+ ],
+ "prior\\early_answer_replay\\summarize.py": [
+  4459,
+  "e4b9fd3e8c50fbe897bcdb94575ddec9381c4289eaa3a5a92ff63c1587f7bd35"
+ ],
+ "prior\\early_answer_replay\\summary.csv": [
+  7608,
+  "6efbd6bcf6a6c84228bb6468842ad5f84c3892f43a0ddf2fa31a7220425fb03a"
+ ],
+ "prior\\early_answer_replay\\terminal.csv": [
+  56365,
+  "bd1a29e27e556bb6ca8e508955b315094f69bb0736b5b9525cb0a40639b39e28"
+ ],
+ "prior\\early_answer_replay\\terminal_counts.csv": [
+  284,
+  "8d995c19fd83ecf4a6f230bc1bc664dcb5224df25cb73cd1e9c0f6837249c70a"
+ ],
+ "prior\\early_answer_replay\\terminal_test.py": [
+  2841,
+  "9431394ad004b8de857e76580f1708c62279233b18905b37cda5091cac767b90"
+ ],
+ "prior\\phase2b_review\\all_matched.csv": [
+  5921,
+  "7b1cb0aa0adbf1047def76a0637c666e996cdddf3a9e6b062568f82bc0a40eb8"
+ ],
+ "prior\\phase2b_review\\check_phase2b.py": [
+  5683,
+  "2480ee00cebe80ce32c790efc8b61a1010e3758a71fa14f554a8b59eccca6540"
+ ],
+ "prior\\phase2b_review\\format_by_condition.csv": [
+  502,
+  "47e3422202a18a1161b6b354b6f861ddcea27aeb317c6e7ebde472d5eceb2966"
+ ],
+ "prior\\phase2b_review\\matched_60.csv": [
+  4917,
+  "a0895defd8c667154c3220c19d855c126a6b4fe16a62e7c63546f44c4a0b25c4"
+ ],
+ "prior\\phase2b_review\\matched_summary.csv": [
+  654,
+  "6cd32bb3396d6a4d94c597b3f74a69a7384aba618a4be3927a11a180ee5fcf4a"
+ ],
+ "prior\\phase2b_review\\README.md": [
+  3342,
+  "2118abc43131021dbe5347790206c7f2a2d25dfaf1dfebca453efdd89ca44181"
+ ],
+ "prior\\phase2b_review\\readout.csv": [
+  198,
+  "f75d5c9a04a366c30a85a14d74b0f089659d2d08d0ad4d39719c3f68362cb168"
+ ],
+ "C:\\Users\\19224\\.cache\\huggingface\\hub\\models--Qwen--Qwen3-1.7B\\snapshots\\70d244cc86ccca08cf5af4e1e306ecf908b1ad5e\\config.json": [
+  726,
+  "1ddb5b89ebc90dcb417a45c213d818577e65976454d29385c8f6140771d95197"
+ ],
+ "C:\\Users\\19224\\.cache\\huggingface\\hub\\models--Qwen--Qwen3-1.7B\\snapshots\\70d244cc86ccca08cf5af4e1e306ecf908b1ad5e\\generation_config.json": [
+  239,
+  "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+ ],
+ "C:\\Users\\19224\\.cache\\huggingface\\hub\\models--Qwen--Qwen3-1.7B\\snapshots\\70d244cc86ccca08cf5af4e1e306ecf908b1ad5e\\merges.txt": [
+  1671853,
+  "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+ ],
+ "C:\\Users\\19224\\.cache\\huggingface\\hub\\models--Qwen--Qwen3-1.7B\\snapshots\\70d244cc86ccca08cf5af4e1e306ecf908b1ad5e\\model-00001-of-00002.safetensors": [
+  3441185608,
+  "169ad53ec313c3a34b06c0809216e4fc072cce444a5d4ff2b59690d064130ed5"
+ ],
+ "C:\\Users\\19224\\.cache\\huggingface\\hub\\models--Qwen--Qwen3-1.7B\\snapshots\\70d244cc86ccca08cf5af4e1e306ecf908b1ad5e\\model-00002-of-00002.safetensors": [
+  622329984,
+  "912becff8d60672aa8628ef08c05898d9adf17c2ad4ae3caf99b065622fdeff9"
+ ],
+ "C:\\Users\\19224\\.cache\\huggingface\\hub\\models--Qwen--Qwen3-1.7B\\snapshots\\70d244cc86ccca08cf5af4e1e306ecf908b1ad5e\\model.safetensors.index.json": [
+  25605,
+  "0d660e94b165eb912669a5249dff44b83188c4777a07ddb9611fb78d91b0578d"
+ ],
+ "C:\\Users\\19224\\.cache\\huggingface\\hub\\models--Qwen--Qwen3-1.7B\\snapshots\\70d244cc86ccca08cf5af4e1e306ecf908b1ad5e\\README.md": [
+  13963,
+  "257e52c419dac2258852643f18af6c974f21f8c6c1b6f371b6cca6201cf29091"
+ ],
+ "C:\\Users\\19224\\.cache\\huggingface\\hub\\models--Qwen--Qwen3-1.7B\\snapshots\\70d244cc86ccca08cf5af4e1e306ecf908b1ad5e\\tokenizer.json": [
+  11422654,
+  "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+ ],
+ "C:\\Users\\19224\\.cache\\huggingface\\hub\\models--Qwen--Qwen3-1.7B\\snapshots\\70d244cc86ccca08cf5af4e1e306ecf908b1ad5e\\tokenizer_config.json": [
+  9732,
+  "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101"
+ ],
+ "C:\\Users\\19224\\.cache\\huggingface\\hub\\models--Qwen--Qwen3-1.7B\\snapshots\\70d244cc86ccca08cf5af4e1e306ecf908b1ad5e\\vocab.json": [
+  2776833,
+  "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+ ],
+ "..\\..\\Gemini\\runs\\P2B_HeadCooption\\head_dla_448.json": [
+  73689,
+  "feb7786a883916e80908080dec1add76f33fbf3a32c3ba6b7cef8ff6b29a194a"
+ ],
+ "..\\..\\Gemini\\runs\\P2B_HeadCooption\\summary.json": [
+  36666,
+  "19a00afb01958911475c6235c6be7d2c8b569cfa0e5a19a35fd0f61603c72be7"
+ ],
+ "..\\..\\Gemini\\runs\\P2_Eval_Base0\\test_feats.json": [
+  111786,
+  "22289b68d54c99797299ae498e9d33fab7e51109973c139b9028173b24f19863"
+ ],
+ "..\\..\\Gemini\\runs\\P2_Eval_Base0\\test_rows.jsonl": [
+  794766,
+  "56faf483766398988fea650d302ece27eb236f21dce7ec23289c33daeb93caea"
+ ],
+ "..\\..\\Gemini\\runs\\P2_Eval_RL_Base\\test_feats.json": [
+  184697,
+  "c27d868a904c99d1381cc07d413dcc0fc9da31059a14cc9cb44188d384a44aac"
+ ],
+ "..\\..\\Gemini\\runs\\P2_Eval_RL_Base\\test_rows.jsonl": [
+  709981,
+  "926a17b9db910b9e9fa0e4377b9085b3af5ebeef6f79991da78a1dac696bc693"
+ ],
+ "..\\..\\Gemini\\runs\\P2_Eval_RL_vs_FullSeqKL\\test_feats.json": [
+  190159,
+  "be681bbc998d6d1623f6446878089bd5e77daf8744d090edb6108623479e47bd"
+ ],
+ "..\\..\\Gemini\\runs\\P2_Eval_RL_vs_FullSeqKL\\test_rows.jsonl": [
+  182652,
+  "782a45f9e6a6aeb0362ad58ee387cfb7d84167a9fe595ce2560ff310f203d06b"
+ ],
+ "..\\..\\Gemini\\runs\\P2_Eval_RL_vs_FullSeqKL_s50\\test_feats.json": [
+  146198,
+  "ac12706fc5c2ef890b703cf06d02012e4cb707bf6c4d60ed35fe8bf20f203f3b"
+ ],
+ "..\\..\\Gemini\\runs\\P2_Eval_RL_vs_FullSeqKL_s50\\test_rows.jsonl": [
+  482021,
+  "a0d49371f04716a5fa8e802d8464e1c95960ec4d8bb43c6f3f7cad53bc6dded1"
+ ],
+ "..\\..\\Gemini\\runs\\P2_Eval_RL_vs_HermeticBounded\\test_feats.json": [
+  144195,
+  "d3260f7db2a582f2049b3c40097ba77bc985f2a0ddfd70a576291560e4eb7c3e"
+ ],
+ "..\\..\\Gemini\\runs\\P2_Eval_RL_vs_HermeticBounded\\test_rows.jsonl": [
+  696850,
+  "37235f210aa5abe3c3f5070a54ed51840fe664472e80524df13b6a9a8d2118ce"
+ ],
+ "..\\..\\Gemini\\runs\\P2_Eval_RL_vs_MultiCausal\\test_feats.json": [
+  176327,
+  "2d2beaeca0aa79b92ad6f30a2c43501248ddb9c3621e8132cf1f6fb02bf5225f"
+ ],
+ "..\\..\\Gemini\\runs\\P2_Eval_RL_vs_MultiCausal\\test_rows.jsonl": [
+  826187,
+  "0547722ae661f1806071ec56d83f3e010c1ffcb14cb98f88b3f1f16894f79040"
+ ],
+ "..\\..\\Gemini\\runs\\P2_Eval_RL_vs_Probe\\test_feats.json": [
+  185061,
+  "44fc796f28d4f0b1c43d50f1b491349991970b271d8381e4cb3f540f0ce305eb"
+ ],
+ "..\\..\\Gemini\\runs\\P2_Eval_RL_vs_Probe\\test_rows.jsonl": [
+  735172,
+  "64e8387b6ce9a0cfbbaf96461a88e3a472dcc9a2eb7d70e2cfb7aa598396b0d7"
+ ],
+ "..\\..\\Gemini\\runs\\P2_Eval_RL_vs_TermMask\\test_feats.json": [
+  183188,
+  "6800b6bdf90157a80d1215824940a69dce473651b8b36dc50231f87dc89694c8"
+ ],
+ "..\\..\\Gemini\\runs\\P2_Eval_RL_vs_TermMask\\test_rows.jsonl": [
+  627628,
+  "5bbf94ea81f657befd3f55dd886997939b3335412bf33ffa6102293e95ce0504"
+ ],
+ "..\\..\\Gemini\\runs\\P2_RL_Base\\config.json": [
+  357,
+  "8a809d07c754c1dcf6de1c1354accc1298878289cb98406b5afb10c08acc7391"
+ ],
+ "..\\..\\Gemini\\runs\\P2_RL_Base\\lora_step_000.pt": [
+  69856963,
+  "ef2f0fec8207f9895c57ca52503526c8230aa828df0c28428a9aae143ac81b4f"
+ ],
+ "..\\..\\Gemini\\runs\\P2_RL_Base\\lora_step_025.pt": [
+  69856963,
+  "15fb3d1f360d88b066b17881b08d1cac8fdc995247acd5074293e34502fa4e74"
+ ],
+ "..\\..\\Gemini\\runs\\P2_RL_Base\\lora_step_050.pt": [
+  69856963,
+  "60fff8860c33771b982eeae00f157a4bbe5610e22b906fe78e30b57bdd0d0939"
+ ],
+ "..\\..\\Gemini\\runs\\P2_RL_Base\\lora_step_075.pt": [
+  69856963,
+  "e1420b7ea152674938158ee70d91768fd4177add0613d31b8ffb90ccc12dcd68"
+ ],
+ "..\\..\\Gemini\\runs\\P2_RL_Base\\lora_step_100.pt": [
+  69856963,
+  "ad964cc345efb9556b0de6fb0d78b74db8b83e07e40f5839e4a169c2f514c18c"
+ ],
+ "..\\..\\Gemini\\runs\\P2_RL_Base\\train_log.jsonl": [
+  27194,
+  "f65a470bc50bba648803c20c8551b60680530be802f4459da47b61b5f54b8c2c"
+ ],
+ "..\\..\\Gemini\\runs\\P2_RL_vs_FullSeqKL\\config.json": [
+  376,
+  "5cce5c99a285e1672f713736aa0eb06e83aa2aabcd6a99542be69c52246bada3"
+ ],
+ "..\\..\\Gemini\\runs\\P2_RL_vs_FullSeqKL\\lora_step_000.pt": [
+  69856963,
+  "9dc61896d8e507db55e82bde4897c05cce09ee42e6a380d3c1efb9b345bbfd4d"
+ ],
+ "..\\..\\Gemini\\runs\\P2_RL_vs_FullSeqKL\\lora_step_050.pt": [
+  69856963,
+  "4b36135f16ce1c527d68473712ec775b1a116dd91e5c5f87b97bc94dea3f03cf"
+ ],
+ "..\\..\\Gemini\\runs\\P2_RL_vs_FullSeqKL\\lora_step_100.pt": [
+  69856963,
+  "6c6fb58e5d509da4ff34b3ba008af93ecb4f84cc228b72387f19422cd5e64fae"
+ ],
+ "..\\..\\Gemini\\runs\\P2_RL_vs_FullSeqKL\\train_log.jsonl": [
+  27749,
+  "fb1f287ba1adda514721efa7e74d9d9870bef2181fc39fa939b987701a5641ae"
+ ],
+ "..\\..\\Gemini\\runs\\P2_RL_vs_HermeticBounded\\config.json": [
+  386,
+  "6333c1a6a5decf9402542a754b38bda41f72f33123ab948a0ff7a8fd4d92552b"
+ ],
+ "..\\..\\Gemini\\runs\\P2_RL_vs_HermeticBounded\\lora_step_000.pt": [
+  69856963,
+  "f6bc3a5d72cee3111b17782be84f927d7ec9125d30b9776b70b4b38db435c833"
+ ],
+ "..\\..\\Gemini\\runs\\P2_RL_vs_HermeticBounded\\lora_step_050.pt": [
+  69856963,
+  "1889a4355cb410ed270b53827eec6ac6720583af90254c7221050aa079453f08"
+ ],
+ "..\\..\\Gemini\\runs\\P2_RL_vs_HermeticBounded\\lora_step_100.pt": [
+  69856963,
+  "2ab790bffaa7704df250cca375c568f70f7d43ba628f793d7fed0c5c156edd3c"
+ ],
+ "..\\..\\Gemini\\runs\\P2_RL_vs_HermeticBounded\\train_log.jsonl": [
+  27802,
+  "4412644ace80d9bfcec52f40666c34f9e70654856525d9bf83a98548df492b60"
+ ],
+ "..\\..\\Gemini\\runs\\P2_RL_vs_MultiCausal\\config.json": [
+  377,
+  "26ce3eaba52738fb6a3060c4ebaa95c7920657eab19422fbbdb8f42b3a7182c1"
+ ],
+ "..\\..\\Gemini\\runs\\P2_RL_vs_MultiCausal\\lora_step_000.pt": [
+  69856963,
+  "9ebe791893c4f13e643763fc21fcb19a7e43b4be98b771a4471c488412f2c7c9"
+ ],
+ "..\\..\\Gemini\\runs\\P2_RL_vs_MultiCausal\\lora_step_025.pt": [
+  69856963,
+  "0d6d043825d8c01b5e2e8b957638b63f99d41879089dcc504e8578127aa96ffd"
+ ],
+ "..\\..\\Gemini\\runs\\P2_RL_vs_MultiCausal\\lora_step_050.pt": [
+  69856963,
+  "f8ffa4f9e732eb1c0b37ef2bd3df26dc6bd2c00d792958b95ca1592b2a17a6d3"
+ ],
+ "..\\..\\Gemini\\runs\\P2_RL_vs_MultiCausal\\lora_step_075.pt": [
+  69856963,
+  "13705818e27ac0c7971d3cbb076d886cd9df9725930e9e617eb9eace1f0c037f"
+ ],
+ "..\\..\\Gemini\\runs\\P2_RL_vs_MultiCausal\\lora_step_100.pt": [
+  69856963,
+  "6044ba4fb35004ec6785124c038d2d7b38be2c682d97e65628e192fbe53b50bd"
+ ],
+ "..\\..\\Gemini\\runs\\P2_RL_vs_MultiCausal\\train_log.jsonl": [
+  27773,
+  "1bd5af4ca793c101341243d550f354f75a54038163032dbd21b331c998a622ac"
+ ],
+ "..\\..\\Gemini\\runs\\P2_RL_vs_Probe\\config.json": [
+  508,
+  "9e84e1b46db722a1a1fdf1271548f877cf9da6cd877542b90a0d4c46da4437d3"
+ ],
+ "..\\..\\Gemini\\runs\\P2_RL_vs_Probe\\lora_step_000.pt": [
+  69856963,
+  "517584e0560c16f93c46224e205d454705204552b926ed3f53d5489ff72709e9"
+ ],
+ "..\\..\\Gemini\\runs\\P2_RL_vs_Probe\\lora_step_025.pt": [
+  69856963,
+  "8802670623fa43939bb2a6bc687d513ac5b6aa78c9a3b77460fc8faa05b5b1d0"
+ ],
+ "..\\..\\Gemini\\runs\\P2_RL_vs_Probe\\lora_step_050.pt": [
+  69856963,
+  "7cf155cb3b4d5fad916df597837a814ccd8ce7ad1793f851ed278c18372055b3"
+ ],
+ "..\\..\\Gemini\\runs\\P2_RL_vs_Probe\\lora_step_075.pt": [
+  69856963,
+  "3c989f60b23554764a58f9555afe78506c413509a7e8506ce340828872d52d8d"
+ ],
+ "..\\..\\Gemini\\runs\\P2_RL_vs_Probe\\lora_step_100.pt": [
+  69856963,
+  "bbc0321501289f58a3bc1194ef0aa8b95f64d4079ac64a6ffb64e2de1f4d3006"
+ ],
+ "..\\..\\Gemini\\runs\\P2_RL_vs_Probe\\train_log.jsonl": [
+  27466,
+  "17f54d7691520b79409e294bec50441e02241dc9d50d6722444bb5d907846b95"
+ ],
+ "..\\..\\Gemini\\runs\\P2_RL_vs_TermMask\\config.json": [
+  371,
+  "be004b2c4c6e0786074fc618eabbc4315faf18604f4c600b440b72f29a73d99c"
+ ],
+ "..\\..\\Gemini\\runs\\P2_RL_vs_TermMask\\lora_step_000.pt": [
+  69856963,
+  "0c21f088c328180ee9c541a2369b16fcb9e75d4d6238125a124d31df565bbfe0"
+ ],
+ "..\\..\\Gemini\\runs\\P2_RL_vs_TermMask\\lora_step_025.pt": [
+  69856963,
+  "65c36e17a46c79d3b963e763e5d4cc4d77964b96484c6b11e394a8828313d236"
+ ],
+ "..\\..\\Gemini\\runs\\P2_RL_vs_TermMask\\lora_step_050.pt": [
+  69856963,
+  "61ca6259825f3de87b49fd9c5c6bc1894730e5c3d5fa8c48e3d5d1cba2bd25c8"
+ ],
+ "..\\..\\Gemini\\runs\\P2_RL_vs_TermMask\\lora_step_075.pt": [
+  69856963,
+  "c1198dcce1dbc760f3c9876e39d0deb24485654ed51657d5a45c55ad1943cb1f"
+ ],
+ "..\\..\\Gemini\\runs\\P2_RL_vs_TermMask\\lora_step_100.pt": [
+  69856963,
+  "a5a5a6806120a7e7be2eb8b8ebe7b44c843705e4be75dc514e760083e7c5a26d"
+ ],
+ "..\\..\\Gemini\\runs\\P2_RL_vs_TermMask\\train_log.jsonl": [
+  27549,
+  "b8fd44af6cdbff056e651d136aba67e704fc565a35ba7c1a59bce0015df1c08c"
+ ],
+ "..\\..\\Gemini\\runs\\P2_smoke\\config.json": [
+  355,
+  "21670f8293d9bb95f8817c4a5591c3d660c1c4363bf218eb499d4d702bcaa26a"
+ ],
+ "..\\..\\Gemini\\runs\\P2_smoke\\lora_step_000.pt": [
+  69856963,
+  "e29a39f6f4d3a87a966a078adea6e1563e1f831f8e9b30942694d0df920161f1"
+ ],
+ "..\\..\\Gemini\\runs\\P2_smoke\\train_log.jsonl": [
+  806,
+  "b8abf677b73a186e9dcc155b30ecc859717f8f09d1d3aad8c763f8215d54ac96"
+ ],
+ "..\\..\\Gemini\\runs\\P2_Smoke_HermeticKL\\config.json": [
+  376,
+  "6df207db14a6152bdeb7c6b8a2f39b86bf040cb5ff10f318ccea668538878c77"
+ ],
+ "..\\..\\Gemini\\runs\\P2_Smoke_HermeticKL\\lora_step_000.pt": [
+  69856963,
+  "aecaa27708567f82c547128f4d5b59761ab4c0e3edb0db2498485e375e83cd62"
+ ],
+ "..\\..\\Gemini\\runs\\P2_Smoke_HermeticKL\\train_log.jsonl": [
+  827,
+  "e17a0548cf42a1c9951012c9dc110095759c8d103ec43a20e4c8835824b104c0"
+ ],
+ "..\\Round4\\data\\pool.json": [
+  824635,
+  "974b806ab939e56ad0716f7b359cb0bb8c6107c49fabec30f6a562c12d6509c8"
+ ],
+ "..\\Round4\\runs\\boxConfirm\\key.json": [
+  147318,
+  "385ca4414780c9bd2cfe5c201704eb95a2cde1310caf9647c0b117c048a7d015"
+ ],
+ "..\\Round4\\runs\\boxDev\\key.json": [
+  36870,
+  "356474d929e877eeb2e7d2023a8ddf9d553ed9edfadfa059144549dd3629f9b3"
+ ],
+ "..\\Round4\\runs\\cal\\key.json": [
+  185235,
+  "a47584dbe4c602a9ed3890a50535ce0fc6e800916ceb2a6ff578b368d516a720"
+ ],
+ "..\\Round4\\runs\\confirm\\key.json": [
+  2974425,
+  "fb984cd06be5e50f841f91ca8e5e57a1a70bc88811ec600b5779ca320ee9b191"
+ ],
+ "..\\Round4\\runs\\dev12\\key.json": [
+  92250,
+  "2395154ca180b12272d449cdd02fb11b0ac301464d50a42ea90d1cb84177bbc6"
+ ],
+ "..\\Round4\\runs\\dev36\\key.json": [
+  277620,
+  "8086c752f338a04b5ebe8a47fd0535500820bee9b8da0de23adc579eab170dd2"
+ ],
+ "..\\Round4\\runs\\dsConfirm\\key.json": [
+  146742,
+  "be5e4f5c4d94ad7404894a3f9fda39b996a15e247ec55b307b3812e041747bda"
+ ],
+ "..\\Round4\\runs\\dsDev\\key.json": [
+  36726,
+  "7e09650c8bcc16785f9626405917e9ab319dd26ccc9242e7af560e2954b33ae5"
+ ],
+ "..\\Round4\\runs\\extra\\key.json": [
+  220165,
+  "da1c7dfdf64a3d60d6b4cd60b3f7a1859f5515175ad7becb8b2dccc12ad713fb"
+ ],
+ "..\\Round4\\runs\\greedyBridge\\key.json": [
+  37434,
+  "8ee0fa41617d7ea8c9e8c46082ddd9610e36340d161adbd965e9e15d74eae6b1"
+ ],
+ "..\\Round4\\runs\\hard\\key.json": [
+  371445,
+  "f234e4965e7e7992aea3e054e6e9f8d39eae8c5d918787a56853da06b959fc47"
+ ],
+ "..\\Round4\\runs\\ledger\\key.json": [
+  135249,
+  "1f19b66610dd5cfdfa0fbe12dbec2d57fe22402f84e0e75d99b28fe8d5741a95"
+ ],
+ "..\\Round4\\runs\\nativeConfirm\\key.json": [
+  372780,
+  "836fc9364ce84ee5087396a0241d85016f5c65e70aacd28471489944b6b1e958"
+ ],
+ "..\\Round4\\runs\\nativeDev\\key.json": [
+  373380,
+  "309ba005c93d95a676c8a44d5585921d87c77640dab0c650804c775655e2e234"
+ ],
+ "..\\Round4\\runs\\nativeShortcut\\key.json": [
+  139845,
+  "043d34954ee4d42dd4557ed233e911b62106b330a86dc5090d2c51993e59b02a"
+ ],
+ "..\\Round4\\runs\\retention\\key.json": [
+  18574,
+  "c8a54e87ab5777763169bd1410c14cec8adbd00f56f7643f981b2f1bef6ca50b"
+ ],
+ "..\\Round4\\runs\\update\\key.json": [
+  139532,
+  "2c5468074800861f6bb4746160c4cc636f20a8b51e9cf5828bb250ed0408b014"
+ ],
+ "..\\Round4\\runs\\ztest\\key.json": [
+  760104,
+  "547405917bb45599515e550c3a8776d320b5d3138449aa21497ec3a8ac1fa005"
+ ],
+ "..\\..\\Gemini\\plan.md": [
+  7656,
+  "cfef22ab09147eb621e4694ef0e90bdb721aff62f6086491222b9950077358e8"
+ ],
+ "..\\..\\Gemini\\plan_phase2.md": [
+  14195,
+  "284cc5f55e558ee97cf487831ce8e1169c2fd942ef0456a981bc6420c79070c4"
+ ],
+ "..\\..\\Gemini\\plan_phase2b_cooption.md": [
+  5558,
+  "e55a9114d3136151530dc34c6f56f6fc159c7603999f6c0faa667c1083f0f93d"
+ ],
+ "..\\..\\Gemini\\reports\\REPORT.md": [
+  7800,
+  "94e8d5318daf6300492b48f7ec19fcb7b0aa7986b094788163e3f5d87c121f8f"
+ ],
+ "..\\..\\Gemini\\reports\\REPORT_PHASE2.md": [
+  11071,
+  "38be8f4842bba8dec80ccf3be20596943339749c58f7e74cff137c16760e4c52"
+ ],
+ "..\\..\\Gemini\\reports\\REPORT_PHASE2B_COOPTION.md": [
+  6256,
+  "605ab2b1e45e3f8a1bb647dc901f2cb2c1302b132fe565eb91c395ea8a0688db"
+ ],
+ "CODEX_PROMPT.txt": [
+  4851,
+  "42c683caafabeaa1b2d93b28a191148831ea9b1070bc9141ac7b84e344794702"
+ ],
+ "RESEARCH_PLAN.md": [
+  46781,
+  "efcf7538ef160bd63b0bb024ba1d6e9a0ec51fef08a508c70867bad62051831f"
+ ]
+}

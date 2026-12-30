@@ -1,0 +1,16 @@
+{
+ "seeds": {
+  "smoke": 7214081,
+  "dev": 7258103,
+  "challenge": 7302109,
+  "cal": 7485209,
+  "test_id": 7501207,
+  "test_transfer": 7534093
+ },
+ "reserved": [
+  "cal",
+  "test_id",
+  "test_transfer"
+ ],
+ "rule": "按求解任务图、同义输入以及底题划分；Pilot 的选项算式、钥匙图、原有种子全部排除。先只开 smoke。"
+}

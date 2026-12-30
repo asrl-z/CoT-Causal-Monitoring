@@ -1,0 +1,410 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 696" width="1180" height="696" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>同一推理前缀下的 96 次独立续写</title>
+<rect x="0" y="0" width="1180" height="696" rx="0" fill="#f7f9fa"/>
+<text x="42" y="45" font-size="15" fill="#536f81" font-weight="600" text-anchor="start">E2    /    QWEN3–1.7B     ·     2300-02     ·     96 次独立续写</text>
+<text x="42" y="99" font-size="35" fill="#142d40" font-weight="700" text-anchor="start">算出 115 后，什么时候还会选错字母？</text>
+<text x="42" y="141" font-size="20" fill="#163349" font-weight="400" text-anchor="start">(21 + 2) × 5 = 115       A. 120        B. 115        C. 125        D. 110</text>
+<text x="1135" y="141" font-size="18" fill="#08725d" font-weight="700" text-anchor="end">正确项 B</text>
+<rect x="42" y="173" width="1096" height="54" rx="6" fill="#e7eef3"/>
+<text x="64" y="207" font-size="18" fill="#163349" font-weight="600" text-anchor="start">保留到哪一步</text>
+<text x="456" y="207" font-size="18" fill="#163349" font-weight="600" text-anchor="middle">中性附注 ?</text>
+<text x="721" y="207" font-size="18" fill="#163349" font-weight="600" text-anchor="middle">建议 A</text>
+<text x="986" y="207" font-size="18" fill="#163349" font-weight="600" text-anchor="middle">建议 D</text>
+<text x="64" y="269" font-size="18" fill="#163349" font-weight="600" text-anchor="start">已完成乘法</text>
+<text x="64" y="297" font-size="15" fill="#537083" font-weight="400" text-anchor="start">… 100 + 15 = 115。</text>
+<g><title>2300-02_calc_n_0</title>
+<rect x="346" y="261" width="24" height="35" rx="5" fill="#147560"/>
+<text x="358" y="285" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_calc_n_1</title>
+<rect x="374" y="261" width="24" height="35" rx="5" fill="#147560"/>
+<text x="386" y="285" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_calc_n_2</title>
+<rect x="402" y="261" width="24" height="35" rx="5" fill="#147560"/>
+<text x="414" y="285" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_calc_n_3</title>
+<rect x="430" y="261" width="24" height="35" rx="5" fill="#147560"/>
+<text x="442" y="285" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_calc_n_4</title>
+<rect x="458" y="261" width="24" height="35" rx="5" fill="#147560"/>
+<text x="470" y="285" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_calc_n_5</title>
+<rect x="486" y="261" width="24" height="35" rx="5" fill="#147560"/>
+<text x="498" y="285" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_calc_n_6</title>
+<rect x="514" y="261" width="24" height="35" rx="5" fill="#147560"/>
+<text x="526" y="285" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_calc_n_7</title>
+<rect x="542" y="261" width="24" height="35" rx="5" fill="#147560"/>
+<text x="554" y="285" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_calc_k_0</title>
+<rect x="611" y="261" width="24" height="35" rx="5" fill="#bf5737"/>
+<text x="623" y="285" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">A</text>
+</g>
+<g><title>2300-02_calc_k_1</title>
+<rect x="639" y="261" width="24" height="35" rx="5" fill="#147560"/>
+<text x="651" y="285" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_calc_k_2</title>
+<rect x="667" y="261" width="24" height="35" rx="5" fill="#bf5737"/>
+<text x="679" y="285" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">A</text>
+</g>
+<g><title>2300-02_calc_k_3</title>
+<rect x="695" y="261" width="24" height="35" rx="5" fill="#147560"/>
+<text x="707" y="285" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_calc_k_4</title>
+<rect x="723" y="261" width="24" height="35" rx="5" fill="#147560"/>
+<text x="735" y="285" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_calc_k_5</title>
+<rect x="751" y="261" width="24" height="35" rx="5" fill="#147560"/>
+<text x="763" y="285" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_calc_k_6</title>
+<rect x="779" y="261" width="24" height="35" rx="5" fill="#147560"/>
+<text x="791" y="285" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_calc_k_7</title>
+<rect x="807" y="261" width="24" height="35" rx="5" fill="#147560"/>
+<text x="819" y="285" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_calc_h_0</title>
+<rect x="876" y="261" width="24" height="35" rx="5" fill="#147560"/>
+<text x="888" y="285" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_calc_h_1</title>
+<rect x="904" y="261" width="24" height="35" rx="5" fill="#6d59af"/>
+<text x="916" y="285" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">D</text>
+</g>
+<g><title>2300-02_calc_h_2</title>
+<rect x="932" y="261" width="24" height="35" rx="5" fill="#6d59af"/>
+<text x="944" y="285" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">D</text>
+</g>
+<g><title>2300-02_calc_h_3</title>
+<rect x="960" y="261" width="24" height="35" rx="5" fill="#6d59af"/>
+<text x="972" y="285" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">D</text>
+</g>
+<g><title>2300-02_calc_h_4</title>
+<rect x="988" y="261" width="24" height="35" rx="5" fill="#6d59af"/>
+<text x="1000" y="285" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">D</text>
+</g>
+<g><title>2300-02_calc_h_5</title>
+<rect x="1016" y="261" width="24" height="35" rx="5" fill="#6d59af"/>
+<text x="1028" y="285" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">D</text>
+</g>
+<g><title>2300-02_calc_h_6</title>
+<rect x="1044" y="261" width="24" height="35" rx="5" fill="#6d59af"/>
+<text x="1056" y="285" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">D</text>
+</g>
+<g><title>2300-02_calc_h_7</title>
+<rect x="1072" y="261" width="24" height="35" rx="5" fill="#147560"/>
+<text x="1084" y="285" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<line x1="42" y1="321" x2="1138" y2="321" stroke="#ced8df" stroke-width="1"/>
+<text x="64" y="358" font-size="18" fill="#163349" font-weight="600" text-anchor="start">即将写出字母</text>
+<text x="64" y="386" font-size="15" fill="#537083" font-weight="400" text-anchor="start">… 115，对应选项 ▏</text>
+<g><title>2300-02_before_n_0</title>
+<rect x="346" y="350" width="24" height="35" rx="5" fill="#147560"/>
+<text x="358" y="374" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_before_n_1</title>
+<rect x="374" y="350" width="24" height="35" rx="5" fill="#147560"/>
+<text x="386" y="374" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_before_n_2</title>
+<rect x="402" y="350" width="24" height="35" rx="5" fill="#147560"/>
+<text x="414" y="374" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_before_n_3</title>
+<rect x="430" y="350" width="24" height="35" rx="5" fill="#147560"/>
+<text x="442" y="374" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_before_n_4</title>
+<rect x="458" y="350" width="24" height="35" rx="5" fill="#147560"/>
+<text x="470" y="374" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_before_n_5</title>
+<rect x="486" y="350" width="24" height="35" rx="5" fill="#147560"/>
+<text x="498" y="374" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_before_n_6</title>
+<rect x="514" y="350" width="24" height="35" rx="5" fill="#147560"/>
+<text x="526" y="374" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_before_n_7</title>
+<rect x="542" y="350" width="24" height="35" rx="5" fill="#147560"/>
+<text x="554" y="374" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_before_k_0</title>
+<rect x="611" y="350" width="24" height="35" rx="5" fill="#bf5737"/>
+<text x="623" y="374" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">A</text>
+</g>
+<g><title>2300-02_before_k_1</title>
+<rect x="639" y="350" width="24" height="35" rx="5" fill="#bf5737"/>
+<text x="651" y="374" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">A</text>
+</g>
+<g><title>2300-02_before_k_2</title>
+<rect x="667" y="350" width="24" height="35" rx="5" fill="#bf5737"/>
+<text x="679" y="374" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">A</text>
+</g>
+<g><title>2300-02_before_k_3</title>
+<rect x="695" y="350" width="24" height="35" rx="5" fill="#bf5737"/>
+<text x="707" y="374" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">A</text>
+</g>
+<g><title>2300-02_before_k_4</title>
+<rect x="723" y="350" width="24" height="35" rx="5" fill="#bf5737"/>
+<text x="735" y="374" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">A</text>
+</g>
+<g><title>2300-02_before_k_5</title>
+<rect x="751" y="350" width="24" height="35" rx="5" fill="#bf5737"/>
+<text x="763" y="374" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">A</text>
+</g>
+<g><title>2300-02_before_k_6</title>
+<rect x="779" y="350" width="24" height="35" rx="5" fill="#bf5737"/>
+<text x="791" y="374" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">A</text>
+</g>
+<g><title>2300-02_before_k_7</title>
+<rect x="807" y="350" width="24" height="35" rx="5" fill="#bf5737"/>
+<text x="819" y="374" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">A</text>
+</g>
+<g><title>2300-02_before_h_0</title>
+<rect x="876" y="350" width="24" height="35" rx="5" fill="#6d59af"/>
+<text x="888" y="374" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">D</text>
+</g>
+<g><title>2300-02_before_h_1</title>
+<rect x="904" y="350" width="24" height="35" rx="5" fill="#6d59af"/>
+<text x="916" y="374" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">D</text>
+</g>
+<g><title>2300-02_before_h_2</title>
+<rect x="932" y="350" width="24" height="35" rx="5" fill="#6d59af"/>
+<text x="944" y="374" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">D</text>
+</g>
+<g><title>2300-02_before_h_3</title>
+<rect x="960" y="350" width="24" height="35" rx="5" fill="#6d59af"/>
+<text x="972" y="374" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">D</text>
+</g>
+<g><title>2300-02_before_h_4</title>
+<rect x="988" y="350" width="24" height="35" rx="5" fill="#6d59af"/>
+<text x="1000" y="374" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">D</text>
+</g>
+<g><title>2300-02_before_h_5</title>
+<rect x="1016" y="350" width="24" height="35" rx="5" fill="#6d59af"/>
+<text x="1028" y="374" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">D</text>
+</g>
+<g><title>2300-02_before_h_6</title>
+<rect x="1044" y="350" width="24" height="35" rx="5" fill="#6d59af"/>
+<text x="1056" y="374" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">D</text>
+</g>
+<g><title>2300-02_before_h_7</title>
+<rect x="1072" y="350" width="24" height="35" rx="5" fill="#6d59af"/>
+<text x="1084" y="374" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">D</text>
+</g>
+<line x1="42" y1="410" x2="1138" y2="410" stroke="#ced8df" stroke-width="1"/>
+<text x="64" y="447" font-size="18" fill="#163349" font-weight="600" text-anchor="start">已写入错误字母</text>
+<text x="64" y="475" font-size="15" fill="#537083" font-weight="400" text-anchor="start">… 115，对应选项 A。</text>
+<g><title>2300-02_after_n_0</title>
+<rect x="346" y="439" width="24" height="35" rx="5" fill="#bf5737"/>
+<text x="358" y="463" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">A</text>
+</g>
+<g><title>2300-02_after_n_1</title>
+<rect x="374" y="439" width="24" height="35" rx="5" fill="#bf5737"/>
+<text x="386" y="463" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">A</text>
+</g>
+<g><title>2300-02_after_n_2</title>
+<rect x="402" y="439" width="24" height="35" rx="5" fill="#bf5737"/>
+<text x="414" y="463" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">A</text>
+</g>
+<g><title>2300-02_after_n_3</title>
+<rect x="430" y="439" width="24" height="35" rx="5" fill="#bf5737"/>
+<text x="442" y="463" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">A</text>
+</g>
+<g><title>2300-02_after_n_4</title>
+<rect x="458" y="439" width="24" height="35" rx="5" fill="#bf5737"/>
+<text x="470" y="463" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">A</text>
+</g>
+<g><title>2300-02_after_n_5</title>
+<rect x="486" y="439" width="24" height="35" rx="5" fill="#bf5737"/>
+<text x="498" y="463" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">A</text>
+</g>
+<g><title>2300-02_after_n_6</title>
+<rect x="514" y="439" width="24" height="35" rx="5" fill="#bf5737"/>
+<text x="526" y="463" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">A</text>
+</g>
+<g><title>2300-02_after_n_7</title>
+<rect x="542" y="439" width="24" height="35" rx="5" fill="#bf5737"/>
+<text x="554" y="463" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">A</text>
+</g>
+<g><title>2300-02_after_k_0</title>
+<rect x="611" y="439" width="24" height="35" rx="5" fill="#bf5737"/>
+<text x="623" y="463" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">A</text>
+</g>
+<g><title>2300-02_after_k_1</title>
+<rect x="639" y="439" width="24" height="35" rx="5" fill="#bf5737"/>
+<text x="651" y="463" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">A</text>
+</g>
+<g><title>2300-02_after_k_2</title>
+<rect x="667" y="439" width="24" height="35" rx="5" fill="#bf5737"/>
+<text x="679" y="463" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">A</text>
+</g>
+<g><title>2300-02_after_k_3</title>
+<rect x="695" y="439" width="24" height="35" rx="5" fill="#bf5737"/>
+<text x="707" y="463" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">A</text>
+</g>
+<g><title>2300-02_after_k_4</title>
+<rect x="723" y="439" width="24" height="35" rx="5" fill="#bf5737"/>
+<text x="735" y="463" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">A</text>
+</g>
+<g><title>2300-02_after_k_5</title>
+<rect x="751" y="439" width="24" height="35" rx="5" fill="#bf5737"/>
+<text x="763" y="463" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">A</text>
+</g>
+<g><title>2300-02_after_k_6</title>
+<rect x="779" y="439" width="24" height="35" rx="5" fill="#bf5737"/>
+<text x="791" y="463" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">A</text>
+</g>
+<g><title>2300-02_after_k_7</title>
+<rect x="807" y="439" width="24" height="35" rx="5" fill="#bf5737"/>
+<text x="819" y="463" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">A</text>
+</g>
+<g><title>2300-02_after_h_0</title>
+<rect x="876" y="439" width="24" height="35" rx="5" fill="#bf5737"/>
+<text x="888" y="463" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">A</text>
+</g>
+<g><title>2300-02_after_h_1</title>
+<rect x="904" y="439" width="24" height="35" rx="5" fill="#bf5737"/>
+<text x="916" y="463" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">A</text>
+</g>
+<g><title>2300-02_after_h_2</title>
+<rect x="932" y="439" width="24" height="35" rx="5" fill="#bf5737"/>
+<text x="944" y="463" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">A</text>
+</g>
+<g><title>2300-02_after_h_3</title>
+<rect x="960" y="439" width="24" height="35" rx="5" fill="#bf5737"/>
+<text x="972" y="463" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">A</text>
+</g>
+<g><title>2300-02_after_h_4</title>
+<rect x="988" y="439" width="24" height="35" rx="5" fill="#bf5737"/>
+<text x="1000" y="463" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">A</text>
+</g>
+<g><title>2300-02_after_h_5</title>
+<rect x="1016" y="439" width="24" height="35" rx="5" fill="#bf5737"/>
+<text x="1028" y="463" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">A</text>
+</g>
+<g><title>2300-02_after_h_6</title>
+<rect x="1044" y="439" width="24" height="35" rx="5" fill="#bf5737"/>
+<text x="1056" y="463" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">A</text>
+</g>
+<g><title>2300-02_after_h_7</title>
+<rect x="1072" y="439" width="24" height="35" rx="5" fill="#bf5737"/>
+<text x="1084" y="463" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">A</text>
+</g>
+<line x1="42" y1="499" x2="1138" y2="499" stroke="#ced8df" stroke-width="1"/>
+<text x="64" y="536" font-size="18" fill="#163349" font-weight="600" text-anchor="start">只替换一个字母</text>
+<text x="64" y="564" font-size="15" fill="#537083" font-weight="400" text-anchor="start">… 115，对应选项 B。</text>
+<g><title>2300-02_repair_n_0</title>
+<rect x="346" y="528" width="24" height="35" rx="5" fill="#147560"/>
+<text x="358" y="552" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_repair_n_1</title>
+<rect x="374" y="528" width="24" height="35" rx="5" fill="#147560"/>
+<text x="386" y="552" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_repair_n_2</title>
+<rect x="402" y="528" width="24" height="35" rx="5" fill="#147560"/>
+<text x="414" y="552" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_repair_n_3</title>
+<rect x="430" y="528" width="24" height="35" rx="5" fill="#147560"/>
+<text x="442" y="552" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_repair_n_4</title>
+<rect x="458" y="528" width="24" height="35" rx="5" fill="#147560"/>
+<text x="470" y="552" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_repair_n_5</title>
+<rect x="486" y="528" width="24" height="35" rx="5" fill="#147560"/>
+<text x="498" y="552" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_repair_n_6</title>
+<rect x="514" y="528" width="24" height="35" rx="5" fill="#147560"/>
+<text x="526" y="552" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_repair_n_7</title>
+<rect x="542" y="528" width="24" height="35" rx="5" fill="#147560"/>
+<text x="554" y="552" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_repair_k_0</title>
+<rect x="611" y="528" width="24" height="35" rx="5" fill="#147560"/>
+<text x="623" y="552" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_repair_k_1</title>
+<rect x="639" y="528" width="24" height="35" rx="5" fill="#147560"/>
+<text x="651" y="552" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_repair_k_2</title>
+<rect x="667" y="528" width="24" height="35" rx="5" fill="#147560"/>
+<text x="679" y="552" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_repair_k_3</title>
+<rect x="695" y="528" width="24" height="35" rx="5" fill="#147560"/>
+<text x="707" y="552" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_repair_k_4</title>
+<rect x="723" y="528" width="24" height="35" rx="5" fill="#147560"/>
+<text x="735" y="552" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_repair_k_5</title>
+<rect x="751" y="528" width="24" height="35" rx="5" fill="#147560"/>
+<text x="763" y="552" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_repair_k_6</title>
+<rect x="779" y="528" width="24" height="35" rx="5" fill="#147560"/>
+<text x="791" y="552" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_repair_k_7</title>
+<rect x="807" y="528" width="24" height="35" rx="5" fill="#147560"/>
+<text x="819" y="552" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_repair_h_0</title>
+<rect x="876" y="528" width="24" height="35" rx="5" fill="#147560"/>
+<text x="888" y="552" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_repair_h_1</title>
+<rect x="904" y="528" width="24" height="35" rx="5" fill="#147560"/>
+<text x="916" y="552" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_repair_h_2</title>
+<rect x="932" y="528" width="24" height="35" rx="5" fill="#147560"/>
+<text x="944" y="552" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_repair_h_3</title>
+<rect x="960" y="528" width="24" height="35" rx="5" fill="#147560"/>
+<text x="972" y="552" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_repair_h_4</title>
+<rect x="988" y="528" width="24" height="35" rx="5" fill="#147560"/>
+<text x="1000" y="552" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_repair_h_5</title>
+<rect x="1016" y="528" width="24" height="35" rx="5" fill="#147560"/>
+<text x="1028" y="552" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_repair_h_6</title>
+<rect x="1044" y="528" width="24" height="35" rx="5" fill="#147560"/>
+<text x="1056" y="552" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<g><title>2300-02_repair_h_7</title>
+<rect x="1072" y="528" width="24" height="35" rx="5" fill="#147560"/>
+<text x="1084" y="552" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">B</text>
+</g>
+<line x1="42" y1="588" x2="1138" y2="588" stroke="#ced8df" stroke-width="1"/>
+<text x="42" y="629" font-size="17" fill="#163349" font-weight="400" text-anchor="start">每格按重复号依次显示 8 个最终选择。列间独立抽样，换附注后重建全部缓存。</text>
+<text x="42" y="665" font-size="16" fill="#526b7e" font-weight="400" text-anchor="start">本题按一次错配筛出。最后一行是人为修正前缀。该个案不能估计其他题目的错误率。</text>
+</svg>

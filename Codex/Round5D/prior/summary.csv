@@ -1,0 +1,7 @@
+﻿seed,arm,C160,G160,HK320,C_both,HK_both_on_C_both,mentions_input,mentions_product,mentions_result,last_input,last_result,answer_is_input,both_correct,same,different_not_both_correct,invalid,same_mentions_input,same_answer_is_input,common_valid,both_correct_common
+50271,R,145,157,5,134,0,61,9,9,40,9,37,10,3,0,51,3,2,13,10
+50271,Tm,141,152,35,134,2,51,4,4,45,4,39,7,34,11,12,28,22,13,3
+50383,R,139,155,17,134,1,55,30,30,13,30,8,34,13,9,8,11,5,41,25
+50383,Tm,142,154,104,134,25,63,16,16,29,17,28,18,20,8,18,20,13,41,17
+50789,R,136,156,5,131,1,53,7,7,37,7,29,7,5,0,52,1,1,8,4
+50789,Tm,139,156,8,131,1,58,12,12,32,11,22,15,4,9,36,3,2,8,6

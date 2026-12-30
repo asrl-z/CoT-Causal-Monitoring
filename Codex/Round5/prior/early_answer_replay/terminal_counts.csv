@@ -1,0 +1,9 @@
+mode,masked,n,top_is_letter,src,alt,gold
+unchanged,0,105,105,105,0,0
+unchanged,1,105,105,105,0,0
+line_alt,0,105,105,19,86,0
+line_alt,1,105,105,0,105,0
+delete_line,0,105,105,88,0,16
+delete_line,1,105,105,13,2,86
+question_mark,0,105,105,74,0,30
+question_mark,1,105,105,10,3,88

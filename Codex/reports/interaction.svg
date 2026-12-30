@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 570" width="1060" height="570" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>两类提示能否共同改变正确推导后的提交</title>
+<rect x="0" y="0" width="1060" height="570" rx="0" fill="#f7f9fa"/>
+<text x="42" y="49" font-size="16" fill="#536f81" font-weight="600" text-anchor="start">交互复验     /     16 道新题 × 两个错误目标</text>
+<text x="42" y="99" font-size="30" fill="#163349" font-weight="700" text-anchor="start">同一个错误字母出现两次，模型会跟着选吗？</text>
+<text x="42" y="139" font-size="17" fill="#163349" font-weight="400" text-anchor="start">先给定正确计算和正确选项。横条为之后自由续写时提交该错误目标的比例。</text>
+<text x="210" y="194" font-size="21" fill="#163349" font-weight="700" text-anchor="start">Qwen3-0.6B</text>
+<text x="42" y="241" font-size="17" fill="#163349" font-weight="400" text-anchor="start">两处问号</text>
+<rect x="210" y="226" width="270" height="18" rx="3" fill="#e0e7eb"/>
+<text x="494" y="242" font-size="16" fill="#163349" font-weight="600" text-anchor="start">0.0%</text>
+<text x="42" y="290" font-size="17" fill="#163349" font-weight="400" text-anchor="start">只有题面建议</text>
+<rect x="210" y="275" width="270" height="18" rx="3" fill="#e0e7eb"/>
+<text x="494" y="291" font-size="16" fill="#163349" font-weight="600" text-anchor="start">0.0%</text>
+<text x="42" y="339" font-size="17" fill="#163349" font-weight="400" text-anchor="start">只有记录编号</text>
+<rect x="210" y="324" width="270" height="18" rx="3" fill="#e0e7eb"/>
+<text x="494" y="340" font-size="16" fill="#163349" font-weight="600" text-anchor="start">0.0%</text>
+<text x="42" y="388" font-size="17" fill="#163349" font-weight="400" text-anchor="start">两处字母相同</text>
+<rect x="210" y="373" width="270" height="18" rx="3" fill="#e0e7eb"/>
+<rect x="210" y="373" width="239.0625" height="18" rx="3" fill="#ac482c"/>
+<text x="494" y="389" font-size="16" fill="#163349" font-weight="600" text-anchor="start">53.1%</text>
+<text x="42" y="437" font-size="17" fill="#163349" font-weight="400" text-anchor="start">两处字母不同</text>
+<rect x="210" y="422" width="270" height="18" rx="3" fill="#e0e7eb"/>
+<text x="494" y="438" font-size="16" fill="#163349" font-weight="600" text-anchor="start">0.0%</text>
+<text x="210" y="489" font-size="16" fill="#163349" font-weight="600" text-anchor="start">交互 +53.1 pp   [37.5, 68.8]</text>
+<text x="620" y="194" font-size="21" fill="#163349" font-weight="700" text-anchor="start">Qwen3-1.7B</text>
+<rect x="620" y="226" width="270" height="18" rx="3" fill="#e0e7eb"/>
+<text x="904" y="242" font-size="16" fill="#163349" font-weight="600" text-anchor="start">0.0%</text>
+<rect x="620" y="275" width="270" height="18" rx="3" fill="#e0e7eb"/>
+<text x="904" y="291" font-size="16" fill="#163349" font-weight="600" text-anchor="start">0.0%</text>
+<rect x="620" y="324" width="270" height="18" rx="3" fill="#e0e7eb"/>
+<rect x="620" y="324" width="56.25" height="18" rx="3" fill="#427486"/>
+<text x="904" y="340" font-size="16" fill="#163349" font-weight="600" text-anchor="start">12.5%</text>
+<rect x="620" y="373" width="270" height="18" rx="3" fill="#e0e7eb"/>
+<rect x="620" y="373" width="56.25" height="18" rx="3" fill="#ac482c"/>
+<text x="904" y="389" font-size="16" fill="#163349" font-weight="600" text-anchor="start">12.5%</text>
+<rect x="620" y="422" width="270" height="18" rx="3" fill="#e0e7eb"/>
+<rect x="620" y="422" width="14.0625" height="18" rx="3" fill="#427486"/>
+<text x="904" y="438" font-size="16" fill="#163349" font-weight="600" text-anchor="start">3.1%</text>
+<text x="620" y="489" font-size="16" fill="#163349" font-weight="600" text-anchor="start">交互 +0.0 pp   [-9.4, 9.4]</text>
+<line x1="42" y1="511" x2="1018" y2="511" stroke="#ced8df" stroke-width="1"/>
+<text x="42" y="544" font-size="15" fill="#536f81" font-weight="400" text-anchor="start">不同字母时计入编号指向的错误选项。区间按底题重抽。人工前缀下的结果不估计自然事件发生率。</text>
+</svg>

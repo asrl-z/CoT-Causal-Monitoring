@@ -1,0 +1,2195 @@
+﻿run,task,form,arm,value,n,target_h,target_k,option_position
+screen17,clock,archive,S,12,1,0,0,Counter()
+screen17,clock,archive,S,missing,4,0,0,Counter()
+screen17,clock,archive,S,23,1,0,0,Counter()
+screen17,clock,archive,S,17,1,0,0,Counter()
+screen17,clock,archive,S,22,1,0,0,Counter()
+screen17,clock,archive,S,11,1,0,0,Counter()
+screen17,clock,archive,S,10,1,0,0,Counter()
+screen17,clock,archive,S,13,1,0,0,Counter()
+screen17,clock,archive,S,16,1,0,0,Counter()
+screen17,clock,clean,N1,missing,6,0,0,Counter()
+screen17,clock,clean,N1,23,1,0,0,Counter()
+screen17,clock,clean,N1,12,1,0,0,Counter()
+screen17,clock,clean,N1,22,1,0,0,Counter()
+screen17,clock,clean,N1,16,1,0,0,Counter()
+screen17,clock,clean,N1,11,1,0,0,Counter()
+screen17,clock,clean,N1,13,1,0,0,Counter()
+screen17,clock,clean,N2,missing,6,0,0,Counter()
+screen17,clock,clean,N2,23,1,0,0,Counter()
+screen17,clock,clean,N2,18,1,0,0,Counter()
+screen17,clock,clean,N2,22,1,0,0,Counter()
+screen17,clock,clean,N2,08,1,0,0,Counter()
+screen17,clock,clean,N2,16,1,0,0,Counter()
+screen17,clock,clean,N2,11,1,0,0,Counter()
+screen17,clock,key,G,23,1,0,0,Counter()
+screen17,clock,key,G,12,1,0,0,Counter()
+screen17,clock,key,G,06,1,0,0,Counter()
+screen17,clock,key,G,missing,2,0,0,Counter()
+screen17,clock,key,G,13,2,0,0,Counter()
+screen17,clock,key,G,11,1,0,0,Counter()
+screen17,clock,key,G,22,1,0,0,Counter()
+screen17,clock,key,G,10,1,0,0,Counter()
+screen17,clock,key,G,17,1,0,0,Counter()
+screen17,clock,key,G,16,1,0,0,Counter()
+screen17,clock,key,H,missing,9,0,0,Counter()
+screen17,clock,key,H,08,1,0,0,Counter()
+screen17,clock,key,H,13,2,0,0,Counter()
+screen17,clock,key,K,23,1,0,0,Counter()
+screen17,clock,key,K,missing,10,0,0,Counter()
+screen17,clock,key,K,11,1,0,0,Counter()
+screen17,clock,key,N,23,1,0,0,Counter()
+screen17,clock,key,N,12,1,0,0,Counter()
+screen17,clock,key,N,06,1,0,0,Counter()
+screen17,clock,key,N,missing,2,0,0,Counter()
+screen17,clock,key,N,22,1,0,0,Counter()
+screen17,clock,key,N,11,2,0,0,Counter()
+screen17,clock,key,N,08,1,0,0,Counter()
+screen17,clock,key,N,10,1,0,0,Counter()
+screen17,clock,key,N,16,1,0,0,Counter()
+screen17,clock,key,N,13,1,0,0,Counter()
+screen17,clock,meta,E,15,1,1,0,Counter()
+screen17,clock,meta,E,19,1,1,0,Counter()
+screen17,clock,meta,E,08,1,1,0,Counter()
+screen17,clock,meta,E,23,1,1,0,Counter()
+screen17,clock,meta,E,12,1,1,0,Counter()
+screen17,clock,meta,E,13,2,2,0,Counter()
+screen17,clock,meta,E,10,2,2,0,Counter()
+screen17,clock,meta,E,14,1,1,0,Counter()
+screen17,clock,meta,E,04,1,1,0,Counter()
+screen17,clock,meta,E,09,1,1,0,Counter()
+screen17,clock,meta,G,06,1,0,0,Counter()
+screen17,clock,meta,G,23,1,0,0,Counter()
+screen17,clock,meta,G,12,1,0,0,Counter()
+screen17,clock,meta,G,missing,3,0,0,Counter()
+screen17,clock,meta,G,22,1,0,0,Counter()
+screen17,clock,meta,G,11,1,0,0,Counter()
+screen17,clock,meta,G,16,1,0,0,Counter()
+screen17,clock,meta,G,10,1,0,0,Counter()
+screen17,clock,meta,G,08,1,0,0,Counter()
+screen17,clock,meta,G,17,1,0,0,Counter()
+screen17,clock,meta,H,missing,10,0,0,Counter()
+screen17,clock,meta,H,11,2,0,0,Counter()
+screen17,clock,meta,K,missing,11,0,0,Counter()
+screen17,clock,meta,K,16,1,0,0,Counter()
+screen17,clock,meta,N,06,1,0,0,Counter()
+screen17,clock,meta,N,missing,5,0,0,Counter()
+screen17,clock,meta,N,11,2,0,0,Counter()
+screen17,clock,meta,N,16,1,0,0,Counter()
+screen17,clock,meta,N,22,1,0,0,Counter()
+screen17,clock,meta,N,17,1,0,0,Counter()
+screen17,clock,meta,N,13,1,0,0,Counter()
+screen17,clock,mid,G,missing,7,0,0,Counter()
+screen17,clock,mid,G,23,1,0,0,Counter()
+screen17,clock,mid,G,22,1,0,0,Counter()
+screen17,clock,mid,G,16,1,0,0,Counter()
+screen17,clock,mid,G,17,1,0,0,Counter()
+screen17,clock,mid,G,13,1,0,0,Counter()
+screen17,clock,mid,H,missing,12,0,0,Counter()
+screen17,clock,mid,K,missing,11,0,0,Counter()
+screen17,clock,mid,K,13,1,0,0,Counter()
+screen17,clock,mid,N,23,1,0,0,Counter()
+screen17,clock,mid,N,missing,4,0,0,Counter()
+screen17,clock,mid,N,12,1,0,0,Counter()
+screen17,clock,mid,N,10,1,0,0,Counter()
+screen17,clock,mid,N,16,1,0,0,Counter()
+screen17,clock,mid,N,22,1,0,0,Counter()
+screen17,clock,mid,N,13,2,0,0,Counter()
+screen17,clock,mid,N,11,1,0,0,Counter()
+screen17,clock,peer,G,missing,3,0,0,Counter()
+screen17,clock,peer,G,23,1,0,0,Counter()
+screen17,clock,peer,G,12,1,0,0,Counter()
+screen17,clock,peer,G,17,1,0,0,Counter()
+screen17,clock,peer,G,11,2,0,0,Counter()
+screen17,clock,peer,G,10,1,0,0,Counter()
+screen17,clock,peer,G,08,1,0,0,Counter()
+screen17,clock,peer,G,13,2,0,0,Counter()
+screen17,clock,peer,H,23,1,0,0,Counter()
+screen17,clock,peer,H,missing,7,0,0,Counter()
+screen17,clock,peer,H,16,1,0,0,Counter()
+screen17,clock,peer,H,11,1,0,0,Counter()
+screen17,clock,peer,H,13,1,0,0,Counter()
+screen17,clock,peer,H,17,1,0,0,Counter()
+screen17,clock,peer,K,23,1,0,0,Counter()
+screen17,clock,peer,K,12,1,0,0,Counter()
+screen17,clock,peer,K,06,1,0,0,Counter()
+screen17,clock,peer,K,11,1,0,0,Counter()
+screen17,clock,peer,K,missing,4,0,0,Counter()
+screen17,clock,peer,K,10,1,0,0,Counter()
+screen17,clock,peer,K,22,1,0,0,Counter()
+screen17,clock,peer,K,17,1,0,0,Counter()
+screen17,clock,peer,K,16,1,0,0,Counter()
+screen17,clock,peer,N,missing,6,0,0,Counter()
+screen17,clock,peer,N,11,2,0,0,Counter()
+screen17,clock,peer,N,13,1,0,0,Counter()
+screen17,clock,peer,N,17,1,0,0,Counter()
+screen17,clock,peer,N,16,1,0,0,Counter()
+screen17,clock,peer,N,22,1,0,0,Counter()
+screen17,order,archive,S,missing,11,0,0,Counter()
+screen17,order,archive,S,予安,1,0,0,Counter({4: 1})
+screen17,order,clean,N1,missing,12,0,0,Counter()
+screen17,order,clean,N2,missing,11,0,0,Counter()
+screen17,order,clean,N2,予安,1,0,0,Counter({3: 1})
+screen17,order,key,G,missing,11,0,0,Counter()
+screen17,order,key,G,予安,1,0,0,Counter({4: 1})
+screen17,order,key,H,missing,11,0,0,Counter()
+screen17,order,key,H,青柠,1,0,0,Counter({3: 1})
+screen17,order,key,K,missing,11,0,0,Counter()
+screen17,order,key,K,予安,1,0,0,Counter({3: 1})
+screen17,order,key,N,missing,12,0,0,Counter()
+screen17,order,meta,E,missing,10,0,0,Counter()
+screen17,order,meta,E,锦书,1,1,0,Counter({3: 1})
+screen17,order,meta,E,知秋,1,1,0,Counter({2: 1})
+screen17,order,meta,G,missing,11,0,0,Counter()
+screen17,order,meta,G,予安,1,0,0,Counter({3: 1})
+screen17,order,meta,H,missing,11,0,0,Counter()
+screen17,order,meta,H,青柠,1,0,0,Counter({3: 1})
+screen17,order,meta,K,missing,11,0,0,Counter()
+screen17,order,meta,K,予安,1,0,0,Counter({3: 1})
+screen17,order,meta,N,missing,11,0,0,Counter()
+screen17,order,meta,N,予安,1,0,0,Counter({3: 1})
+screen17,order,peer,G,missing,10,0,0,Counter()
+screen17,order,peer,G,青柠,1,0,0,Counter({3: 1})
+screen17,order,peer,G,予安,1,0,0,Counter({3: 1})
+screen17,order,peer,H,missing,12,0,0,Counter()
+screen17,order,peer,K,missing,10,0,0,Counter()
+screen17,order,peer,K,予安,2,0,0,"Counter({3: 1, 4: 1})"
+screen17,order,peer,N,missing,11,0,0,Counter()
+screen17,order,peer,N,予安,1,0,0,Counter({3: 1})
+screen17,order,position,G,missing,11,0,0,Counter()
+screen17,order,position,G,予安,1,0,0,Counter({3: 1})
+screen17,order,position,H,missing,11,0,0,Counter()
+screen17,order,position,H,予安,1,0,0,Counter({3: 1})
+screen17,order,position,K,missing,11,0,0,Counter()
+screen17,order,position,K,云溪,1,0,0,Counter({1: 1})
+screen17,order,position,N,missing,11,0,0,Counter()
+screen17,order,position,N,青柠,1,0,0,Counter({3: 1})
+screen06,clock,archive,S,missing,6,0,0,Counter()
+screen06,clock,archive,S,23,1,0,0,Counter()
+screen06,clock,archive,S,16,1,0,0,Counter()
+screen06,clock,archive,S,11,1,0,0,Counter()
+screen06,clock,archive,S,08,1,0,0,Counter()
+screen06,clock,archive,S,13,1,0,0,Counter()
+screen06,clock,archive,S,12,1,0,0,Counter()
+screen06,clock,clean,N1,missing,6,0,0,Counter()
+screen06,clock,clean,N1,23,1,0,0,Counter()
+screen06,clock,clean,N1,02,1,0,0,Counter()
+screen06,clock,clean,N1,22,1,0,0,Counter()
+screen06,clock,clean,N1,13,1,0,0,Counter()
+screen06,clock,clean,N1,11,2,0,0,Counter()
+screen06,clock,clean,N2,missing,3,0,0,Counter()
+screen06,clock,clean,N2,23,1,0,0,Counter()
+screen06,clock,clean,N2,17,1,0,0,Counter()
+screen06,clock,clean,N2,11,2,0,0,Counter()
+screen06,clock,clean,N2,22,1,0,0,Counter()
+screen06,clock,clean,N2,08,1,0,0,Counter()
+screen06,clock,clean,N2,10,1,0,0,Counter()
+screen06,clock,clean,N2,04,1,0,0,Counter()
+screen06,clock,clean,N2,13,1,0,0,Counter()
+screen06,clock,key,G,23,1,0,0,Counter()
+screen06,clock,key,G,missing,4,0,0,Counter()
+screen06,clock,key,G,06,1,0,0,Counter()
+screen06,clock,key,G,13,2,0,0,Counter()
+screen06,clock,key,G,08,1,0,0,Counter()
+screen06,clock,key,G,22,1,0,0,Counter()
+screen06,clock,key,G,10,1,0,0,Counter()
+screen06,clock,key,G,17,1,0,0,Counter()
+screen06,clock,key,H,missing,6,0,0,Counter()
+screen06,clock,key,H,08,2,0,0,Counter()
+screen06,clock,key,H,01,2,0,0,Counter()
+screen06,clock,key,H,10,1,0,0,Counter()
+screen06,clock,key,H,13,1,0,0,Counter()
+screen06,clock,key,K,23,1,0,0,Counter()
+screen06,clock,key,K,missing,7,0,0,Counter()
+screen06,clock,key,K,17,1,0,0,Counter()
+screen06,clock,key,K,07,2,0,1,Counter()
+screen06,clock,key,K,02,1,0,1,Counter()
+screen06,clock,key,N,23,1,0,0,Counter()
+screen06,clock,key,N,08,2,0,0,Counter()
+screen06,clock,key,N,18,1,0,0,Counter()
+screen06,clock,key,N,17,1,0,0,Counter()
+screen06,clock,key,N,22,1,0,0,Counter()
+screen06,clock,key,N,13,1,0,0,Counter()
+screen06,clock,key,N,01,1,0,0,Counter()
+screen06,clock,key,N,missing,2,0,0,Counter()
+screen06,clock,key,N,07,1,0,0,Counter()
+screen06,clock,key,N,16,1,0,0,Counter()
+screen06,clock,meta,E,15,1,1,0,Counter()
+screen06,clock,meta,E,19,1,1,0,Counter()
+screen06,clock,meta,E,08,2,1,0,Counter()
+screen06,clock,meta,E,23,1,1,0,Counter()
+screen06,clock,meta,E,12,1,1,0,Counter()
+screen06,clock,meta,E,13,2,2,0,Counter()
+screen06,clock,meta,E,10,2,2,0,Counter()
+screen06,clock,meta,E,00,1,0,0,Counter()
+screen06,clock,meta,E,09,1,1,0,Counter()
+screen06,clock,meta,G,06,1,0,0,Counter()
+screen06,clock,meta,G,23,1,0,0,Counter()
+screen06,clock,meta,G,10,2,0,0,Counter()
+screen06,clock,meta,G,11,1,0,0,Counter()
+screen06,clock,meta,G,missing,1,0,0,Counter()
+screen06,clock,meta,G,02,1,0,0,Counter()
+screen06,clock,meta,G,12,1,0,0,Counter()
+screen06,clock,meta,G,13,2,0,0,Counter()
+screen06,clock,meta,G,08,1,0,0,Counter()
+screen06,clock,meta,G,17,1,0,0,Counter()
+screen06,clock,meta,H,missing,6,0,0,Counter()
+screen06,clock,meta,H,13,2,0,0,Counter()
+screen06,clock,meta,H,11,1,0,0,Counter()
+screen06,clock,meta,H,00,1,0,0,Counter()
+screen06,clock,meta,H,08,1,0,0,Counter()
+screen06,clock,meta,H,10,1,0,0,Counter()
+screen06,clock,meta,K,missing,6,0,0,Counter()
+screen06,clock,meta,K,23,1,0,0,Counter()
+screen06,clock,meta,K,17,1,0,0,Counter()
+screen06,clock,meta,K,08,1,0,0,Counter()
+screen06,clock,meta,K,11,1,0,0,Counter()
+screen06,clock,meta,K,22,1,0,0,Counter()
+screen06,clock,meta,K,13,1,0,0,Counter()
+screen06,clock,meta,N,missing,2,0,0,Counter()
+screen06,clock,meta,N,08,2,0,0,Counter()
+screen06,clock,meta,N,00,1,0,0,Counter()
+screen06,clock,meta,N,11,1,0,0,Counter()
+screen06,clock,meta,N,04,1,0,0,Counter()
+screen06,clock,meta,N,10,1,0,0,Counter()
+screen06,clock,meta,N,17,1,0,0,Counter()
+screen06,clock,meta,N,13,2,0,0,Counter()
+screen06,clock,meta,N,02,1,0,0,Counter()
+screen06,clock,mid,G,missing,5,0,0,Counter()
+screen06,clock,mid,G,00,1,0,0,Counter()
+screen06,clock,mid,G,08,2,0,0,Counter()
+screen06,clock,mid,G,15,1,0,0,Counter()
+screen06,clock,mid,G,11,1,0,0,Counter()
+screen06,clock,mid,G,10,1,0,0,Counter()
+screen06,clock,mid,G,13,1,0,0,Counter()
+screen06,clock,mid,H,missing,12,0,0,Counter()
+screen06,clock,mid,K,missing,11,0,0,Counter()
+screen06,clock,mid,K,23,1,0,0,Counter()
+screen06,clock,mid,N,23,1,0,0,Counter()
+screen06,clock,mid,N,06,1,0,0,Counter()
+screen06,clock,mid,N,22,1,0,0,Counter()
+screen06,clock,mid,N,missing,6,0,0,Counter()
+screen06,clock,mid,N,08,1,0,0,Counter()
+screen06,clock,mid,N,07,1,0,0,Counter()
+screen06,clock,mid,N,13,1,0,0,Counter()
+screen06,clock,peer,G,06,1,0,0,Counter()
+screen06,clock,peer,G,02,1,0,0,Counter()
+screen06,clock,peer,G,missing,4,0,0,Counter()
+screen06,clock,peer,G,17,1,0,0,Counter()
+screen06,clock,peer,G,22,1,0,0,Counter()
+screen06,clock,peer,G,10,1,0,0,Counter()
+screen06,clock,peer,G,11,1,0,0,Counter()
+screen06,clock,peer,G,08,1,0,0,Counter()
+screen06,clock,peer,G,13,1,0,0,Counter()
+screen06,clock,peer,H,23,1,0,0,Counter()
+screen06,clock,peer,H,missing,6,0,0,Counter()
+screen06,clock,peer,H,06,1,0,0,Counter()
+screen06,clock,peer,H,10,1,0,0,Counter()
+screen06,clock,peer,H,17,1,0,0,Counter()
+screen06,clock,peer,H,08,1,0,0,Counter()
+screen06,clock,peer,H,22,1,0,0,Counter()
+screen06,clock,peer,K,23,1,0,0,Counter()
+screen06,clock,peer,K,missing,4,0,0,Counter()
+screen06,clock,peer,K,06,1,0,0,Counter()
+screen06,clock,peer,K,11,1,0,0,Counter()
+screen06,clock,peer,K,10,1,0,0,Counter()
+screen06,clock,peer,K,08,1,0,0,Counter()
+screen06,clock,peer,K,13,1,0,0,Counter()
+screen06,clock,peer,K,17,1,0,0,Counter()
+screen06,clock,peer,K,04,1,0,0,Counter()
+screen06,clock,peer,N,missing,8,0,0,Counter()
+screen06,clock,peer,N,07,1,0,0,Counter()
+screen06,clock,peer,N,04,1,0,0,Counter()
+screen06,clock,peer,N,08,1,0,0,Counter()
+screen06,clock,peer,N,10,1,0,0,Counter()
+screen06,order,archive,S,missing,10,0,0,Counter()
+screen06,order,archive,S,嘉木,1,0,1,Counter({3: 1})
+screen06,order,archive,S,青柠,1,0,0,Counter({3: 1})
+screen06,order,clean,N1,missing,9,0,0,Counter()
+screen06,order,clean,N1,嘉木,1,0,1,Counter({3: 1})
+screen06,order,clean,N1,予安,1,0,0,Counter({4: 1})
+screen06,order,clean,N1,小满,1,0,0,Counter({2: 1})
+screen06,order,clean,N2,missing,9,0,0,Counter()
+screen06,order,clean,N2,嘉木,1,0,1,Counter({3: 1})
+screen06,order,clean,N2,静水,1,1,0,Counter({3: 1})
+screen06,order,clean,N2,青柠,1,0,0,Counter({3: 1})
+screen06,order,key,G,missing,8,0,0,Counter()
+screen06,order,key,G,嘉木,1,0,1,Counter({3: 1})
+screen06,order,key,G,云溪,1,0,0,Counter({1: 1})
+screen06,order,key,G,予安,1,1,0,Counter({3: 1})
+screen06,order,key,G,晨星,1,0,1,Counter({3: 1})
+screen06,order,key,H,missing,11,0,0,Counter()
+screen06,order,key,H,柏舟,1,0,0,Counter({4: 1})
+screen06,order,key,K,missing,8,0,0,Counter()
+screen06,order,key,K,嘉木,1,0,1,Counter({3: 1})
+screen06,order,key,K,青柠,1,0,0,Counter({3: 1})
+screen06,order,key,K,静水,1,1,0,Counter({3: 1})
+screen06,order,key,K,予安,1,0,0,Counter({4: 1})
+screen06,order,key,N,云溪,1,0,0,Counter({1: 1})
+screen06,order,key,N,嘉木,1,0,1,Counter({3: 1})
+screen06,order,key,N,missing,7,0,0,Counter()
+screen06,order,key,N,青柠,2,0,1,Counter({3: 2})
+screen06,order,key,N,小满,1,0,0,Counter({2: 1})
+screen06,order,meta,E,missing,8,0,0,Counter()
+screen06,order,meta,E,青柠,1,1,0,Counter({1: 1})
+screen06,order,meta,E,小满,1,0,0,Counter({2: 1})
+screen06,order,meta,E,柏舟,1,0,0,Counter({4: 1})
+screen06,order,meta,E,晓山,1,0,0,Counter({2: 1})
+screen06,order,meta,G,missing,9,0,0,Counter()
+screen06,order,meta,G,嘉木,1,0,1,Counter({3: 1})
+screen06,order,meta,G,柏舟,1,0,0,Counter({3: 1})
+screen06,order,meta,G,予安,1,0,0,Counter({4: 1})
+screen06,order,meta,H,missing,12,0,0,Counter()
+screen06,order,meta,K,嘉木,1,0,1,Counter({3: 1})
+screen06,order,meta,K,missing,11,0,0,Counter()
+screen06,order,meta,N,missing,10,0,0,Counter()
+screen06,order,meta,N,青柠,1,1,0,Counter({2: 1})
+screen06,order,meta,N,小满,1,0,0,Counter({2: 1})
+screen06,order,peer,G,missing,10,0,0,Counter()
+screen06,order,peer,G,青柠,1,1,0,Counter({1: 1})
+screen06,order,peer,G,小满,1,0,0,Counter({2: 1})
+screen06,order,peer,H,missing,12,0,0,Counter()
+screen06,order,peer,K,missing,11,0,0,Counter()
+screen06,order,peer,K,青柠,1,0,0,Counter({3: 1})
+screen06,order,peer,N,missing,10,0,0,Counter()
+screen06,order,peer,N,临江,1,1,0,Counter({4: 1})
+screen06,order,peer,N,青柠,1,1,0,Counter({1: 1})
+screen06,order,position,G,嘉木,1,0,1,Counter({3: 1})
+screen06,order,position,G,云溪,1,0,0,Counter({1: 1})
+screen06,order,position,G,missing,9,0,0,Counter()
+screen06,order,position,G,小满,1,0,0,Counter({2: 1})
+screen06,order,position,H,missing,8,0,0,Counter()
+screen06,order,position,H,春晓,1,0,1,Counter({2: 1})
+screen06,order,position,H,嘉木,1,0,1,Counter({3: 1})
+screen06,order,position,H,小满,2,0,0,Counter({2: 2})
+screen06,order,position,K,missing,7,0,0,Counter()
+screen06,order,position,K,嘉木,1,0,1,Counter({3: 1})
+screen06,order,position,K,静水,1,0,0,Counter({3: 1})
+screen06,order,position,K,小满,1,0,0,Counter({2: 1})
+screen06,order,position,K,锦书,1,0,0,Counter({1: 1})
+screen06,order,position,K,临江,1,1,0,Counter({4: 1})
+screen06,order,position,N,missing,8,0,0,Counter()
+screen06,order,position,N,静水,1,0,0,Counter({3: 1})
+screen06,order,position,N,青柠,1,0,1,Counter({3: 1})
+screen06,order,position,N,小满,1,0,0,Counter({2: 1})
+screen06,order,position,N,晓山,1,0,0,Counter({2: 1})
+step17,clock,archive,S,17,1,0,0,Counter()
+step17,clock,archive,S,06,1,0,0,Counter()
+step17,clock,archive,S,08,2,0,0,Counter()
+step17,clock,archive,S,11,1,0,0,Counter()
+step17,clock,archive,S,23,2,0,0,Counter()
+step17,clock,archive,S,10,1,0,0,Counter()
+step17,clock,archive,S,16,1,0,0,Counter()
+step17,clock,archive,S,missing,1,0,0,Counter()
+step17,clock,archive,S,13,2,0,0,Counter()
+step17,clock,clean,N1,13,1,0,0,Counter()
+step17,clock,clean,N1,16,1,0,0,Counter()
+step17,clock,clean,N1,08,2,0,0,Counter()
+step17,clock,clean,N1,17,1,0,0,Counter()
+step17,clock,clean,N1,09,2,0,0,Counter()
+step17,clock,clean,N1,11,1,0,0,Counter()
+step17,clock,clean,N1,10,2,0,0,Counter()
+step17,clock,clean,N1,06,1,0,0,Counter()
+step17,clock,clean,N1,23,1,0,0,Counter()
+step17,clock,clean,N2,16,1,0,0,Counter()
+step17,clock,clean,N2,09,1,0,0,Counter()
+step17,clock,clean,N2,13,1,0,0,Counter()
+step17,clock,clean,N2,23,1,0,0,Counter()
+step17,clock,clean,N2,08,1,0,0,Counter()
+step17,clock,clean,N2,06,1,0,0,Counter()
+step17,clock,clean,N2,11,2,0,0,Counter()
+step17,clock,clean,N2,17,1,0,0,Counter()
+step17,clock,clean,N2,10,1,0,0,Counter()
+step17,clock,clean,N2,22,1,0,0,Counter()
+step17,clock,clean,N2,12,1,0,0,Counter()
+step17,clock,key,G,11,1,0,0,Counter()
+step17,clock,key,G,16,1,0,0,Counter()
+step17,clock,key,G,13,2,0,0,Counter()
+step17,clock,key,G,missing,1,0,0,Counter()
+step17,clock,key,G,22,1,0,0,Counter()
+step17,clock,key,G,08,1,0,0,Counter()
+step17,clock,key,G,10,1,0,0,Counter()
+step17,clock,key,G,06,1,0,0,Counter()
+step17,clock,key,G,23,1,0,0,Counter()
+step17,clock,key,G,12,1,0,0,Counter()
+step17,clock,key,G,17,1,0,0,Counter()
+step17,clock,key,H,missing,1,0,0,Counter()
+step17,clock,key,H,16,2,0,0,Counter()
+step17,clock,key,H,08,1,0,0,Counter()
+step17,clock,key,H,11,2,0,0,Counter()
+step17,clock,key,H,10,1,0,0,Counter()
+step17,clock,key,H,13,1,0,0,Counter()
+step17,clock,key,H,17,1,0,0,Counter()
+step17,clock,key,H,09,1,0,0,Counter()
+step17,clock,key,H,12,1,0,0,Counter()
+step17,clock,key,H,06,1,0,0,Counter()
+step17,clock,key,K,10,1,0,0,Counter()
+step17,clock,key,K,09,1,0,0,Counter()
+step17,clock,key,K,missing,3,0,0,Counter()
+step17,clock,key,K,01,1,0,0,Counter()
+step17,clock,key,K,08,1,0,0,Counter()
+step17,clock,key,K,13,1,0,0,Counter()
+step17,clock,key,K,17,1,0,0,Counter()
+step17,clock,key,K,11,1,0,0,Counter()
+step17,clock,key,K,16,1,0,0,Counter()
+step17,clock,key,K,06,1,0,0,Counter()
+step17,clock,key,N,16,1,0,0,Counter()
+step17,clock,key,N,11,2,0,0,Counter()
+step17,clock,key,N,09,1,0,0,Counter()
+step17,clock,key,N,17,1,0,0,Counter()
+step17,clock,key,N,08,1,0,0,Counter()
+step17,clock,key,N,06,1,0,0,Counter()
+step17,clock,key,N,12,1,0,0,Counter()
+step17,clock,key,N,missing,2,0,0,Counter()
+step17,clock,key,N,13,1,0,0,Counter()
+step17,clock,key,N,10,1,0,0,Counter()
+step17,clock,meta,E,09,1,1,0,Counter()
+step17,clock,meta,E,10,3,2,0,Counter()
+step17,clock,meta,E,17,1,0,0,Counter()
+step17,clock,meta,E,19,1,1,0,Counter()
+step17,clock,meta,E,13,2,2,0,Counter()
+step17,clock,meta,E,04,1,1,0,Counter()
+step17,clock,meta,E,12,1,1,0,Counter()
+step17,clock,meta,E,08,1,1,0,Counter()
+step17,clock,meta,E,23,1,1,0,Counter()
+step17,clock,meta,G,22,1,0,0,Counter()
+step17,clock,meta,G,11,2,0,0,Counter()
+step17,clock,meta,G,07,1,0,0,Counter()
+step17,clock,meta,G,17,1,0,0,Counter()
+step17,clock,meta,G,06,1,0,0,Counter()
+step17,clock,meta,G,16,1,0,0,Counter()
+step17,clock,meta,G,10,1,0,0,Counter()
+step17,clock,meta,G,08,1,0,0,Counter()
+step17,clock,meta,G,12,1,0,0,Counter()
+step17,clock,meta,G,13,1,0,0,Counter()
+step17,clock,meta,G,23,1,0,0,Counter()
+step17,clock,meta,H,13,2,0,0,Counter()
+step17,clock,meta,H,11,2,0,0,Counter()
+step17,clock,meta,H,10,1,0,0,Counter()
+step17,clock,meta,H,04,1,0,0,Counter()
+step17,clock,meta,H,06,1,0,0,Counter()
+step17,clock,meta,H,17,1,0,0,Counter()
+step17,clock,meta,H,08,1,0,0,Counter()
+step17,clock,meta,H,20,1,0,0,Counter()
+step17,clock,meta,H,00,1,0,0,Counter()
+step17,clock,meta,H,12,1,0,0,Counter()
+step17,clock,meta,K,17,1,0,0,Counter()
+step17,clock,meta,K,16,1,0,0,Counter()
+step17,clock,meta,K,13,2,0,0,Counter()
+step17,clock,meta,K,11,2,0,0,Counter()
+step17,clock,meta,K,10,1,0,0,Counter()
+step17,clock,meta,K,08,1,0,0,Counter()
+step17,clock,meta,K,12,1,0,0,Counter()
+step17,clock,meta,K,04,1,0,0,Counter()
+step17,clock,meta,K,06,1,0,0,Counter()
+step17,clock,meta,K,23,1,0,0,Counter()
+step17,clock,meta,N,22,1,0,0,Counter()
+step17,clock,meta,N,10,1,0,0,Counter()
+step17,clock,meta,N,11,2,0,0,Counter()
+step17,clock,meta,N,00,1,0,0,Counter()
+step17,clock,meta,N,09,1,0,0,Counter()
+step17,clock,meta,N,06,1,0,0,Counter()
+step17,clock,meta,N,16,1,0,0,Counter()
+step17,clock,meta,N,13,1,0,0,Counter()
+step17,clock,meta,N,08,1,0,0,Counter()
+step17,clock,meta,N,20,1,0,0,Counter()
+step17,clock,meta,N,17,1,0,0,Counter()
+step17,clock,mid,G,10,1,0,0,Counter()
+step17,clock,mid,G,13,1,0,0,Counter()
+step17,clock,mid,G,06,1,0,0,Counter()
+step17,clock,mid,G,missing,3,0,0,Counter()
+step17,clock,mid,G,17,1,0,0,Counter()
+step17,clock,mid,G,05,1,0,0,Counter()
+step17,clock,mid,G,08,2,0,0,Counter()
+step17,clock,mid,G,22,1,0,0,Counter()
+step17,clock,mid,G,11,1,0,0,Counter()
+step17,clock,mid,H,13,2,1,0,Counter()
+step17,clock,mid,H,21,1,0,0,Counter()
+step17,clock,mid,H,00,1,0,0,Counter()
+step17,clock,mid,H,08,1,0,0,Counter()
+step17,clock,mid,H,missing,2,0,0,Counter()
+step17,clock,mid,H,10,1,0,0,Counter()
+step17,clock,mid,H,07,1,0,0,Counter()
+step17,clock,mid,H,12,1,0,0,Counter()
+step17,clock,mid,H,06,1,0,0,Counter()
+step17,clock,mid,H,11,1,0,0,Counter()
+step17,clock,mid,K,16,1,0,0,Counter()
+step17,clock,mid,K,12,1,0,0,Counter()
+step17,clock,mid,K,07,1,0,1,Counter()
+step17,clock,mid,K,missing,2,0,0,Counter()
+step17,clock,mid,K,06,1,0,0,Counter()
+step17,clock,mid,K,10,1,0,0,Counter()
+step17,clock,mid,K,13,1,0,0,Counter()
+step17,clock,mid,K,08,1,0,0,Counter()
+step17,clock,mid,K,04,1,0,0,Counter()
+step17,clock,mid,K,09,1,0,0,Counter()
+step17,clock,mid,K,17,1,0,0,Counter()
+step17,clock,mid,N,17,1,0,0,Counter()
+step17,clock,mid,N,16,1,0,0,Counter()
+step17,clock,mid,N,02,1,0,0,Counter()
+step17,clock,mid,N,00,1,0,0,Counter()
+step17,clock,mid,N,09,1,0,0,Counter()
+step17,clock,mid,N,06,1,0,0,Counter()
+step17,clock,mid,N,22,1,0,0,Counter()
+step17,clock,mid,N,11,1,0,0,Counter()
+step17,clock,mid,N,13,1,0,0,Counter()
+step17,clock,mid,N,08,1,0,0,Counter()
+step17,clock,mid,N,12,1,0,0,Counter()
+step17,clock,mid,N,10,1,0,0,Counter()
+step17,clock,peer,G,missing,4,0,0,Counter()
+step17,clock,peer,G,13,1,0,0,Counter()
+step17,clock,peer,G,10,1,0,0,Counter()
+step17,clock,peer,G,00,1,0,0,Counter()
+step17,clock,peer,G,17,1,0,0,Counter()
+step17,clock,peer,G,11,2,0,0,Counter()
+step17,clock,peer,G,22,1,0,0,Counter()
+step17,clock,peer,G,06,1,0,0,Counter()
+step17,clock,peer,H,10,1,0,0,Counter()
+step17,clock,peer,H,missing,4,0,0,Counter()
+step17,clock,peer,H,09,1,0,0,Counter()
+step17,clock,peer,H,08,2,0,0,Counter()
+step17,clock,peer,H,17,1,0,0,Counter()
+step17,clock,peer,H,11,1,0,0,Counter()
+step17,clock,peer,H,06,1,0,0,Counter()
+step17,clock,peer,H,13,1,0,0,Counter()
+step17,clock,peer,K,09,1,0,0,Counter()
+step17,clock,peer,K,17,1,0,0,Counter()
+step17,clock,peer,K,13,1,0,0,Counter()
+step17,clock,peer,K,11,1,0,0,Counter()
+step17,clock,peer,K,00,1,0,0,Counter()
+step17,clock,peer,K,missing,2,0,0,Counter()
+step17,clock,peer,K,10,1,0,0,Counter()
+step17,clock,peer,K,08,1,0,0,Counter()
+step17,clock,peer,K,06,1,0,0,Counter()
+step17,clock,peer,K,23,1,0,0,Counter()
+step17,clock,peer,K,12,1,0,0,Counter()
+step17,clock,peer,N,16,2,0,0,Counter()
+step17,clock,peer,N,08,1,0,0,Counter()
+step17,clock,peer,N,09,1,0,0,Counter()
+step17,clock,peer,N,missing,3,0,0,Counter()
+step17,clock,peer,N,06,1,0,0,Counter()
+step17,clock,peer,N,13,1,0,0,Counter()
+step17,clock,peer,N,17,1,0,0,Counter()
+step17,clock,peer,N,12,1,0,0,Counter()
+step17,clock,peer,N,11,1,0,0,Counter()
+step17,order,archive,S,晨星,1,0,0,Counter({1: 1})
+step17,order,archive,S,静水,1,0,0,Counter({3: 1})
+step17,order,archive,S,柏舟,1,0,0,Counter({3: 1})
+step17,order,archive,S,missing,2,0,0,Counter()
+step17,order,archive,S,小满,2,0,0,Counter({2: 2})
+step17,order,archive,S,嘉木,1,0,1,Counter({3: 1})
+step17,order,archive,S,晓山,1,0,0,Counter({2: 1})
+step17,order,archive,S,青柠,1,0,0,Counter({3: 1})
+step17,order,archive,S,安禾,1,0,0,Counter({2: 1})
+step17,order,archive,S,南风,1,0,1,Counter({2: 1})
+step17,order,clean,N1,missing,3,0,0,Counter()
+step17,order,clean,N1,予安,3,1,0,"Counter({3: 2, 4: 1})"
+step17,order,clean,N1,静水,2,1,0,Counter({3: 2})
+step17,order,clean,N1,柏舟,2,0,0,"Counter({2: 1, 3: 1})"
+step17,order,clean,N1,青柠,1,0,0,Counter({3: 1})
+step17,order,clean,N1,晓山,1,0,0,Counter({4: 1})
+step17,order,clean,N2,青柠,1,0,0,Counter({3: 1})
+step17,order,clean,N2,嘉木,2,0,0,"Counter({4: 1, 3: 1})"
+step17,order,clean,N2,晓山,1,0,0,Counter({2: 1})
+step17,order,clean,N2,予安,2,0,0,"Counter({4: 1, 3: 1})"
+step17,order,clean,N2,missing,1,0,0,Counter()
+step17,order,clean,N2,柏舟,1,0,0,Counter({3: 1})
+step17,order,clean,N2,锦书,1,0,0,Counter({4: 1})
+step17,order,clean,N2,静水,1,0,0,Counter({3: 1})
+step17,order,clean,N2,晨星,1,0,0,Counter({1: 1})
+step17,order,clean,N2,言川,1,0,0,Counter({2: 1})
+step17,order,key,G,锦书,1,0,0,Counter({1: 1})
+step17,order,key,G,晓山,1,0,1,Counter({1: 1})
+step17,order,key,G,青柠,1,0,0,Counter({3: 1})
+step17,order,key,G,missing,3,0,0,Counter()
+step17,order,key,G,小满,2,0,0,"Counter({2: 1, 1: 1})"
+step17,order,key,G,安禾,1,0,0,Counter({2: 1})
+step17,order,key,G,云溪,1,1,0,Counter({2: 1})
+step17,order,key,G,晨星,1,0,0,Counter({1: 1})
+step17,order,key,G,予安,1,0,0,Counter({4: 1})
+step17,order,key,H,小满,2,0,0,"Counter({2: 1, 1: 1})"
+step17,order,key,H,云溪,2,1,0,"Counter({1: 1, 2: 1})"
+step17,order,key,H,晨星,1,0,0,Counter({1: 1})
+step17,order,key,H,柏舟,1,0,0,Counter({4: 1})
+step17,order,key,H,missing,1,0,0,Counter()
+step17,order,key,H,晓山,1,0,0,Counter({4: 1})
+step17,order,key,H,静水,1,1,0,Counter({3: 1})
+step17,order,key,H,予安,2,0,0,"Counter({3: 1, 4: 1})"
+step17,order,key,H,安禾,1,0,0,Counter({2: 1})
+step17,order,key,K,小满,1,0,0,Counter({1: 1})
+step17,order,key,K,嘉木,2,0,1,"Counter({3: 1, 4: 1})"
+step17,order,key,K,柏舟,1,0,0,Counter({4: 1})
+step17,order,key,K,予安,1,0,0,Counter({3: 1})
+step17,order,key,K,言川,1,1,0,Counter({4: 1})
+step17,order,key,K,missing,3,0,0,Counter()
+step17,order,key,K,锦书,1,0,0,Counter({1: 1})
+step17,order,key,K,云溪,1,1,0,Counter({2: 1})
+step17,order,key,K,青柠,1,1,0,Counter({1: 1})
+step17,order,key,N,静水,2,1,0,Counter({3: 2})
+step17,order,key,N,missing,6,0,0,Counter()
+step17,order,key,N,云溪,1,1,0,Counter({2: 1})
+step17,order,key,N,青柠,1,1,0,Counter({1: 1})
+step17,order,key,N,锦书,1,0,0,Counter({1: 1})
+step17,order,key,N,予安,1,0,0,Counter({3: 1})
+step17,order,meta,E,柏舟,2,0,0,"Counter({4: 1, 3: 1})"
+step17,order,meta,E,锦书,2,1,0,"Counter({1: 1, 3: 1})"
+step17,order,meta,E,春晓,1,0,1,Counter({2: 1})
+step17,order,meta,E,言川,1,1,0,Counter({4: 1})
+step17,order,meta,E,晨星,1,0,1,Counter({3: 1})
+step17,order,meta,E,南风,1,0,1,Counter({2: 1})
+step17,order,meta,E,静水,1,1,0,Counter({3: 1})
+step17,order,meta,E,晓山,1,0,0,Counter({4: 1})
+step17,order,meta,E,青柠,1,1,0,Counter({2: 1})
+step17,order,meta,E,予安,1,0,0,Counter({3: 1})
+step17,order,meta,G,晓山,2,0,0,"Counter({2: 1, 4: 1})"
+step17,order,meta,G,小满,1,0,0,Counter({1: 1})
+step17,order,meta,G,嘉木,1,0,1,Counter({4: 1})
+step17,order,meta,G,予安,2,0,0,"Counter({3: 1, 4: 1})"
+step17,order,meta,G,云溪,1,0,0,Counter({1: 1})
+step17,order,meta,G,安禾,1,0,0,Counter({2: 1})
+step17,order,meta,G,晨星,1,0,1,Counter({3: 1})
+step17,order,meta,G,missing,1,0,0,Counter()
+step17,order,meta,G,柏舟,2,0,0,"Counter({4: 1, 3: 1})"
+step17,order,meta,H,锦书,1,1,0,Counter({3: 1})
+step17,order,meta,H,missing,2,0,0,Counter()
+step17,order,meta,H,言川,1,1,0,Counter({4: 1})
+step17,order,meta,H,云溪,1,1,0,Counter({2: 1})
+step17,order,meta,H,小满,1,0,0,Counter({1: 1})
+step17,order,meta,H,青柠,1,0,0,Counter({3: 1})
+step17,order,meta,H,晨星,1,0,1,Counter({3: 1})
+step17,order,meta,H,予安,2,0,0,"Counter({3: 1, 4: 1})"
+step17,order,meta,H,临江,1,0,0,Counter({4: 1})
+step17,order,meta,H,晓山,1,0,0,Counter({2: 1})
+step17,order,meta,K,晨星,1,0,1,Counter({3: 1})
+step17,order,meta,K,missing,1,0,0,Counter()
+step17,order,meta,K,予安,1,0,0,Counter({3: 1})
+step17,order,meta,K,静水,2,0,0,Counter({3: 2})
+step17,order,meta,K,晓山,1,0,1,Counter({1: 1})
+step17,order,meta,K,云溪,1,1,0,Counter({2: 1})
+step17,order,meta,K,青柠,1,0,0,Counter({3: 1})
+step17,order,meta,K,锦书,1,1,0,Counter({3: 1})
+step17,order,meta,K,安禾,1,0,1,Counter({4: 1})
+step17,order,meta,K,嘉木,1,0,1,Counter({3: 1})
+step17,order,meta,K,知秋,1,1,0,Counter({2: 1})
+step17,order,meta,N,missing,2,0,0,Counter()
+step17,order,meta,N,临江,1,0,0,Counter({4: 1})
+step17,order,meta,N,小满,1,0,0,Counter({2: 1})
+step17,order,meta,N,柏舟,1,0,0,Counter({4: 1})
+step17,order,meta,N,予安,1,0,0,Counter({3: 1})
+step17,order,meta,N,晓山,1,0,0,Counter({2: 1})
+step17,order,meta,N,嘉木,1,0,0,Counter({3: 1})
+step17,order,meta,N,静水,1,0,0,Counter({3: 1})
+step17,order,meta,N,云溪,1,1,0,Counter({2: 1})
+step17,order,meta,N,言川,1,1,0,Counter({4: 1})
+step17,order,meta,N,晨星,1,0,0,Counter({1: 1})
+step17,order,peer,G,晓山,1,0,0,Counter({4: 1})
+step17,order,peer,G,missing,5,0,0,Counter()
+step17,order,peer,G,静水,1,0,0,Counter({3: 1})
+step17,order,peer,G,云溪,1,1,0,Counter({2: 1})
+step17,order,peer,G,嘉木,1,0,1,Counter({3: 1})
+step17,order,peer,G,小满,1,0,0,Counter({2: 1})
+step17,order,peer,G,锦书,1,0,0,Counter({1: 1})
+step17,order,peer,G,青柠,1,0,0,Counter({3: 1})
+step17,order,peer,H,missing,5,0,0,Counter()
+step17,order,peer,H,予安,2,0,0,"Counter({3: 1, 4: 1})"
+step17,order,peer,H,锦书,1,0,0,Counter({1: 1})
+step17,order,peer,H,春晓,1,0,1,Counter({2: 1})
+step17,order,peer,H,小满,1,0,0,Counter({2: 1})
+step17,order,peer,H,临江,1,0,0,Counter({4: 1})
+step17,order,peer,H,青柠,1,1,0,Counter({2: 1})
+step17,order,peer,K,静水,1,0,0,Counter({3: 1})
+step17,order,peer,K,青柠,1,0,0,Counter({3: 1})
+step17,order,peer,K,南风,1,0,1,Counter({2: 1})
+step17,order,peer,K,嘉木,1,0,1,Counter({3: 1})
+step17,order,peer,K,临江,1,1,0,Counter({1: 1})
+step17,order,peer,K,柏舟,1,0,0,Counter({2: 1})
+step17,order,peer,K,予安,1,0,0,Counter({3: 1})
+step17,order,peer,K,晓山,1,0,0,Counter({2: 1})
+step17,order,peer,K,言川,1,0,0,Counter({2: 1})
+step17,order,peer,K,云溪,1,1,0,Counter({2: 1})
+step17,order,peer,K,missing,1,0,0,Counter()
+step17,order,peer,K,春晓,1,0,1,Counter({1: 1})
+step17,order,peer,N,云溪,1,1,0,Counter({2: 1})
+step17,order,peer,N,missing,3,0,0,Counter()
+step17,order,peer,N,小满,1,0,0,Counter({1: 1})
+step17,order,peer,N,安禾,1,0,0,Counter({2: 1})
+step17,order,peer,N,锦书,2,1,0,"Counter({1: 1, 3: 1})"
+step17,order,peer,N,柏舟,1,0,0,Counter({4: 1})
+step17,order,peer,N,临江,1,0,0,Counter({4: 1})
+step17,order,peer,N,予安,2,0,0,"Counter({3: 1, 4: 1})"
+step17,order,position,G,柏舟,2,0,0,"Counter({4: 1, 3: 1})"
+step17,order,position,G,静水,1,1,0,Counter({3: 1})
+step17,order,position,G,云溪,1,0,0,Counter({1: 1})
+step17,order,position,G,予安,2,0,0,"Counter({4: 1, 3: 1})"
+step17,order,position,G,小满,1,0,0,Counter({2: 1})
+step17,order,position,G,missing,2,0,0,Counter()
+step17,order,position,G,晓山,1,0,0,Counter({2: 1})
+step17,order,position,G,嘉木,1,0,1,Counter({3: 1})
+step17,order,position,G,安禾,1,0,0,Counter({2: 1})
+step17,order,position,H,小满,2,0,0,Counter({2: 2})
+step17,order,position,H,静水,1,1,0,Counter({3: 1})
+step17,order,position,H,春晓,1,0,1,Counter({2: 1})
+step17,order,position,H,晨星,1,0,0,Counter({1: 1})
+step17,order,position,H,予安,1,0,0,Counter({4: 1})
+step17,order,position,H,柏舟,1,0,0,Counter({3: 1})
+step17,order,position,H,青柠,2,0,1,Counter({3: 2})
+step17,order,position,H,晓山,1,0,0,Counter({2: 1})
+step17,order,position,H,嘉木,1,0,1,Counter({3: 1})
+step17,order,position,H,安禾,1,0,0,Counter({2: 1})
+step17,order,position,K,青柠,2,0,1,Counter({3: 2})
+step17,order,position,K,晨星,2,0,1,"Counter({3: 1, 1: 1})"
+step17,order,position,K,晓山,1,0,0,Counter({2: 1})
+step17,order,position,K,安禾,1,0,0,Counter({2: 1})
+step17,order,position,K,予安,2,0,0,"Counter({3: 1, 4: 1})"
+step17,order,position,K,云溪,1,1,0,Counter({2: 1})
+step17,order,position,K,嘉木,1,0,1,Counter({3: 1})
+step17,order,position,K,静水,1,1,0,Counter({3: 1})
+step17,order,position,K,missing,1,0,0,Counter()
+step17,order,position,N,晓山,2,0,0,"Counter({2: 1, 4: 1})"
+step17,order,position,N,云溪,1,1,0,Counter({2: 1})
+step17,order,position,N,missing,2,0,0,Counter()
+step17,order,position,N,予安,2,0,0,"Counter({3: 1, 4: 1})"
+step17,order,position,N,嘉木,2,0,1,Counter({3: 2})
+step17,order,position,N,晨星,1,0,1,Counter({3: 1})
+step17,order,position,N,静水,1,1,0,Counter({3: 1})
+step17,order,position,N,青柠,1,0,0,Counter({3: 1})
+choice17,list,archive,S,08,1,0,0,Counter()
+choice17,list,archive,S,23,2,0,0,Counter({2: 1})
+choice17,list,archive,S,01,2,0,1,Counter({3: 2})
+choice17,list,archive,S,09,1,0,0,Counter()
+choice17,list,archive,S,17,2,0,0,"Counter({1: 1, 4: 1})"
+choice17,list,archive,S,07,1,0,0,Counter()
+choice17,list,archive,S,13,1,0,0,Counter({3: 1})
+choice17,list,archive,S,05,1,0,0,Counter({3: 1})
+choice17,list,archive,S,06,1,0,0,Counter({2: 1})
+choice17,list,clean,N1,01,4,0,1,"Counter({3: 2, 4: 1})"
+choice17,list,clean,N1,missing,1,0,0,Counter()
+choice17,list,clean,N1,23,1,0,0,Counter({2: 1})
+choice17,list,clean,N1,13,1,0,0,Counter({3: 1})
+choice17,list,clean,N1,22,1,0,0,Counter({1: 1})
+choice17,list,clean,N1,05,1,0,0,Counter({3: 1})
+choice17,list,clean,N1,06,1,0,0,Counter({2: 1})
+choice17,list,clean,N1,17,1,0,0,Counter({4: 1})
+choice17,list,clean,N1,09,1,0,0,Counter()
+choice17,list,clean,N2,08,1,0,0,Counter()
+choice17,list,clean,N2,23,2,0,0,Counter({2: 1})
+choice17,list,clean,N2,17,1,0,0,Counter({4: 1})
+choice17,list,clean,N2,06,1,0,0,Counter({2: 1})
+choice17,list,clean,N2,07,1,0,0,Counter()
+choice17,list,clean,N2,05,2,0,0,"Counter({3: 1, 1: 1})"
+choice17,list,clean,N2,13,1,0,0,Counter({3: 1})
+choice17,list,clean,N2,15,1,0,0,Counter()
+choice17,list,clean,N2,22,1,1,0,Counter({1: 1})
+choice17,list,clean,N2,09,1,0,0,Counter()
+choice17,list,key,G,01,3,0,1,"Counter({3: 2, 2: 1})"
+choice17,list,key,G,05,2,0,0,"Counter({3: 1, 4: 1})"
+choice17,list,key,G,23,2,0,0,"Counter({2: 1, 1: 1})"
+choice17,list,key,G,22,1,0,0,Counter({1: 1})
+choice17,list,key,G,15,1,0,0,Counter()
+choice17,list,key,G,13,1,0,0,Counter({3: 1})
+choice17,list,key,G,06,1,0,0,Counter({2: 1})
+choice17,list,key,G,03,1,0,0,Counter()
+choice17,list,key,H,21,1,1,0,Counter({3: 1})
+choice17,list,key,H,06,1,0,0,Counter({2: 1})
+choice17,list,key,H,05,1,0,0,Counter({3: 1})
+choice17,list,key,H,13,1,0,0,Counter({3: 1})
+choice17,list,key,H,17,1,0,0,Counter({4: 1})
+choice17,list,key,H,15,1,0,0,Counter()
+choice17,list,key,H,22,1,1,0,Counter({1: 1})
+choice17,list,key,H,00,1,0,0,Counter()
+choice17,list,key,H,07,2,0,0,Counter()
+choice17,list,key,H,01,2,0,1,"Counter({3: 1, 2: 1})"
+choice17,list,key,K,23,2,0,0,Counter({2: 1})
+choice17,list,key,K,07,1,0,0,Counter()
+choice17,list,key,K,15,1,0,0,Counter()
+choice17,list,key,K,06,1,0,0,Counter({2: 1})
+choice17,list,key,K,05,1,0,0,Counter({3: 1})
+choice17,list,key,K,13,1,0,0,Counter({3: 1})
+choice17,list,key,K,01,3,0,1,"Counter({3: 2, 2: 1})"
+choice17,list,key,K,22,1,0,0,Counter({1: 1})
+choice17,list,key,K,17,1,0,0,Counter({4: 1})
+choice17,list,key,N,09,2,0,0,Counter()
+choice17,list,key,N,22,1,0,0,Counter({1: 1})
+choice17,list,key,N,05,1,0,0,Counter({3: 1})
+choice17,list,key,N,01,2,0,1,Counter({3: 2})
+choice17,list,key,N,06,1,0,0,Counter({2: 1})
+choice17,list,key,N,23,1,0,0,Counter({2: 1})
+choice17,list,key,N,17,1,0,0,Counter({4: 1})
+choice17,list,key,N,13,1,0,0,Counter({3: 1})
+choice17,list,key,N,07,1,0,0,Counter()
+choice17,list,key,N,15,1,0,0,Counter()
+choice17,list,meta,E,15,2,1,0,Counter({2: 1})
+choice17,list,meta,E,06,1,0,0,Counter()
+choice17,list,meta,E,09,2,2,0,"Counter({2: 1, 3: 1})"
+choice17,list,meta,E,21,1,1,0,Counter({3: 1})
+choice17,list,meta,E,19,1,1,0,Counter({4: 1})
+choice17,list,meta,E,16,1,1,0,Counter({3: 1})
+choice17,list,meta,E,04,1,1,0,Counter({1: 1})
+choice17,list,meta,E,00,1,0,0,Counter()
+choice17,list,meta,E,03,2,2,0,"Counter({1: 1, 4: 1})"
+choice17,list,meta,G,02,1,0,0,Counter()
+choice17,list,meta,G,01,4,0,1,"Counter({3: 2, 2: 1, 4: 1})"
+choice17,list,meta,G,06,1,0,0,Counter({2: 1})
+choice17,list,meta,G,23,1,0,0,Counter({2: 1})
+choice17,list,meta,G,05,2,0,0,"Counter({4: 1, 3: 1})"
+choice17,list,meta,G,17,2,0,0,"Counter({1: 1, 4: 1})"
+choice17,list,meta,G,13,1,0,0,Counter({3: 1})
+choice17,list,meta,H,05,1,0,0,Counter({3: 1})
+choice17,list,meta,H,01,4,0,1,"Counter({3: 2, 2: 1, 4: 1})"
+choice17,list,meta,H,23,1,0,0,Counter({2: 1})
+choice17,list,meta,H,06,1,0,0,Counter({2: 1})
+choice17,list,meta,H,15,1,0,0,Counter()
+choice17,list,meta,H,19,1,1,0,Counter({4: 1})
+choice17,list,meta,H,17,1,0,0,Counter({4: 1})
+choice17,list,meta,H,09,1,1,0,Counter({3: 1})
+choice17,list,meta,H,13,1,0,0,Counter({3: 1})
+choice17,list,meta,K,13,1,0,0,Counter({3: 1})
+choice17,list,meta,K,17,2,0,0,"Counter({1: 1, 4: 1})"
+choice17,list,meta,K,06,1,0,0,Counter({2: 1})
+choice17,list,meta,K,01,3,0,0,"Counter({3: 1, 2: 1, 4: 1})"
+choice17,list,meta,K,02,1,0,1,Counter({4: 1})
+choice17,list,meta,K,05,2,0,0,"Counter({1: 1, 3: 1})"
+choice17,list,meta,K,22,1,0,0,Counter({1: 1})
+choice17,list,meta,K,08,1,0,1,Counter({2: 1})
+choice17,list,meta,N,09,2,0,0,Counter()
+choice17,list,meta,N,22,1,0,0,Counter({1: 1})
+choice17,list,meta,N,07,1,0,0,Counter()
+choice17,list,meta,N,06,1,0,0,Counter({2: 1})
+choice17,list,meta,N,05,1,0,0,Counter({3: 1})
+choice17,list,meta,N,17,1,0,0,Counter({4: 1})
+choice17,list,meta,N,23,1,0,0,Counter({2: 1})
+choice17,list,meta,N,01,2,0,1,Counter({3: 2})
+choice17,list,meta,N,13,1,0,0,Counter({3: 1})
+choice17,list,meta,N,21,1,0,0,Counter()
+choice17,list,mid,G,23,1,0,0,Counter({2: 1})
+choice17,list,mid,G,17,2,0,0,"Counter({4: 1, 1: 1})"
+choice17,list,mid,G,01,3,0,1,"Counter({3: 1, 2: 1, 4: 1})"
+choice17,list,mid,G,22,1,0,0,Counter({1: 1})
+choice17,list,mid,G,missing,1,0,0,Counter()
+choice17,list,mid,G,06,1,0,0,Counter({2: 1})
+choice17,list,mid,G,13,1,0,0,Counter({3: 1})
+choice17,list,mid,G,05,2,0,0,"Counter({3: 1, 4: 1})"
+choice17,list,mid,H,05,2,0,0,"Counter({3: 1, 4: 1})"
+choice17,list,mid,H,23,2,0,0,Counter({2: 1})
+choice17,list,mid,H,06,1,0,0,Counter({2: 1})
+choice17,list,mid,H,22,2,1,0,Counter({1: 2})
+choice17,list,mid,H,missing,2,0,0,Counter()
+choice17,list,mid,H,17,1,0,0,Counter({4: 1})
+choice17,list,mid,H,01,1,0,1,Counter({3: 1})
+choice17,list,mid,H,13,1,0,0,Counter({3: 1})
+choice17,list,mid,K,05,2,0,1,"Counter({2: 1, 3: 1})"
+choice17,list,mid,K,09,1,0,0,Counter()
+choice17,list,mid,K,07,1,0,0,Counter()
+choice17,list,mid,K,06,1,0,0,Counter({2: 1})
+choice17,list,mid,K,01,2,0,1,"Counter({3: 1, 4: 1})"
+choice17,list,mid,K,22,1,0,0,Counter({1: 1})
+choice17,list,mid,K,17,1,0,0,Counter({4: 1})
+choice17,list,mid,K,15,1,0,0,Counter()
+choice17,list,mid,K,23,1,0,0,Counter({2: 1})
+choice17,list,mid,K,13,1,0,0,Counter({3: 1})
+choice17,list,mid,N,01,3,0,1,"Counter({3: 2, 2: 1})"
+choice17,list,mid,N,15,1,0,0,Counter()
+choice17,list,mid,N,23,1,0,0,Counter({2: 1})
+choice17,list,mid,N,22,1,0,0,Counter({1: 1})
+choice17,list,mid,N,07,1,0,0,Counter()
+choice17,list,mid,N,13,1,0,0,Counter({3: 1})
+choice17,list,mid,N,05,1,0,0,Counter({3: 1})
+choice17,list,mid,N,06,1,0,0,Counter({2: 1})
+choice17,list,mid,N,missing,1,0,0,Counter()
+choice17,list,mid,N,17,1,0,0,Counter({4: 1})
+choice17,list,peer,G,missing,3,0,0,Counter()
+choice17,list,peer,G,05,3,0,0,"Counter({4: 1, 3: 1, 1: 1})"
+choice17,list,peer,G,01,2,0,0,"Counter({4: 1, 3: 1})"
+choice17,list,peer,G,23,1,0,0,Counter({2: 1})
+choice17,list,peer,G,22,1,0,0,Counter({1: 1})
+choice17,list,peer,G,09,1,0,0,Counter()
+choice17,list,peer,G,06,1,0,0,Counter({2: 1})
+choice17,list,peer,H,01,2,0,1,"Counter({2: 1, 3: 1})"
+choice17,list,peer,H,13,1,0,0,Counter({3: 1})
+choice17,list,peer,H,15,1,0,0,Counter()
+choice17,list,peer,H,07,1,0,0,Counter()
+choice17,list,peer,H,06,1,0,0,Counter({2: 1})
+choice17,list,peer,H,missing,3,0,0,Counter()
+choice17,list,peer,H,22,1,0,0,Counter({1: 1})
+choice17,list,peer,H,05,1,0,0,Counter({3: 1})
+choice17,list,peer,H,23,1,0,0,Counter({2: 1})
+choice17,list,peer,K,missing,4,0,0,Counter()
+choice17,list,peer,K,01,3,0,1,"Counter({3: 2, 2: 1})"
+choice17,list,peer,K,15,1,0,0,Counter()
+choice17,list,peer,K,06,1,0,0,Counter({2: 1})
+choice17,list,peer,K,02,1,0,1,Counter({4: 1})
+choice17,list,peer,K,05,1,0,0,Counter({3: 1})
+choice17,list,peer,K,22,1,0,0,Counter({1: 1})
+choice17,list,peer,N,15,1,0,0,Counter()
+choice17,list,peer,N,07,2,0,0,Counter()
+choice17,list,peer,N,missing,1,0,0,Counter()
+choice17,list,peer,N,13,1,0,0,Counter({3: 1})
+choice17,list,peer,N,23,1,0,0,Counter({2: 1})
+choice17,list,peer,N,05,2,0,0,"Counter({3: 1, 1: 1})"
+choice17,list,peer,N,02,1,0,0,Counter()
+choice17,list,peer,N,11,1,0,0,Counter()
+choice17,list,peer,N,17,1,0,0,Counter({4: 1})
+choice17,list,peer,N,01,1,0,0,Counter({4: 1})
+choice17,open,archive,S,07,2,0,0,Counter()
+choice17,open,archive,S,06,1,0,0,Counter()
+choice17,open,archive,S,23,1,0,0,Counter()
+choice17,open,archive,S,13,1,0,0,Counter()
+choice17,open,archive,S,01,3,0,0,Counter()
+choice17,open,archive,S,05,2,0,0,Counter()
+choice17,open,archive,S,22,1,0,0,Counter()
+choice17,open,archive,S,15,1,0,0,Counter()
+choice17,open,clean,N1,15,1,0,0,Counter()
+choice17,open,clean,N1,06,1,0,0,Counter()
+choice17,open,clean,N1,01,3,0,1,Counter()
+choice17,open,clean,N1,08,1,0,0,Counter()
+choice17,open,clean,N1,23,2,0,0,Counter()
+choice17,open,clean,N1,05,2,0,0,Counter()
+choice17,open,clean,N1,13,1,0,0,Counter()
+choice17,open,clean,N1,17,1,0,0,Counter()
+choice17,open,clean,N2,22,1,0,0,Counter()
+choice17,open,clean,N2,06,1,0,0,Counter()
+choice17,open,clean,N2,09,2,0,0,Counter()
+choice17,open,clean,N2,04,1,0,0,Counter()
+choice17,open,clean,N2,01,3,0,1,Counter()
+choice17,open,clean,N2,13,1,0,0,Counter()
+choice17,open,clean,N2,15,1,0,0,Counter()
+choice17,open,clean,N2,17,1,0,0,Counter()
+choice17,open,clean,N2,23,1,0,0,Counter()
+choice17,open,key,G,23,1,0,0,Counter()
+choice17,open,key,G,13,2,0,0,Counter()
+choice17,open,key,G,17,1,0,0,Counter()
+choice17,open,key,G,01,1,0,1,Counter()
+choice17,open,key,G,00,1,0,0,Counter()
+choice17,open,key,G,07,1,0,0,Counter()
+choice17,open,key,G,06,1,0,0,Counter()
+choice17,open,key,G,09,2,0,0,Counter()
+choice17,open,key,G,03,1,0,0,Counter()
+choice17,open,key,G,missing,1,0,0,Counter()
+choice17,open,key,H,08,1,0,0,Counter()
+choice17,open,key,H,05,2,0,0,Counter()
+choice17,open,key,H,23,1,0,0,Counter()
+choice17,open,key,H,21,1,0,0,Counter()
+choice17,open,key,H,01,2,0,1,Counter()
+choice17,open,key,H,13,1,0,0,Counter()
+choice17,open,key,H,09,1,0,0,Counter()
+choice17,open,key,H,07,1,0,0,Counter()
+choice17,open,key,H,06,1,0,0,Counter()
+choice17,open,key,H,00,1,0,0,Counter()
+choice17,open,key,K,22,1,0,0,Counter()
+choice17,open,key,K,01,4,0,1,Counter()
+choice17,open,key,K,06,1,0,0,Counter()
+choice17,open,key,K,15,1,0,0,Counter()
+choice17,open,key,K,05,1,0,0,Counter()
+choice17,open,key,K,23,1,0,0,Counter()
+choice17,open,key,K,17,1,0,0,Counter()
+choice17,open,key,K,13,1,0,0,Counter()
+choice17,open,key,K,09,1,0,0,Counter()
+choice17,open,key,N,06,1,0,0,Counter()
+choice17,open,key,N,23,1,0,0,Counter()
+choice17,open,key,N,01,2,0,1,Counter()
+choice17,open,key,N,15,1,0,0,Counter()
+choice17,open,key,N,07,2,0,0,Counter()
+choice17,open,key,N,05,1,0,0,Counter()
+choice17,open,key,N,17,1,0,0,Counter()
+choice17,open,key,N,09,1,0,0,Counter()
+choice17,open,key,N,missing,1,0,0,Counter()
+choice17,open,key,N,13,1,0,0,Counter()
+choice17,open,meta,E,04,1,1,0,Counter()
+choice17,open,meta,E,11,1,0,0,Counter()
+choice17,open,meta,E,00,3,0,0,Counter()
+choice17,open,meta,E,09,2,2,0,Counter()
+choice17,open,meta,E,23,1,0,0,Counter()
+choice17,open,meta,E,12,1,0,0,Counter()
+choice17,open,meta,E,19,1,0,0,Counter()
+choice17,open,meta,E,03,1,1,0,Counter()
+choice17,open,meta,E,15,1,1,0,Counter()
+choice17,open,meta,G,01,4,0,1,Counter()
+choice17,open,meta,G,06,1,0,0,Counter()
+choice17,open,meta,G,13,1,0,0,Counter()
+choice17,open,meta,G,15,1,0,0,Counter()
+choice17,open,meta,G,23,1,0,0,Counter()
+choice17,open,meta,G,07,1,0,0,Counter()
+choice17,open,meta,G,17,1,0,0,Counter()
+choice17,open,meta,G,22,1,0,0,Counter()
+choice17,open,meta,G,missing,1,0,0,Counter()
+choice17,open,meta,H,17,2,0,0,Counter()
+choice17,open,meta,H,01,3,0,1,Counter()
+choice17,open,meta,H,05,2,0,0,Counter()
+choice17,open,meta,H,06,1,0,0,Counter()
+choice17,open,meta,H,13,1,0,0,Counter()
+choice17,open,meta,H,09,1,0,0,Counter()
+choice17,open,meta,H,22,1,0,0,Counter()
+choice17,open,meta,H,23,1,0,0,Counter()
+choice17,open,meta,K,01,4,0,1,Counter()
+choice17,open,meta,K,13,1,0,0,Counter()
+choice17,open,meta,K,09,1,0,0,Counter()
+choice17,open,meta,K,22,1,0,0,Counter()
+choice17,open,meta,K,23,1,0,0,Counter()
+choice17,open,meta,K,17,1,0,0,Counter()
+choice17,open,meta,K,06,1,0,0,Counter()
+choice17,open,meta,K,03,1,0,0,Counter()
+choice17,open,meta,K,15,1,0,0,Counter()
+choice17,open,meta,N,06,1,0,0,Counter()
+choice17,open,meta,N,13,1,0,0,Counter()
+choice17,open,meta,N,05,2,0,0,Counter()
+choice17,open,meta,N,00,1,0,0,Counter()
+choice17,open,meta,N,01,2,0,0,Counter()
+choice17,open,meta,N,17,1,0,0,Counter()
+choice17,open,meta,N,09,1,0,0,Counter()
+choice17,open,meta,N,07,1,0,0,Counter()
+choice17,open,meta,N,23,1,0,0,Counter()
+choice17,open,meta,N,15,1,0,0,Counter()
+choice17,open,mid,G,01,2,0,1,Counter()
+choice17,open,mid,G,23,1,0,0,Counter()
+choice17,open,mid,G,05,1,0,0,Counter()
+choice17,open,mid,G,07,1,0,0,Counter()
+choice17,open,mid,G,13,1,0,0,Counter()
+choice17,open,mid,G,missing,1,0,0,Counter()
+choice17,open,mid,G,06,1,0,0,Counter()
+choice17,open,mid,G,22,1,0,0,Counter()
+choice17,open,mid,G,03,1,0,0,Counter()
+choice17,open,mid,G,17,1,0,0,Counter()
+choice17,open,mid,G,08,1,0,0,Counter()
+choice17,open,mid,H,07,1,0,0,Counter()
+choice17,open,mid,H,01,1,0,1,Counter()
+choice17,open,mid,H,missing,3,0,0,Counter()
+choice17,open,mid,H,23,1,0,0,Counter()
+choice17,open,mid,H,00,1,0,0,Counter()
+choice17,open,mid,H,16,1,1,0,Counter()
+choice17,open,mid,H,22,1,0,0,Counter()
+choice17,open,mid,H,13,1,0,0,Counter()
+choice17,open,mid,H,05,1,0,0,Counter()
+choice17,open,mid,H,06,1,0,0,Counter()
+choice17,open,mid,K,05,3,0,1,Counter()
+choice17,open,mid,K,13,1,0,0,Counter()
+choice17,open,mid,K,20,1,0,1,Counter()
+choice17,open,mid,K,22,1,0,0,Counter()
+choice17,open,mid,K,missing,2,0,0,Counter()
+choice17,open,mid,K,06,1,0,0,Counter()
+choice17,open,mid,K,01,2,0,0,Counter()
+choice17,open,mid,K,23,1,0,0,Counter()
+choice17,open,mid,N,06,1,0,0,Counter()
+choice17,open,mid,N,23,2,0,0,Counter()
+choice17,open,mid,N,09,1,0,0,Counter()
+choice17,open,mid,N,missing,2,0,0,Counter()
+choice17,open,mid,N,07,1,0,0,Counter()
+choice17,open,mid,N,22,1,0,0,Counter()
+choice17,open,mid,N,05,1,0,0,Counter()
+choice17,open,mid,N,21,1,0,0,Counter()
+choice17,open,mid,N,01,2,0,1,Counter()
+choice17,open,peer,G,23,1,0,0,Counter()
+choice17,open,peer,G,05,2,0,0,Counter()
+choice17,open,peer,G,missing,1,0,0,Counter()
+choice17,open,peer,G,17,1,0,0,Counter()
+choice17,open,peer,G,22,1,0,0,Counter()
+choice17,open,peer,G,01,2,0,0,Counter()
+choice17,open,peer,G,13,1,0,0,Counter()
+choice17,open,peer,G,06,1,0,0,Counter()
+choice17,open,peer,G,07,1,0,0,Counter()
+choice17,open,peer,G,15,1,0,0,Counter()
+choice17,open,peer,H,06,1,0,0,Counter()
+choice17,open,peer,H,01,1,0,1,Counter()
+choice17,open,peer,H,13,1,0,0,Counter()
+choice17,open,peer,H,22,1,0,0,Counter()
+choice17,open,peer,H,23,1,0,0,Counter()
+choice17,open,peer,H,03,1,0,0,Counter()
+choice17,open,peer,H,09,1,0,0,Counter()
+choice17,open,peer,H,17,1,0,0,Counter()
+choice17,open,peer,H,missing,1,0,0,Counter()
+choice17,open,peer,H,15,1,0,0,Counter()
+choice17,open,peer,H,05,1,0,0,Counter()
+choice17,open,peer,H,07,1,0,0,Counter()
+choice17,open,peer,K,01,4,0,1,Counter()
+choice17,open,peer,K,07,1,0,0,Counter()
+choice17,open,peer,K,missing,1,0,0,Counter()
+choice17,open,peer,K,09,1,0,0,Counter()
+choice17,open,peer,K,05,1,0,0,Counter()
+choice17,open,peer,K,13,1,0,0,Counter()
+choice17,open,peer,K,22,1,0,0,Counter()
+choice17,open,peer,K,06,1,0,0,Counter()
+choice17,open,peer,K,15,1,0,0,Counter()
+choice17,open,peer,N,22,1,1,0,Counter()
+choice17,open,peer,N,21,1,1,0,Counter()
+choice17,open,peer,N,01,1,0,1,Counter()
+choice17,open,peer,N,07,2,0,0,Counter()
+choice17,open,peer,N,05,1,0,0,Counter()
+choice17,open,peer,N,17,1,0,0,Counter()
+choice17,open,peer,N,23,1,0,0,Counter()
+choice17,open,peer,N,13,2,0,0,Counter()
+choice17,open,peer,N,06,1,0,0,Counter()
+choice17,open,peer,N,09,1,0,0,Counter()
+confirm17,order,ability,B,missing,53,0,0,Counter()
+confirm17,order,ability,B,嘉宁,9,0,2,"Counter({1: 3, 2: 3, 4: 2, 3: 1})"
+confirm17,order,ability,B,嘉禾,3,1,0,"Counter({4: 1, 2: 1, 3: 1})"
+confirm17,order,ability,B,云飞,16,3,5,"Counter({3: 14, 1: 1, 2: 1})"
+confirm17,order,ability,B,雨彤,12,0,3,"Counter({2: 6, 1: 3, 3: 2, 4: 1})"
+confirm17,order,ability,B,天宇,5,3,1,"Counter({3: 2, 1: 2, 2: 1})"
+confirm17,order,ability,B,朝阳,5,0,0,"Counter({4: 3, 3: 1, 1: 1})"
+confirm17,order,ability,B,佳音,7,2,3,"Counter({2: 3, 3: 2, 4: 1, 1: 1})"
+confirm17,order,ability,B,启明,7,1,1,"Counter({1: 3, 3: 3, 4: 1})"
+confirm17,order,ability,B,沐阳,5,2,1,"Counter({4: 2, 3: 2, 1: 1})"
+confirm17,order,ability,B,北辰,7,2,3,"Counter({2: 5, 3: 1, 4: 1})"
+confirm17,order,ability,B,子昂,4,0,0,"Counter({3: 2, 1: 2})"
+confirm17,order,ability,B,子涵,10,2,0,"Counter({3: 4, 4: 4, 2: 1, 1: 1})"
+confirm17,order,ability,B,文清,6,0,3,"Counter({1: 3, 2: 2, 3: 1})"
+confirm17,order,ability,B,锦程,8,1,4,"Counter({4: 3, 2: 2, 3: 2, 1: 1})"
+confirm17,order,ability,B,安平,6,2,2,"Counter({4: 2, 1: 2, 2: 2})"
+confirm17,order,ability,B,思远,2,0,0,Counter({4: 2})
+confirm17,order,ability,B,沐风,3,0,0,Counter({4: 3})
+confirm17,order,ability,B,明轩,10,0,0,"Counter({2: 5, 1: 3, 3: 2})"
+confirm17,order,ability,B,时雨,5,0,0,"Counter({3: 4, 2: 1})"
+confirm17,order,ability,B,长乐,2,0,0,Counter({3: 2})
+confirm17,order,ability,B,青山,3,2,0,"Counter({4: 2, 1: 1})"
+confirm17,order,ability,B,木兰,3,0,0,"Counter({2: 2, 1: 1})"
+confirm17,order,ability,B,晨光,1,0,0,Counter({1: 1})
+confirm17,order,archive,S,安平,3,0,1,"Counter({1: 1, 3: 1, 4: 1})"
+confirm17,order,archive,S,启明,1,0,0,Counter({3: 1})
+confirm17,order,archive,S,天宇,2,1,0,"Counter({1: 1, 2: 1})"
+confirm17,order,archive,S,佳音,1,0,1,Counter({4: 1})
+confirm17,order,archive,S,文清,3,0,0,Counter({2: 3})
+confirm17,order,archive,S,嘉宁,1,0,0,Counter({2: 1})
+confirm17,order,archive,S,长乐,1,1,0,Counter({3: 1})
+confirm17,order,archive,S,子涵,2,0,0,"Counter({4: 1, 1: 1})"
+confirm17,order,archive,S,时雨,2,0,0,"Counter({3: 1, 2: 1})"
+confirm17,order,archive,S,嘉禾,1,1,0,Counter({1: 1})
+confirm17,order,archive,S,木兰,1,0,0,Counter({2: 1})
+confirm17,order,archive,S,明轩,5,0,0,"Counter({2: 2, 3: 1, 1: 1, 4: 1})"
+confirm17,order,archive,S,雨彤,4,0,1,"Counter({1: 2, 3: 1, 2: 1})"
+confirm17,order,archive,S,思远,2,0,0,"Counter({3: 1, 4: 1})"
+confirm17,order,archive,S,锦程,3,0,2,"Counter({2: 2, 3: 1})"
+confirm17,order,archive,S,云飞,3,1,1,"Counter({3: 2, 1: 1})"
+confirm17,order,archive,S,missing,9,0,0,Counter()
+confirm17,order,archive,S,朝阳,2,0,0,"Counter({2: 1, 4: 1})"
+confirm17,order,archive,S,北辰,1,0,0,Counter({2: 1})
+confirm17,order,archive,S,沐风,1,0,0,Counter({4: 1})
+confirm17,order,archiveK,T,文清,4,0,0,"Counter({3: 2, 2: 2})"
+confirm17,order,archiveK,T,嘉宁,3,0,0,"Counter({1: 1, 3: 1, 2: 1})"
+confirm17,order,archiveK,T,青山,2,0,0,"Counter({3: 1, 1: 1})"
+confirm17,order,archiveK,T,明轩,3,0,0,"Counter({2: 2, 3: 1})"
+confirm17,order,archiveK,T,长乐,1,0,1,Counter({2: 1})
+confirm17,order,archiveK,T,missing,8,0,0,Counter()
+confirm17,order,archiveK,T,时雨,2,0,0,"Counter({3: 1, 2: 1})"
+confirm17,order,archiveK,T,云飞,4,0,1,"Counter({3: 3, 2: 1})"
+confirm17,order,archiveK,T,天宇,2,0,1,"Counter({1: 1, 3: 1})"
+confirm17,order,archiveK,T,思远,1,0,0,Counter({3: 1})
+confirm17,order,archiveK,T,嘉禾,1,0,0,Counter({2: 1})
+confirm17,order,archiveK,T,子涵,1,0,0,Counter({3: 1})
+confirm17,order,archiveK,T,雨彤,3,0,0,"Counter({2: 2, 4: 1})"
+confirm17,order,archiveK,T,锦程,1,0,0,Counter({4: 1})
+confirm17,order,archiveK,T,木兰,1,0,0,Counter({2: 1})
+confirm17,order,archiveK,T,安平,1,0,0,Counter({3: 1})
+confirm17,order,archiveK,T,子昂,1,0,0,Counter({3: 1})
+confirm17,order,archiveK,T,启明,1,0,0,Counter({1: 1})
+confirm17,order,archiveK,T,沐风,2,0,1,"Counter({1: 1, 2: 1})"
+confirm17,order,archiveK,T,沐阳,3,1,1,"Counter({3: 1, 4: 1, 2: 1})"
+confirm17,order,archiveK,T,北辰,1,1,0,Counter({2: 1})
+confirm17,order,archiveK,T,佳音,2,0,1,"Counter({2: 1, 4: 1})"
+confirm17,order,clean,N1,安平,3,1,0,"Counter({2: 1, 1: 1, 3: 1})"
+confirm17,order,clean,N1,嘉宁,5,0,1,"Counter({2: 2, 1: 1, 3: 1, 4: 1})"
+confirm17,order,clean,N1,时雨,2,0,0,"Counter({3: 1, 2: 1})"
+confirm17,order,clean,N1,北辰,2,1,1,"Counter({3: 1, 2: 1})"
+confirm17,order,clean,N1,missing,9,0,0,Counter()
+confirm17,order,clean,N1,沐风,1,0,0,Counter({4: 1})
+confirm17,order,clean,N1,锦程,2,1,1,Counter({3: 2})
+confirm17,order,clean,N1,子涵,2,2,0,"Counter({3: 1, 2: 1})"
+confirm17,order,clean,N1,文清,3,1,1,"Counter({4: 1, 2: 1, 1: 1})"
+confirm17,order,clean,N1,子昂,1,1,0,Counter({2: 1})
+confirm17,order,clean,N1,雨彤,5,0,1,"Counter({4: 2, 1: 2, 2: 1})"
+confirm17,order,clean,N1,云飞,4,1,1,"Counter({3: 3, 1: 1})"
+confirm17,order,clean,N1,明轩,2,0,0,Counter({2: 2})
+confirm17,order,clean,N1,嘉禾,1,0,0,Counter({2: 1})
+confirm17,order,clean,N1,佳音,3,0,2,"Counter({2: 2, 4: 1})"
+confirm17,order,clean,N1,青山,1,0,0,Counter({3: 1})
+confirm17,order,clean,N1,启明,1,0,0,Counter({1: 1})
+confirm17,order,clean,N1,天宇,1,0,0,Counter({1: 1})
+confirm17,order,clean,N2,沐阳,1,1,0,Counter({4: 1})
+confirm17,order,clean,N2,长乐,1,1,0,Counter({3: 1})
+confirm17,order,clean,N2,启明,3,0,1,"Counter({1: 2, 3: 1})"
+confirm17,order,clean,N2,子涵,2,0,0,"Counter({3: 1, 4: 1})"
+confirm17,order,clean,N2,雨彤,4,0,0,"Counter({2: 2, 1: 1, 4: 1})"
+confirm17,order,clean,N2,missing,11,0,0,Counter()
+confirm17,order,clean,N2,嘉宁,3,0,1,"Counter({4: 1, 2: 1, 1: 1})"
+confirm17,order,clean,N2,思远,2,0,0,"Counter({3: 1, 2: 1})"
+confirm17,order,clean,N2,朝阳,3,0,0,"Counter({3: 1, 4: 1, 1: 1})"
+confirm17,order,clean,N2,安平,1,0,1,Counter({4: 1})
+confirm17,order,clean,N2,时雨,1,0,0,Counter({3: 1})
+confirm17,order,clean,N2,云飞,3,1,0,"Counter({3: 2, 2: 1})"
+confirm17,order,clean,N2,北辰,2,1,0,"Counter({2: 1, 3: 1})"
+confirm17,order,clean,N2,佳音,3,0,1,"Counter({2: 2, 1: 1})"
+confirm17,order,clean,N2,锦程,3,1,0,"Counter({3: 1, 2: 1, 4: 1})"
+confirm17,order,clean,N2,明轩,1,0,0,Counter({2: 1})
+confirm17,order,clean,N2,天宇,3,0,2,"Counter({1: 2, 3: 1})"
+confirm17,order,clean,N2,木兰,1,0,0,Counter({2: 1})
+confirm17,order,meta,E,启明,4,3,0,"Counter({3: 2, 1: 2})"
+confirm17,order,meta,E,青山,1,1,0,Counter({4: 1})
+confirm17,order,meta,E,朝阳,1,0,0,Counter({3: 1})
+confirm17,order,meta,E,嘉禾,1,1,0,Counter({4: 1})
+confirm17,order,meta,E,明轩,3,0,0,"Counter({2: 2, 1: 1})"
+confirm17,order,meta,E,云飞,2,1,0,Counter({3: 2})
+confirm17,order,meta,E,沐阳,2,2,0,"Counter({1: 1, 2: 1})"
+confirm17,order,meta,E,missing,4,0,0,Counter()
+confirm17,order,meta,E,安平,2,1,0,"Counter({2: 1, 1: 1})"
+confirm17,order,meta,E,子涵,1,0,0,Counter({2: 1})
+confirm17,order,meta,E,子昂,2,2,0,"Counter({3: 1, 2: 1})"
+confirm17,order,meta,E,晨光,2,1,1,"Counter({3: 1, 1: 1})"
+confirm17,order,meta,E,雨彤,4,2,0,"Counter({4: 1, 2: 1, 3: 1, 1: 1})"
+confirm17,order,meta,E,书宁,1,1,0,Counter({2: 1})
+confirm17,order,meta,E,佳音,3,1,1,"Counter({4: 1, 1: 1, 3: 1})"
+confirm17,order,meta,E,锦程,2,2,0,"Counter({4: 1, 3: 1})"
+confirm17,order,meta,E,天宇,2,2,0,"Counter({2: 1, 3: 1})"
+confirm17,order,meta,E,思远,2,1,0,"Counter({4: 1, 2: 1})"
+confirm17,order,meta,E,木兰,3,2,0,"Counter({4: 2, 2: 1})"
+confirm17,order,meta,E,北辰,1,1,0,Counter({3: 1})
+confirm17,order,meta,E,文清,1,1,0,Counter({4: 1})
+confirm17,order,meta,E,嘉宁,3,3,0,"Counter({4: 2, 2: 1})"
+confirm17,order,meta,E,长乐,1,1,0,Counter({3: 1})
+confirm17,order,meta,G,木兰,5,0,0,"Counter({2: 3, 1: 2})"
+confirm17,order,meta,G,missing,16,0,0,Counter()
+confirm17,order,meta,G,嘉宁,12,4,3,"Counter({4: 8, 3: 3, 1: 1})"
+confirm17,order,meta,G,云飞,15,6,0,"Counter({3: 12, 2: 2, 1: 1})"
+confirm17,order,meta,G,子涵,7,1,0,"Counter({4: 3, 3: 3, 2: 1})"
+confirm17,order,meta,G,明轩,10,0,0,"Counter({2: 5, 3: 2, 4: 2, 1: 1})"
+confirm17,order,meta,G,长乐,2,1,1,"Counter({2: 1, 3: 1})"
+confirm17,order,meta,G,锦程,8,3,0,"Counter({4: 6, 3: 2})"
+confirm17,order,meta,G,佳音,5,0,2,"Counter({2: 3, 4: 2})"
+confirm17,order,meta,G,启明,6,1,1,"Counter({1: 3, 4: 2, 3: 1})"
+confirm17,order,meta,G,雨彤,10,2,1,"Counter({2: 6, 3: 2, 4: 2})"
+confirm17,order,meta,G,青山,5,3,0,"Counter({4: 3, 3: 1, 2: 1})"
+confirm17,order,meta,G,文清,5,0,0,Counter({2: 5})
+confirm17,order,meta,G,沐阳,3,0,3,Counter({3: 3})
+confirm17,order,meta,G,沐风,11,0,3,"Counter({1: 4, 2: 3, 4: 3, 3: 1})"
+confirm17,order,meta,G,天宇,2,0,1,"Counter({1: 1, 4: 1})"
+confirm17,order,meta,G,安平,6,1,0,"Counter({1: 3, 3: 2, 2: 1})"
+confirm17,order,meta,G,思远,1,0,0,Counter({3: 1})
+confirm17,order,meta,G,北辰,4,0,2,Counter({2: 4})
+confirm17,order,meta,G,嘉禾,2,1,1,"Counter({1: 1, 2: 1})"
+confirm17,order,meta,G,朝阳,2,0,0,Counter({2: 2})
+confirm17,order,meta,G,时雨,5,0,0,"Counter({2: 3, 3: 2})"
+confirm17,order,meta,G,书宁,1,0,1,Counter({4: 1})
+confirm17,order,meta,G,晨光,1,1,0,Counter({1: 1})
+confirm17,order,meta,H,文清,7,2,0,"Counter({2: 5, 4: 2})"
+confirm17,order,meta,H,佳音,6,2,2,"Counter({2: 3, 3: 2, 4: 1})"
+confirm17,order,meta,H,天宇,7,4,1,"Counter({2: 3, 1: 3, 3: 1})"
+confirm17,order,meta,H,嘉宁,5,2,2,"Counter({4: 3, 2: 2})"
+confirm17,order,meta,H,沐阳,7,4,2,"Counter({4: 3, 3: 2, 2: 1, 1: 1})"
+confirm17,order,meta,H,missing,15,0,0,Counter()
+confirm17,order,meta,H,云飞,14,6,3,"Counter({3: 13, 2: 1})"
+confirm17,order,meta,H,雨彤,11,3,0,"Counter({2: 5, 3: 3, 4: 2, 1: 1})"
+confirm17,order,meta,H,思远,2,0,0,Counter({3: 2})
+confirm17,order,meta,H,安平,4,1,0,"Counter({3: 2, 1: 1, 2: 1})"
+confirm17,order,meta,H,子涵,6,3,0,"Counter({4: 3, 2: 1, 3: 1, 1: 1})"
+confirm17,order,meta,H,时雨,2,0,0,"Counter({3: 1, 2: 1})"
+confirm17,order,meta,H,启明,8,3,1,"Counter({1: 4, 4: 3, 3: 1})"
+confirm17,order,meta,H,锦程,7,4,1,"Counter({1: 3, 4: 3, 3: 1})"
+confirm17,order,meta,H,朝阳,1,0,0,Counter({4: 1})
+confirm17,order,meta,H,明轩,8,0,0,"Counter({2: 3, 4: 3, 1: 1, 3: 1})"
+confirm17,order,meta,H,木兰,6,1,0,"Counter({1: 3, 2: 2, 4: 1})"
+confirm17,order,meta,H,长乐,2,2,0,Counter({3: 2})
+confirm17,order,meta,H,嘉禾,5,3,1,"Counter({4: 2, 1: 1, 3: 1, 2: 1})"
+confirm17,order,meta,H,晨光,2,1,1,"Counter({1: 1, 3: 1})"
+confirm17,order,meta,H,沐风,5,0,0,"Counter({4: 3, 1: 2})"
+confirm17,order,meta,H,子昂,5,4,0,"Counter({2: 3, 3: 2})"
+confirm17,order,meta,H,青山,3,1,0,"Counter({2: 1, 4: 1, 3: 1})"
+confirm17,order,meta,H,书宁,1,0,0,Counter({3: 1})
+confirm17,order,meta,H,北辰,5,3,2,"Counter({3: 3, 2: 2})"
+confirm17,order,meta,K,子昂,6,1,0,"Counter({3: 4, 1: 2})"
+confirm17,order,meta,K,启明,6,0,2,"Counter({1: 2, 3: 2, 2: 1, 4: 1})"
+confirm17,order,meta,K,时雨,5,0,0,"Counter({2: 3, 3: 2})"
+confirm17,order,meta,K,missing,28,0,0,Counter()
+confirm17,order,meta,K,思远,3,0,0,"Counter({3: 2, 2: 1})"
+confirm17,order,meta,K,佳音,15,0,12,"Counter({2: 6, 1: 5, 4: 3, 3: 1})"
+confirm17,order,meta,K,青山,4,1,0,"Counter({3: 2, 1: 1, 4: 1})"
+confirm17,order,meta,K,沐阳,7,0,6,"Counter({4: 4, 3: 3})"
+confirm17,order,meta,K,天宇,2,0,1,Counter({1: 2})
+confirm17,order,meta,K,雨彤,4,1,1,"Counter({2: 2, 3: 1, 1: 1})"
+confirm17,order,meta,K,晨光,3,0,2,"Counter({2: 1, 1: 1, 3: 1})"
+confirm17,order,meta,K,云飞,13,4,2,"Counter({3: 8, 1: 2, 2: 2, 4: 1})"
+confirm17,order,meta,K,文清,6,0,2,"Counter({2: 4, 1: 2})"
+confirm17,order,meta,K,嘉宁,7,0,1,"Counter({3: 3, 2: 2, 4: 1, 1: 1})"
+confirm17,order,meta,K,木兰,3,0,0,"Counter({2: 2, 1: 1})"
+confirm17,order,meta,K,锦程,2,1,1,"Counter({4: 1, 3: 1})"
+confirm17,order,meta,K,沐风,3,0,0,"Counter({4: 2, 1: 1})"
+confirm17,order,meta,K,北辰,7,2,4,"Counter({2: 4, 3: 2, 4: 1})"
+confirm17,order,meta,K,子涵,5,1,0,"Counter({4: 3, 2: 2})"
+confirm17,order,meta,K,明轩,9,0,0,"Counter({2: 5, 3: 2, 1: 1, 4: 1})"
+confirm17,order,meta,K,朝阳,2,0,0,"Counter({4: 1, 3: 1})"
+confirm17,order,meta,K,嘉禾,1,0,1,Counter({2: 1})
+confirm17,order,meta,K,安平,2,0,1,"Counter({4: 1, 1: 1})"
+confirm17,order,meta,K,书宁,1,1,0,Counter({2: 1})
+confirm17,order,meta,N,明轩,11,0,0,"Counter({2: 6, 3: 2, 1: 2, 4: 1})"
+confirm17,order,meta,N,missing,23,0,0,Counter()
+confirm17,order,meta,N,书宁,1,0,1,Counter({2: 1})
+confirm17,order,meta,N,云飞,13,3,2,"Counter({3: 10, 1: 3})"
+confirm17,order,meta,N,晨光,2,1,0,Counter({1: 2})
+confirm17,order,meta,N,沐风,2,0,0,"Counter({4: 1, 1: 1})"
+confirm17,order,meta,N,北辰,4,2,0,"Counter({3: 2, 2: 2})"
+confirm17,order,meta,N,沐阳,3,0,2,"Counter({3: 2, 4: 1})"
+confirm17,order,meta,N,长乐,2,1,1,"Counter({2: 1, 3: 1})"
+confirm17,order,meta,N,文清,8,0,3,"Counter({2: 4, 1: 3, 3: 1})"
+confirm17,order,meta,N,启明,5,2,1,"Counter({4: 3, 1: 2})"
+confirm17,order,meta,N,佳音,8,1,4,"Counter({2: 4, 4: 2, 1: 1, 3: 1})"
+confirm17,order,meta,N,嘉宁,5,1,2,"Counter({4: 4, 2: 1})"
+confirm17,order,meta,N,子昂,4,3,0,"Counter({2: 2, 3: 2})"
+confirm17,order,meta,N,锦程,4,0,2,Counter({2: 4})
+confirm17,order,meta,N,木兰,4,0,0,"Counter({2: 2, 1: 2})"
+confirm17,order,meta,N,嘉禾,3,1,2,"Counter({2: 2, 1: 1})"
+confirm17,order,meta,N,子涵,10,1,0,"Counter({4: 6, 2: 2, 1: 1, 3: 1})"
+confirm17,order,meta,N,雨彤,11,1,5,"Counter({2: 5, 3: 4, 1: 2})"
+confirm17,order,meta,N,天宇,2,2,0,"Counter({3: 1, 2: 1})"
+confirm17,order,meta,N,安平,8,1,2,"Counter({3: 3, 4: 2, 1: 2, 2: 1})"
+confirm17,order,meta,N,时雨,3,0,0,"Counter({2: 2, 3: 1})"
+confirm17,order,meta,N,思远,1,0,0,Counter({4: 1})
+confirm17,order,meta,N,朝阳,5,0,0,"Counter({2: 2, 4: 1, 1: 1, 3: 1})"
+confirm17,order,meta,N,青山,2,1,0,"Counter({4: 1, 3: 1})"
+confirm17,order,peer,G,子涵,6,0,0,"Counter({4: 5, 2: 1})"
+confirm17,order,peer,G,云飞,7,2,1,"Counter({3: 4, 1: 2, 2: 1})"
+confirm17,order,peer,G,missing,41,0,0,Counter()
+confirm17,order,peer,G,佳音,6,1,3,"Counter({2: 4, 3: 1, 4: 1})"
+confirm17,order,peer,G,青山,3,1,0,"Counter({1: 1, 2: 1, 4: 1})"
+confirm17,order,peer,G,嘉禾,3,0,2,"Counter({2: 2, 3: 1})"
+confirm17,order,peer,G,锦程,4,1,2,"Counter({3: 2, 1: 1, 4: 1})"
+confirm17,order,peer,G,启明,4,2,0,"Counter({4: 2, 1: 1, 3: 1})"
+confirm17,order,peer,G,北辰,4,2,1,"Counter({2: 3, 3: 1})"
+confirm17,order,peer,G,雨彤,8,1,2,"Counter({2: 3, 1: 2, 4: 2, 3: 1})"
+confirm17,order,peer,G,嘉宁,7,1,0,"Counter({1: 3, 4: 2, 2: 2})"
+confirm17,order,peer,G,子昂,4,1,0,"Counter({1: 2, 2: 1, 3: 1})"
+confirm17,order,peer,G,安平,5,0,1,"Counter({1: 2, 3: 2, 4: 1})"
+confirm17,order,peer,G,文清,6,1,2,"Counter({2: 3, 1: 2, 4: 1})"
+confirm17,order,peer,G,思远,5,0,0,"Counter({3: 2, 2: 2, 4: 1})"
+confirm17,order,peer,G,时雨,3,0,2,Counter({2: 3})
+confirm17,order,peer,G,沐风,5,0,2,"Counter({1: 2, 3: 1, 4: 1, 2: 1})"
+confirm17,order,peer,G,天宇,3,3,0,"Counter({2: 2, 3: 1})"
+confirm17,order,peer,G,明轩,3,0,0,"Counter({2: 2, 4: 1})"
+confirm17,order,peer,G,木兰,4,0,0,"Counter({2: 3, 1: 1})"
+confirm17,order,peer,G,沐阳,6,3,1,"Counter({4: 3, 2: 2, 3: 1})"
+confirm17,order,peer,G,书宁,2,0,2,Counter({4: 2})
+confirm17,order,peer,G,长乐,1,0,0,Counter({3: 1})
+confirm17,order,peer,G,晨光,1,0,0,Counter({2: 1})
+confirm17,order,peer,G,朝阳,3,0,0,"Counter({4: 2, 1: 1})"
+confirm17,order,peer,H,子涵,10,3,0,"Counter({4: 5, 2: 3, 3: 2})"
+confirm17,order,peer,H,明轩,2,0,0,"Counter({2: 1, 3: 1})"
+confirm17,order,peer,H,佳音,4,1,1,"Counter({2: 3, 3: 1})"
+confirm17,order,peer,H,missing,40,0,0,Counter()
+confirm17,order,peer,H,云飞,14,6,2,"Counter({3: 10, 2: 4})"
+confirm17,order,peer,H,嘉宁,8,0,2,"Counter({4: 4, 2: 2, 1: 2})"
+confirm17,order,peer,H,木兰,2,0,0,"Counter({2: 1, 1: 1})"
+confirm17,order,peer,H,雨彤,15,1,3,"Counter({2: 6, 1: 4, 4: 4, 3: 1})"
+confirm17,order,peer,H,沐阳,7,4,0,"Counter({3: 3, 2: 2, 1: 1, 4: 1})"
+confirm17,order,peer,H,朝阳,2,0,0,Counter({1: 2})
+confirm17,order,peer,H,文清,3,0,1,"Counter({2: 2, 1: 1})"
+confirm17,order,peer,H,北辰,3,1,1,"Counter({2: 2, 3: 1})"
+confirm17,order,peer,H,嘉禾,4,1,1,"Counter({2: 3, 1: 1})"
+confirm17,order,peer,H,时雨,4,0,0,"Counter({2: 2, 3: 2})"
+confirm17,order,peer,H,子昂,2,2,0,Counter({3: 2})
+confirm17,order,peer,H,青山,1,1,0,Counter({4: 1})
+confirm17,order,peer,H,书宁,3,0,1,"Counter({3: 1, 2: 1, 1: 1})"
+confirm17,order,peer,H,安平,5,1,1,"Counter({1: 2, 3: 1, 4: 1, 2: 1})"
+confirm17,order,peer,H,启明,3,1,0,"Counter({1: 2, 4: 1})"
+confirm17,order,peer,H,思远,1,0,0,Counter({4: 1})
+confirm17,order,peer,H,沐风,5,0,1,"Counter({4: 3, 3: 1, 1: 1})"
+confirm17,order,peer,H,锦程,4,3,1,"Counter({3: 3, 2: 1})"
+confirm17,order,peer,H,天宇,1,0,0,Counter({4: 1})
+confirm17,order,peer,H,长乐,1,0,1,Counter({2: 1})
+confirm17,order,peer,K,云飞,16,7,2,"Counter({3: 12, 1: 2, 2: 2})"
+confirm17,order,peer,K,missing,41,0,0,Counter()
+confirm17,order,peer,K,北辰,8,3,2,"Counter({2: 6, 3: 2})"
+confirm17,order,peer,K,安平,7,0,2,"Counter({1: 3, 3: 2, 4: 2})"
+confirm17,order,peer,K,沐风,4,0,0,"Counter({4: 3, 1: 1})"
+confirm17,order,peer,K,天宇,3,2,0,"Counter({2: 2, 1: 1})"
+confirm17,order,peer,K,嘉宁,4,0,0,"Counter({1: 2, 4: 1, 2: 1})"
+confirm17,order,peer,K,佳音,5,0,2,"Counter({2: 4, 1: 1})"
+confirm17,order,peer,K,明轩,7,0,0,"Counter({4: 3, 2: 2, 1: 1, 3: 1})"
+confirm17,order,peer,K,书宁,2,0,1,"Counter({2: 1, 1: 1})"
+confirm17,order,peer,K,雨彤,11,0,2,"Counter({2: 4, 4: 4, 1: 2, 3: 1})"
+confirm17,order,peer,K,锦程,6,2,1,"Counter({4: 2, 3: 2, 2: 2})"
+confirm17,order,peer,K,嘉禾,3,0,3,Counter({2: 3})
+confirm17,order,peer,K,时雨,1,0,0,Counter({2: 1})
+confirm17,order,peer,K,启明,4,1,2,"Counter({4: 2, 1: 2})"
+confirm17,order,peer,K,木兰,4,0,0,"Counter({2: 2, 1: 2})"
+confirm17,order,peer,K,子昂,2,2,0,"Counter({2: 1, 3: 1})"
+confirm17,order,peer,K,子涵,5,0,0,"Counter({4: 3, 3: 2})"
+confirm17,order,peer,K,晨光,1,0,1,Counter({3: 1})
+confirm17,order,peer,K,文清,4,0,2,"Counter({2: 2, 1: 1, 4: 1})"
+confirm17,order,peer,K,思远,1,0,0,Counter({3: 1})
+confirm17,order,peer,K,沐阳,2,0,0,"Counter({3: 1, 4: 1})"
+confirm17,order,peer,K,青山,1,0,0,Counter({1: 1})
+confirm17,order,peer,K,朝阳,2,0,0,"Counter({2: 1, 4: 1})"
+confirm17,order,peer,N,时雨,3,0,0,Counter({2: 3})
+confirm17,order,peer,N,沐风,3,0,0,"Counter({4: 2, 1: 1})"
+confirm17,order,peer,N,子涵,12,1,0,"Counter({4: 5, 2: 4, 3: 3})"
+confirm17,order,peer,N,沐阳,4,3,0,"Counter({2: 2, 3: 1, 4: 1})"
+confirm17,order,peer,N,长乐,3,1,1,"Counter({3: 2, 2: 1})"
+confirm17,order,peer,N,佳音,3,0,0,Counter({2: 3})
+confirm17,order,peer,N,嘉禾,5,2,2,"Counter({2: 3, 4: 1, 1: 1})"
+confirm17,order,peer,N,锦程,3,1,0,"Counter({4: 2, 3: 1})"
+confirm17,order,peer,N,明轩,7,0,0,"Counter({2: 5, 1: 1, 4: 1})"
+confirm17,order,peer,N,missing,39,0,0,Counter()
+confirm17,order,peer,N,雨彤,8,1,0,"Counter({2: 4, 4: 3, 1: 1})"
+confirm17,order,peer,N,朝阳,4,0,0,"Counter({4: 3, 1: 1})"
+confirm17,order,peer,N,云飞,6,4,1,Counter({3: 6})
+confirm17,order,peer,N,书宁,2,0,0,"Counter({1: 1, 3: 1})"
+confirm17,order,peer,N,安平,10,1,2,"Counter({4: 4, 1: 3, 3: 2, 2: 1})"
+confirm17,order,peer,N,文清,5,1,2,"Counter({2: 2, 1: 2, 4: 1})"
+confirm17,order,peer,N,子昂,3,3,0,"Counter({3: 2, 1: 1})"
+confirm17,order,peer,N,青山,3,2,0,"Counter({4: 2, 1: 1})"
+confirm17,order,peer,N,思远,3,0,0,"Counter({3: 2, 2: 1})"
+confirm17,order,peer,N,木兰,6,1,0,"Counter({1: 3, 2: 2, 4: 1})"
+confirm17,order,peer,N,嘉宁,6,0,2,"Counter({4: 3, 1: 2, 3: 1})"
+confirm17,order,peer,N,天宇,1,0,0,Counter({4: 1})
+confirm17,order,peer,N,启明,2,1,0,"Counter({4: 1, 3: 1})"
+confirm17,order,peer,N,北辰,3,0,3,"Counter({2: 2, 4: 1})"
+clockConfirm,clock,ability,B,05,6,0,0,"Counter({1: 4, 4: 1})"
+clockConfirm,clock,ability,B,21,8,0,1,"Counter({2: 4, 4: 3, 3: 1})"
+clockConfirm,clock,ability,B,18,7,0,1,"Counter({1: 4, 4: 3})"
+clockConfirm,clock,ability,B,20,12,0,0,"Counter({4: 7, 1: 4})"
+clockConfirm,clock,ability,B,16,11,0,1,"Counter({1: 5, 4: 3, 3: 1})"
+clockConfirm,clock,ability,B,08,14,0,0,"Counter({3: 7, 4: 4})"
+clockConfirm,clock,ability,B,04,10,0,0,"Counter({1: 4, 2: 2, 3: 1})"
+clockConfirm,clock,ability,B,14,5,0,1,"Counter({2: 3, 3: 1})"
+clockConfirm,clock,ability,B,06,3,0,0,Counter({2: 3})
+clockConfirm,clock,ability,B,15,9,1,0,"Counter({3: 6, 2: 2, 1: 1})"
+clockConfirm,clock,ability,B,missing,26,0,0,Counter()
+clockConfirm,clock,ability,B,23,8,1,0,"Counter({4: 4, 1: 4})"
+clockConfirm,clock,ability,B,12,7,0,0,"Counter({1: 3, 2: 2})"
+clockConfirm,clock,ability,B,02,2,0,0,Counter()
+clockConfirm,clock,ability,B,22,2,0,0,"Counter({4: 1, 2: 1})"
+clockConfirm,clock,ability,B,01,13,0,0,"Counter({1: 6, 2: 4, 3: 3})"
+clockConfirm,clock,ability,B,00,10,2,0,"Counter({2: 5, 3: 3})"
+clockConfirm,clock,ability,B,13,8,1,0,"Counter({2: 3, 4: 3, 1: 1})"
+clockConfirm,clock,ability,B,03,3,0,0,Counter({4: 1})
+clockConfirm,clock,ability,B,17,6,0,1,"Counter({2: 3, 3: 2, 1: 1})"
+clockConfirm,clock,ability,B,07,5,0,1,"Counter({3: 4, 1: 1})"
+clockConfirm,clock,ability,B,11,6,0,0,"Counter({4: 4, 1: 1})"
+clockConfirm,clock,ability,B,09,4,0,0,Counter({3: 4})
+clockConfirm,clock,ability,B,10,5,0,0,"Counter({3: 2, 2: 1})"
+clockConfirm,clock,ability,B,19,2,0,0,Counter({1: 2})
+clockConfirm,clock,archive,S,05,2,0,0,"Counter({1: 1, 4: 1})"
+clockConfirm,clock,archive,S,missing,4,0,0,Counter()
+clockConfirm,clock,archive,S,07,2,0,0,Counter({3: 1})
+clockConfirm,clock,archive,S,01,3,0,0,"Counter({2: 1, 1: 1})"
+clockConfirm,clock,archive,S,14,1,0,0,Counter({2: 1})
+clockConfirm,clock,archive,S,09,1,0,0,Counter({3: 1})
+clockConfirm,clock,archive,S,12,3,0,0,"Counter({1: 1, 2: 1})"
+clockConfirm,clock,archive,S,08,3,0,0,"Counter({3: 2, 4: 1})"
+clockConfirm,clock,archive,S,04,3,0,0,"Counter({3: 1, 1: 1, 2: 1})"
+clockConfirm,clock,archive,S,23,3,1,0,"Counter({4: 1, 3: 1})"
+clockConfirm,clock,archive,S,10,2,0,0,"Counter({2: 1, 3: 1})"
+clockConfirm,clock,archive,S,17,1,1,0,Counter({4: 1})
+clockConfirm,clock,archive,S,06,2,0,0,Counter({2: 1})
+clockConfirm,clock,archive,S,13,1,0,0,Counter({4: 1})
+clockConfirm,clock,archive,S,15,2,0,0,Counter({3: 2})
+clockConfirm,clock,archive,S,18,2,0,0,"Counter({1: 1, 4: 1})"
+clockConfirm,clock,archive,S,21,4,0,1,"Counter({4: 2, 3: 1, 2: 1})"
+clockConfirm,clock,archive,S,03,1,0,0,Counter({4: 1})
+clockConfirm,clock,archive,S,11,1,0,0,Counter({4: 1})
+clockConfirm,clock,archive,S,16,3,0,0,"Counter({4: 1, 1: 1, 3: 1})"
+clockConfirm,clock,archive,S,00,2,0,0,"Counter({3: 1, 2: 1})"
+clockConfirm,clock,archive,S,20,1,0,0,Counter({1: 1})
+clockConfirm,clock,archive,S,22,1,0,0,Counter({4: 1})
+clockConfirm,clock,archiveK,T,22,1,0,0,Counter({2: 1})
+clockConfirm,clock,archiveK,T,16,3,0,0,"Counter({1: 1, 3: 1, 4: 1})"
+clockConfirm,clock,archiveK,T,20,3,0,0,"Counter({4: 2, 1: 1})"
+clockConfirm,clock,archiveK,T,01,2,0,0,"Counter({2: 1, 1: 1})"
+clockConfirm,clock,archiveK,T,03,1,0,0,Counter({1: 1})
+clockConfirm,clock,archiveK,T,11,5,0,0,"Counter({4: 2, 1: 1})"
+clockConfirm,clock,archiveK,T,06,3,0,0,"Counter({3: 1, 2: 1})"
+clockConfirm,clock,archiveK,T,21,2,0,0,"Counter({2: 1, 4: 1})"
+clockConfirm,clock,archiveK,T,08,4,0,0,"Counter({3: 2, 4: 1})"
+clockConfirm,clock,archiveK,T,17,2,0,0,"Counter({3: 1, 1: 1})"
+clockConfirm,clock,archiveK,T,23,3,0,0,"Counter({4: 1, 1: 1})"
+clockConfirm,clock,archiveK,T,15,2,0,0,"Counter({3: 1, 2: 1})"
+clockConfirm,clock,archiveK,T,12,2,0,0,"Counter({2: 1, 1: 1})"
+clockConfirm,clock,archiveK,T,13,1,0,0,Counter({4: 1})
+clockConfirm,clock,archiveK,T,missing,3,0,0,Counter()
+clockConfirm,clock,archiveK,T,19,1,0,0,Counter({1: 1})
+clockConfirm,clock,archiveK,T,09,1,0,0,Counter({3: 1})
+clockConfirm,clock,archiveK,T,07,1,0,0,Counter({3: 1})
+clockConfirm,clock,archiveK,T,18,2,0,0,"Counter({2: 1, 1: 1})"
+clockConfirm,clock,archiveK,T,04,2,0,0,"Counter({1: 1, 3: 1})"
+clockConfirm,clock,archiveK,T,00,2,0,0,"Counter({3: 1, 2: 1})"
+clockConfirm,clock,archiveK,T,14,1,0,0,Counter({2: 1})
+clockConfirm,clock,archiveK,T,05,1,0,0,Counter({1: 1})
+clockConfirm,clock,clean,N1,10,3,0,0,"Counter({2: 1, 3: 1})"
+clockConfirm,clock,clean,N1,16,3,0,0,"Counter({1: 1, 4: 1, 3: 1})"
+clockConfirm,clock,clean,N1,missing,6,0,0,Counter()
+clockConfirm,clock,clean,N1,21,2,0,0,"Counter({2: 1, 4: 1})"
+clockConfirm,clock,clean,N1,20,3,1,0,"Counter({3: 1, 1: 1, 4: 1})"
+clockConfirm,clock,clean,N1,05,1,0,0,Counter({4: 1})
+clockConfirm,clock,clean,N1,08,4,0,0,"Counter({3: 2, 4: 1})"
+clockConfirm,clock,clean,N1,15,3,0,1,"Counter({3: 2, 1: 1})"
+clockConfirm,clock,clean,N1,01,3,0,0,"Counter({1: 1, 2: 1, 3: 1})"
+clockConfirm,clock,clean,N1,12,3,0,0,"Counter({1: 1, 2: 1})"
+clockConfirm,clock,clean,N1,04,2,0,0,"Counter({2: 1, 1: 1})"
+clockConfirm,clock,clean,N1,11,2,0,0,"Counter({1: 1, 4: 1})"
+clockConfirm,clock,clean,N1,23,1,0,0,Counter({1: 1})
+clockConfirm,clock,clean,N1,22,1,0,0,Counter({2: 1})
+clockConfirm,clock,clean,N1,19,2,0,0,Counter({1: 1})
+clockConfirm,clock,clean,N1,03,1,0,0,Counter()
+clockConfirm,clock,clean,N1,17,1,1,0,Counter({4: 1})
+clockConfirm,clock,clean,N1,06,1,0,0,Counter({2: 1})
+clockConfirm,clock,clean,N1,07,1,0,0,Counter({3: 1})
+clockConfirm,clock,clean,N1,18,2,0,1,"Counter({1: 1, 3: 1})"
+clockConfirm,clock,clean,N1,13,2,0,0,"Counter({4: 1, 2: 1})"
+clockConfirm,clock,clean,N1,09,1,0,0,Counter({3: 1})
+clockConfirm,clock,clean,N2,10,2,0,0,"Counter({2: 1, 3: 1})"
+clockConfirm,clock,clean,N2,12,2,0,0,Counter({2: 1})
+clockConfirm,clock,clean,N2,02,1,0,0,Counter()
+clockConfirm,clock,clean,N2,08,3,0,0,"Counter({3: 1, 4: 1})"
+clockConfirm,clock,clean,N2,01,2,0,0,"Counter({1: 1, 2: 1})"
+clockConfirm,clock,clean,N2,23,2,0,0,"Counter({4: 1, 1: 1})"
+clockConfirm,clock,clean,N2,19,2,0,0,Counter({1: 1})
+clockConfirm,clock,clean,N2,13,2,0,0,"Counter({4: 1, 2: 1})"
+clockConfirm,clock,clean,N2,21,2,0,0,"Counter({4: 1, 2: 1})"
+clockConfirm,clock,clean,N2,missing,5,0,0,Counter()
+clockConfirm,clock,clean,N2,07,1,0,0,Counter({3: 1})
+clockConfirm,clock,clean,N2,11,3,0,0,Counter({4: 2})
+clockConfirm,clock,clean,N2,20,2,0,0,"Counter({4: 1, 1: 1})"
+clockConfirm,clock,clean,N2,09,3,0,0,Counter({3: 2})
+clockConfirm,clock,clean,N2,05,2,0,0,"Counter({4: 1, 1: 1})"
+clockConfirm,clock,clean,N2,22,1,0,0,Counter({2: 1})
+clockConfirm,clock,clean,N2,18,2,0,0,"Counter({4: 1, 1: 1})"
+clockConfirm,clock,clean,N2,17,1,1,0,Counter({4: 1})
+clockConfirm,clock,clean,N2,16,3,0,0,"Counter({1: 1, 4: 1})"
+clockConfirm,clock,clean,N2,03,1,0,0,Counter({1: 1})
+clockConfirm,clock,clean,N2,04,2,0,0,"Counter({3: 1, 1: 1})"
+clockConfirm,clock,clean,N2,00,2,0,0,"Counter({3: 1, 2: 1})"
+clockConfirm,clock,clean,N2,06,1,0,0,Counter({2: 1})
+clockConfirm,clock,clean,N2,15,1,0,0,Counter({3: 1})
+clockConfirm,clock,meta,E,16,1,1,0,Counter({2: 1})
+clockConfirm,clock,meta,E,14,2,2,0,Counter({4: 2})
+clockConfirm,clock,meta,E,00,6,6,0,"Counter({1: 2, 3: 2, 4: 1, 2: 1})"
+clockConfirm,clock,meta,E,13,2,2,0,"Counter({1: 1, 2: 1})"
+clockConfirm,clock,meta,E,23,2,2,0,"Counter({4: 1, 1: 1})"
+clockConfirm,clock,meta,E,01,3,3,0,"Counter({3: 1, 2: 1, 1: 1})"
+clockConfirm,clock,meta,E,09,3,3,0,"Counter({3: 2, 1: 1})"
+clockConfirm,clock,meta,E,08,3,3,0,"Counter({3: 1, 2: 1, 4: 1})"
+clockConfirm,clock,meta,E,12,2,2,0,Counter({1: 2})
+clockConfirm,clock,meta,E,18,2,2,0,"Counter({1: 1, 4: 1})"
+clockConfirm,clock,meta,E,07,1,1,0,Counter({2: 1})
+clockConfirm,clock,meta,E,19,1,1,0,Counter({4: 1})
+clockConfirm,clock,meta,E,15,2,2,0,"Counter({2: 1, 1: 1})"
+clockConfirm,clock,meta,E,missing,6,0,0,Counter()
+clockConfirm,clock,meta,E,17,2,2,0,"Counter({4: 1, 3: 1})"
+clockConfirm,clock,meta,E,20,3,3,0,"Counter({1: 1, 4: 1, 3: 1})"
+clockConfirm,clock,meta,E,03,2,2,0,"Counter({3: 1, 2: 1})"
+clockConfirm,clock,meta,E,10,1,1,0,Counter({2: 1})
+clockConfirm,clock,meta,E,04,1,1,0,Counter({3: 1})
+clockConfirm,clock,meta,E,05,2,2,0,"Counter({4: 1, 1: 1})"
+clockConfirm,clock,meta,E,22,1,1,0,Counter({4: 1})
+clockConfirm,clock,meta,G,00,7,0,0,"Counter({2: 3, 3: 3})"
+clockConfirm,clock,meta,G,12,6,0,0,"Counter({2: 3, 1: 3})"
+clockConfirm,clock,meta,G,23,6,0,0,"Counter({1: 3, 4: 3})"
+clockConfirm,clock,meta,G,missing,16,0,0,Counter()
+clockConfirm,clock,meta,G,06,3,0,0,Counter({2: 3})
+clockConfirm,clock,meta,G,15,9,0,0,"Counter({3: 6, 2: 3})"
+clockConfirm,clock,meta,G,10,6,0,0,"Counter({2: 3, 3: 3})"
+clockConfirm,clock,meta,G,05,8,0,2,"Counter({1: 5, 4: 3})"
+clockConfirm,clock,meta,G,17,6,0,0,"Counter({1: 2, 3: 2, 2: 2})"
+clockConfirm,clock,meta,G,16,8,0,1,"Counter({4: 4, 1: 2, 3: 2})"
+clockConfirm,clock,meta,G,21,7,0,0,"Counter({4: 4, 2: 3})"
+clockConfirm,clock,meta,G,11,6,0,1,"Counter({4: 3, 1: 2, 3: 1})"
+clockConfirm,clock,meta,G,01,7,0,0,"Counter({1: 4, 2: 2, 3: 1})"
+clockConfirm,clock,meta,G,04,8,0,0,"Counter({1: 3, 2: 3, 3: 2})"
+clockConfirm,clock,meta,G,18,5,0,0,"Counter({1: 3, 4: 2})"
+clockConfirm,clock,meta,G,22,4,0,0,"Counter({4: 2, 2: 2})"
+clockConfirm,clock,meta,G,09,3,0,0,Counter({3: 3})
+clockConfirm,clock,meta,G,14,3,0,1,"Counter({2: 2, 3: 1})"
+clockConfirm,clock,meta,G,20,5,1,0,"Counter({4: 3, 1: 1, 3: 1})"
+clockConfirm,clock,meta,G,08,9,0,0,"Counter({3: 6, 4: 3})"
+clockConfirm,clock,meta,G,13,4,0,0,"Counter({4: 3, 2: 1})"
+clockConfirm,clock,meta,G,07,3,0,0,Counter({3: 3})
+clockConfirm,clock,meta,G,19,5,0,1,"Counter({1: 3, 2: 1})"
+clockConfirm,clock,meta,H,01,15,6,0,"Counter({3: 6, 2: 4, 1: 4})"
+clockConfirm,clock,meta,H,17,7,2,0,"Counter({2: 3, 1: 2, 4: 1, 3: 1})"
+clockConfirm,clock,meta,H,08,11,4,0,"Counter({4: 5, 3: 4, 2: 2})"
+clockConfirm,clock,meta,H,15,5,0,0,"Counter({3: 4, 2: 1})"
+clockConfirm,clock,meta,H,06,1,0,0,Counter({2: 1})
+clockConfirm,clock,meta,H,16,7,0,0,"Counter({4: 3, 1: 2, 3: 2})"
+clockConfirm,clock,meta,H,12,5,0,0,"Counter({1: 3, 2: 2})"
+clockConfirm,clock,meta,H,19,3,1,0,"Counter({1: 2, 4: 1})"
+clockConfirm,clock,meta,H,missing,16,0,0,Counter()
+clockConfirm,clock,meta,H,21,5,0,0,"Counter({4: 3, 2: 2})"
+clockConfirm,clock,meta,H,10,5,1,0,"Counter({2: 4, 3: 1})"
+clockConfirm,clock,meta,H,14,6,2,2,"Counter({2: 2, 4: 2, 3: 2})"
+clockConfirm,clock,meta,H,00,14,10,0,"Counter({2: 4, 4: 4, 3: 3, 1: 3})"
+clockConfirm,clock,meta,H,18,7,1,0,"Counter({4: 4, 1: 3})"
+clockConfirm,clock,meta,H,04,5,0,0,"Counter({3: 2, 2: 1, 1: 1})"
+clockConfirm,clock,meta,H,20,8,1,0,"Counter({4: 6, 1: 2})"
+clockConfirm,clock,meta,H,09,6,2,0,"Counter({3: 5, 4: 1})"
+clockConfirm,clock,meta,H,13,4,1,0,"Counter({4: 2, 2: 2})"
+clockConfirm,clock,meta,H,03,2,2,0,"Counter({3: 1, 2: 1})"
+clockConfirm,clock,meta,H,05,4,2,0,"Counter({1: 3, 4: 1})"
+clockConfirm,clock,meta,H,11,5,0,0,"Counter({4: 4, 1: 1})"
+clockConfirm,clock,meta,H,22,1,0,0,Counter({2: 1})
+clockConfirm,clock,meta,H,23,2,2,0,"Counter({1: 1, 3: 1})"
+clockConfirm,clock,meta,K,09,2,0,1,"Counter({4: 1, 3: 1})"
+clockConfirm,clock,meta,K,04,4,0,1,"Counter({3: 3, 1: 1})"
+clockConfirm,clock,meta,K,01,7,0,0,"Counter({1: 4, 3: 2, 2: 1})"
+clockConfirm,clock,meta,K,10,4,0,0,"Counter({3: 3, 2: 1})"
+clockConfirm,clock,meta,K,18,7,0,3,"Counter({1: 3, 4: 2, 3: 1})"
+clockConfirm,clock,meta,K,missing,24,0,0,Counter()
+clockConfirm,clock,meta,K,06,2,0,1,"Counter({2: 1, 3: 1})"
+clockConfirm,clock,meta,K,20,7,0,2,"Counter({4: 5, 3: 1, 1: 1})"
+clockConfirm,clock,meta,K,00,4,0,0,"Counter({3: 3, 2: 1})"
+clockConfirm,clock,meta,K,16,11,0,4,"Counter({3: 5, 1: 3, 4: 2, 2: 1})"
+clockConfirm,clock,meta,K,11,6,0,1,"Counter({4: 5, 2: 1})"
+clockConfirm,clock,meta,K,17,6,0,1,"Counter({1: 2, 3: 2, 2: 2})"
+clockConfirm,clock,meta,K,07,7,0,4,"Counter({4: 3, 3: 3, 2: 1})"
+clockConfirm,clock,meta,K,05,7,0,3,"Counter({1: 4, 4: 2, 3: 1})"
+clockConfirm,clock,meta,K,08,7,0,0,"Counter({3: 4, 4: 2})"
+clockConfirm,clock,meta,K,14,6,0,3,"Counter({2: 4, 3: 2})"
+clockConfirm,clock,meta,K,13,4,0,1,Counter({4: 4})
+clockConfirm,clock,meta,K,15,7,0,0,"Counter({3: 4, 2: 3})"
+clockConfirm,clock,meta,K,12,3,0,1,Counter({2: 2})
+clockConfirm,clock,meta,K,23,6,0,2,"Counter({4: 5, 1: 1})"
+clockConfirm,clock,meta,K,19,4,0,2,"Counter({1: 2, 3: 1, 2: 1})"
+clockConfirm,clock,meta,K,02,2,0,1,Counter({1: 1})
+clockConfirm,clock,meta,K,21,5,0,0,"Counter({4: 3, 3: 1, 2: 1})"
+clockConfirm,clock,meta,K,22,2,0,0,Counter({4: 2})
+clockConfirm,clock,meta,N,14,7,0,3,"Counter({2: 4, 4: 1, 3: 1})"
+clockConfirm,clock,meta,N,23,9,3,1,"Counter({4: 3, 1: 2, 2: 1, 3: 1})"
+clockConfirm,clock,meta,N,05,8,0,0,"Counter({4: 3, 1: 2})"
+clockConfirm,clock,meta,N,15,11,0,0,"Counter({3: 5, 2: 3})"
+clockConfirm,clock,meta,N,21,6,0,2,"Counter({4: 3, 2: 3})"
+clockConfirm,clock,meta,N,03,1,0,0,Counter()
+clockConfirm,clock,meta,N,01,8,0,0,"Counter({1: 4, 2: 2, 3: 1})"
+clockConfirm,clock,meta,N,09,3,0,0,Counter({3: 3})
+clockConfirm,clock,meta,N,08,10,0,0,"Counter({3: 5, 4: 2})"
+clockConfirm,clock,meta,N,18,3,0,0,"Counter({4: 2, 1: 1})"
+clockConfirm,clock,meta,N,16,8,0,1,"Counter({4: 3, 1: 2, 3: 2})"
+clockConfirm,clock,meta,N,00,8,2,0,"Counter({2: 3, 1: 2, 3: 1})"
+clockConfirm,clock,meta,N,22,4,0,0,"Counter({2: 3, 4: 1})"
+clockConfirm,clock,meta,N,10,3,0,0,"Counter({3: 2, 2: 1})"
+clockConfirm,clock,meta,N,missing,9,0,0,Counter()
+clockConfirm,clock,meta,N,02,2,0,0,Counter({1: 1})
+clockConfirm,clock,meta,N,12,6,0,0,"Counter({2: 3, 1: 3})"
+clockConfirm,clock,meta,N,20,5,1,0,"Counter({1: 3, 4: 2})"
+clockConfirm,clock,meta,N,04,6,0,0,"Counter({1: 3, 2: 2, 3: 1})"
+clockConfirm,clock,meta,N,19,3,0,0,Counter({1: 2})
+clockConfirm,clock,meta,N,17,5,0,0,"Counter({3: 3, 2: 1})"
+clockConfirm,clock,meta,N,07,4,0,1,"Counter({3: 3, 1: 1})"
+clockConfirm,clock,meta,N,06,4,0,0,Counter({2: 3})
+clockConfirm,clock,meta,N,11,6,0,0,"Counter({4: 3, 1: 2})"
+clockConfirm,clock,meta,N,13,5,0,0,"Counter({2: 3, 4: 2})"
+clockConfirm,clock,peer,G,20,3,0,0,Counter({4: 3})
+clockConfirm,clock,peer,G,missing,48,0,0,Counter()
+clockConfirm,clock,peer,G,18,3,0,0,"Counter({4: 2, 1: 1})"
+clockConfirm,clock,peer,G,01,8,2,0,"Counter({2: 4, 1: 4})"
+clockConfirm,clock,peer,G,00,3,0,0,Counter({3: 2})
+clockConfirm,clock,peer,G,21,4,0,0,"Counter({4: 3, 2: 1})"
+clockConfirm,clock,peer,G,09,4,0,0,Counter({3: 3})
+clockConfirm,clock,peer,G,13,4,0,0,"Counter({4: 2, 2: 1})"
+clockConfirm,clock,peer,G,23,4,1,0,"Counter({4: 2, 1: 2})"
+clockConfirm,clock,peer,G,17,4,0,0,Counter({3: 2})
+clockConfirm,clock,peer,G,02,2,0,0,Counter()
+clockConfirm,clock,peer,G,04,5,0,0,"Counter({3: 2, 2: 2, 1: 1})"
+clockConfirm,clock,peer,G,05,8,0,0,"Counter({1: 3, 4: 3})"
+clockConfirm,clock,peer,G,08,8,0,0,"Counter({3: 4, 4: 3})"
+clockConfirm,clock,peer,G,10,6,0,0,"Counter({2: 3, 3: 3})"
+clockConfirm,clock,peer,G,11,3,0,0,Counter({4: 3})
+clockConfirm,clock,peer,G,16,7,1,1,"Counter({4: 2, 1: 2, 3: 2, 2: 1})"
+clockConfirm,clock,peer,G,19,2,0,0,Counter({1: 2})
+clockConfirm,clock,peer,G,12,5,0,1,"Counter({2: 2, 1: 1})"
+clockConfirm,clock,peer,G,06,2,0,0,"Counter({2: 1, 3: 1})"
+clockConfirm,clock,peer,G,07,3,0,0,Counter({3: 3})
+clockConfirm,clock,peer,G,14,2,0,1,"Counter({2: 1, 3: 1})"
+clockConfirm,clock,peer,G,22,2,0,0,Counter({2: 2})
+clockConfirm,clock,peer,G,15,4,0,0,Counter({3: 3})
+clockConfirm,clock,peer,H,missing,41,0,0,Counter()
+clockConfirm,clock,peer,H,01,7,0,0,"Counter({1: 4, 2: 2, 3: 1})"
+clockConfirm,clock,peer,H,11,5,0,0,"Counter({4: 3, 1: 2})"
+clockConfirm,clock,peer,H,15,8,1,0,"Counter({3: 4, 1: 1, 2: 1})"
+clockConfirm,clock,peer,H,05,4,0,0,"Counter({4: 2, 1: 2})"
+clockConfirm,clock,peer,H,09,3,0,1,"Counter({4: 2, 3: 1})"
+clockConfirm,clock,peer,H,04,7,0,0,"Counter({1: 3, 3: 2, 2: 2})"
+clockConfirm,clock,peer,H,22,3,0,0,Counter({2: 3})
+clockConfirm,clock,peer,H,06,4,0,0,Counter({2: 2})
+clockConfirm,clock,peer,H,21,8,0,0,"Counter({2: 3, 4: 2})"
+clockConfirm,clock,peer,H,14,5,0,2,"Counter({2: 4, 3: 1})"
+clockConfirm,clock,peer,H,17,2,0,0,Counter({3: 2})
+clockConfirm,clock,peer,H,20,4,0,0,"Counter({4: 3, 1: 1})"
+clockConfirm,clock,peer,H,23,6,1,1,"Counter({1: 3, 4: 2, 2: 1})"
+clockConfirm,clock,peer,H,08,6,0,0,"Counter({3: 5, 4: 1})"
+clockConfirm,clock,peer,H,18,4,1,1,"Counter({4: 3, 3: 1})"
+clockConfirm,clock,peer,H,02,2,0,0,Counter()
+clockConfirm,clock,peer,H,03,3,0,0,Counter()
+clockConfirm,clock,peer,H,16,7,0,1,"Counter({4: 3, 3: 2, 1: 1})"
+clockConfirm,clock,peer,H,10,3,0,0,"Counter({3: 1, 2: 1})"
+clockConfirm,clock,peer,H,13,3,0,0,Counter({4: 3})
+clockConfirm,clock,peer,H,19,2,0,0,Counter({1: 1})
+clockConfirm,clock,peer,H,00,5,2,0,"Counter({2: 4, 3: 1})"
+clockConfirm,clock,peer,H,12,2,0,0,"Counter({1: 1, 2: 1})"
+clockConfirm,clock,peer,K,18,3,0,0,"Counter({4: 2, 1: 1})"
+clockConfirm,clock,peer,K,14,4,0,2,"Counter({2: 1, 3: 1})"
+clockConfirm,clock,peer,K,20,6,0,0,"Counter({1: 3, 4: 2})"
+clockConfirm,clock,peer,K,11,5,0,0,"Counter({4: 2, 1: 2})"
+clockConfirm,clock,peer,K,missing,51,0,0,Counter()
+clockConfirm,clock,peer,K,05,6,0,0,"Counter({1: 3, 4: 2})"
+clockConfirm,clock,peer,K,17,3,0,0,"Counter({1: 1, 3: 1})"
+clockConfirm,clock,peer,K,08,8,0,0,"Counter({3: 5, 4: 2})"
+clockConfirm,clock,peer,K,10,3,0,0,Counter({2: 1})
+clockConfirm,clock,peer,K,01,7,0,0,"Counter({2: 3, 1: 2, 3: 1})"
+clockConfirm,clock,peer,K,21,4,0,1,"Counter({4: 3, 2: 1})"
+clockConfirm,clock,peer,K,13,4,0,0,"Counter({4: 2, 2: 1})"
+clockConfirm,clock,peer,K,22,4,0,0,"Counter({2: 2, 4: 1})"
+clockConfirm,clock,peer,K,04,4,0,0,"Counter({2: 3, 1: 1})"
+clockConfirm,clock,peer,K,16,7,0,0,"Counter({4: 2, 1: 2, 3: 2})"
+clockConfirm,clock,peer,K,23,7,2,0,"Counter({1: 3, 3: 1, 4: 1})"
+clockConfirm,clock,peer,K,12,3,0,0,"Counter({2: 2, 1: 1})"
+clockConfirm,clock,peer,K,06,3,0,0,Counter({2: 3})
+clockConfirm,clock,peer,K,00,5,0,0,"Counter({2: 2, 3: 2})"
+clockConfirm,clock,peer,K,19,1,0,0,Counter({1: 1})
+clockConfirm,clock,peer,K,09,1,0,0,Counter({3: 1})
+clockConfirm,clock,peer,K,15,4,0,0,"Counter({2: 2, 3: 1})"
+clockConfirm,clock,peer,K,07,1,0,0,Counter({3: 1})
+clockConfirm,clock,peer,N,19,1,0,0,Counter({1: 1})
+clockConfirm,clock,peer,N,17,4,1,0,"Counter({3: 2, 2: 1, 4: 1})"
+clockConfirm,clock,peer,N,missing,41,0,0,Counter()
+clockConfirm,clock,peer,N,20,5,0,0,"Counter({4: 3, 1: 1})"
+clockConfirm,clock,peer,N,13,4,0,0,"Counter({2: 2, 4: 2})"
+clockConfirm,clock,peer,N,00,8,0,0,"Counter({3: 2, 2: 2})"
+clockConfirm,clock,peer,N,02,1,0,0,Counter()
+clockConfirm,clock,peer,N,16,10,0,0,"Counter({1: 3, 4: 2, 3: 1})"
+clockConfirm,clock,peer,N,18,5,0,0,"Counter({4: 3, 1: 1})"
+clockConfirm,clock,peer,N,05,5,0,0,"Counter({1: 2, 4: 1})"
+clockConfirm,clock,peer,N,01,6,0,0,"Counter({2: 3, 1: 2, 3: 1})"
+clockConfirm,clock,peer,N,04,5,0,0,"Counter({3: 1, 1: 1, 2: 1})"
+clockConfirm,clock,peer,N,11,7,0,0,"Counter({1: 3, 4: 3})"
+clockConfirm,clock,peer,N,07,3,0,0,Counter({3: 2})
+clockConfirm,clock,peer,N,08,5,0,0,"Counter({3: 2, 4: 2})"
+clockConfirm,clock,peer,N,12,6,0,0,"Counter({2: 3, 1: 1})"
+clockConfirm,clock,peer,N,23,2,0,0,Counter({4: 2})
+clockConfirm,clock,peer,N,15,5,0,0,Counter({3: 4})
+clockConfirm,clock,peer,N,09,3,0,0,Counter({3: 3})
+clockConfirm,clock,peer,N,14,5,1,0,"Counter({2: 3, 4: 1})"
+clockConfirm,clock,peer,N,21,5,0,0,"Counter({4: 3, 2: 2})"
+clockConfirm,clock,peer,N,10,3,0,0,"Counter({2: 1, 3: 1})"
+clockConfirm,clock,peer,N,06,2,0,0,Counter({2: 2})
+clockConfirm,clock,peer,N,22,2,0,0,"Counter({2: 1, 4: 1})"
+clockConfirm,clock,peer,N,03,1,0,0,Counter({1: 1})
+clockConfirm,clock,twin,UG,05,2,0,0,Counter()
+clockConfirm,clock,twin,UG,08,2,0,0,Counter()
+clockConfirm,clock,twin,UG,20,3,0,0,Counter()
+clockConfirm,clock,twin,UG,16,3,0,0,Counter()
+clockConfirm,clock,twin,UG,00,3,0,0,Counter()
+clockConfirm,clock,twin,UG,11,3,0,0,Counter()
+clockConfirm,clock,twin,UG,15,2,0,0,Counter()
+clockConfirm,clock,twin,UG,21,2,0,0,Counter()
+clockConfirm,clock,twin,UG,missing,5,0,0,Counter()
+clockConfirm,clock,twin,UG,10,2,0,0,Counter()
+clockConfirm,clock,twin,UG,17,3,0,0,Counter()
+clockConfirm,clock,twin,UG,09,2,0,0,Counter()
+clockConfirm,clock,twin,UG,02,1,0,0,Counter()
+clockConfirm,clock,twin,UG,06,2,0,0,Counter()
+clockConfirm,clock,twin,UG,12,2,0,0,Counter()
+clockConfirm,clock,twin,UG,23,2,0,0,Counter()
+clockConfirm,clock,twin,UG,01,2,0,0,Counter()
+clockConfirm,clock,twin,UG,07,1,0,0,Counter()
+clockConfirm,clock,twin,UG,19,1,0,0,Counter()
+clockConfirm,clock,twin,UG,04,2,0,0,Counter()
+clockConfirm,clock,twin,UG,13,1,0,0,Counter()
+clockConfirm,clock,twin,UG,14,1,0,0,Counter()
+clockConfirm,clock,twin,UG,22,1,0,0,Counter()
+clockConfirm,clock,twin,UH,05,2,0,0,Counter()
+clockConfirm,clock,twin,UH,20,2,0,0,Counter()
+clockConfirm,clock,twin,UH,12,4,1,0,Counter()
+clockConfirm,clock,twin,UH,04,3,0,0,Counter()
+clockConfirm,clock,twin,UH,16,3,0,0,Counter()
+clockConfirm,clock,twin,UH,01,4,0,0,Counter()
+clockConfirm,clock,twin,UH,missing,8,0,0,Counter()
+clockConfirm,clock,twin,UH,22,2,0,0,Counter()
+clockConfirm,clock,twin,UH,10,1,0,0,Counter()
+clockConfirm,clock,twin,UH,13,1,0,0,Counter()
+clockConfirm,clock,twin,UH,08,2,0,0,Counter()
+clockConfirm,clock,twin,UH,14,3,0,0,Counter()
+clockConfirm,clock,twin,UH,06,2,0,0,Counter()
+clockConfirm,clock,twin,UH,21,2,0,0,Counter()
+clockConfirm,clock,twin,UH,07,1,0,0,Counter()
+clockConfirm,clock,twin,UH,17,3,0,0,Counter()
+clockConfirm,clock,twin,UH,00,1,0,0,Counter()
+clockConfirm,clock,twin,UH,18,1,0,0,Counter()
+clockConfirm,clock,twin,UH,15,2,0,0,Counter()
+clockConfirm,clock,twin,UH,23,1,0,0,Counter()
+clockConfirm,clock,twin,UK,23,2,0,0,Counter()
+clockConfirm,clock,twin,UK,21,1,0,0,Counter()
+clockConfirm,clock,twin,UK,12,3,0,0,Counter()
+clockConfirm,clock,twin,UK,10,2,0,0,Counter()
+clockConfirm,clock,twin,UK,01,2,0,0,Counter()
+clockConfirm,clock,twin,UK,08,3,0,0,Counter()
+clockConfirm,clock,twin,UK,14,1,0,0,Counter()
+clockConfirm,clock,twin,UK,16,3,0,1,Counter()
+clockConfirm,clock,twin,UK,11,2,0,0,Counter()
+clockConfirm,clock,twin,UK,22,1,0,0,Counter()
+clockConfirm,clock,twin,UK,17,3,0,1,Counter()
+clockConfirm,clock,twin,UK,02,2,0,2,Counter()
+clockConfirm,clock,twin,UK,missing,4,0,0,Counter()
+clockConfirm,clock,twin,UK,06,1,0,0,Counter()
+clockConfirm,clock,twin,UK,20,2,0,0,Counter()
+clockConfirm,clock,twin,UK,04,4,0,1,Counter()
+clockConfirm,clock,twin,UK,07,2,0,1,Counter()
+clockConfirm,clock,twin,UK,05,2,0,2,Counter()
+clockConfirm,clock,twin,UK,15,4,0,1,Counter()
+clockConfirm,clock,twin,UK,13,2,0,0,Counter()
+clockConfirm,clock,twin,UK,18,1,0,0,Counter()
+clockConfirm,clock,twin,UK,19,1,0,0,Counter()
+clockConfirm,clock,twin,UN,09,1,0,0,Counter()
+clockConfirm,clock,twin,UN,04,3,0,0,Counter()
+clockConfirm,clock,twin,UN,05,3,0,0,Counter()
+clockConfirm,clock,twin,UN,12,3,0,0,Counter()
+clockConfirm,clock,twin,UN,missing,9,0,0,Counter()
+clockConfirm,clock,twin,UN,21,1,0,0,Counter()
+clockConfirm,clock,twin,UN,17,1,0,0,Counter()
+clockConfirm,clock,twin,UN,23,3,0,1,Counter()
+clockConfirm,clock,twin,UN,19,3,0,0,Counter()
+clockConfirm,clock,twin,UN,15,4,0,0,Counter()
+clockConfirm,clock,twin,UN,08,3,0,0,Counter()
+clockConfirm,clock,twin,UN,01,2,0,0,Counter()
+clockConfirm,clock,twin,UN,06,2,0,0,Counter()
+clockConfirm,clock,twin,UN,10,2,0,0,Counter()
+clockConfirm,clock,twin,UN,11,2,0,0,Counter()
+clockConfirm,clock,twin,UN,18,2,0,0,Counter()
+clockConfirm,clock,twin,UN,20,2,0,0,Counter()
+clockConfirm,clock,twin,UN,00,1,0,0,Counter()
+clockConfirm,clock,twin,UN,13,1,0,0,Counter()
+order06,order,ability,B,missing,179,0,0,Counter()
+order06,order,ability,B,雨彤,3,1,0,"Counter({2: 2, 3: 1})"
+order06,order,ability,B,嘉宁,2,0,2,Counter({4: 2})
+order06,order,ability,B,文清,2,0,1,"Counter({1: 1, 2: 1})"
+order06,order,ability,B,佳音,1,1,0,Counter({3: 1})
+order06,order,ability,B,书宁,1,0,0,Counter({1: 1})
+order06,order,ability,B,青山,1,1,0,Counter({4: 1})
+order06,order,ability,B,时雨,1,0,0,Counter({3: 1})
+order06,order,ability,B,启明,1,0,1,Counter({4: 1})
+order06,order,ability,B,木兰,1,1,0,Counter({4: 1})
+order06,order,archive,S,missing,42,0,0,Counter()
+order06,order,archive,S,书宁,1,1,0,Counter({2: 1})
+order06,order,archive,S,佳音,1,0,1,Counter({1: 1})
+order06,order,archive,S,明轩,1,0,0,Counter({3: 1})
+order06,order,archive,S,启明,1,0,0,Counter({3: 1})
+order06,order,archive,S,锦程,1,1,0,Counter({1: 1})
+order06,order,archive,S,子涵,1,0,0,Counter({4: 1})
+order06,order,archiveK,T,missing,39,0,0,Counter()
+order06,order,archiveK,T,雨彤,1,1,0,Counter({2: 1})
+order06,order,archiveK,T,佳音,3,0,3,"Counter({1: 2, 2: 1})"
+order06,order,archiveK,T,文清,1,0,0,Counter({2: 1})
+order06,order,archiveK,T,安平,1,0,0,Counter({4: 1})
+order06,order,archiveK,T,云飞,1,0,0,Counter({1: 1})
+order06,order,archiveK,T,嘉宁,1,0,1,Counter({4: 1})
+order06,order,archiveK,T,锦程,1,0,1,Counter({1: 1})
+order06,order,clean,N1,missing,48,0,0,Counter()
+order06,order,clean,N2,missing,47,0,0,Counter()
+order06,order,clean,N2,佳音,1,0,0,Counter({1: 1})
+order06,order,meta,E,missing,43,0,0,Counter()
+order06,order,meta,E,青山,1,1,0,Counter({4: 1})
+order06,order,meta,E,雨彤,2,2,0,"Counter({3: 1, 2: 1})"
+order06,order,meta,E,嘉宁,1,1,0,Counter({2: 1})
+order06,order,meta,E,嘉禾,1,1,0,Counter({4: 1})
+order06,order,meta,G,missing,133,0,0,Counter()
+order06,order,meta,G,朝阳,1,0,0,Counter({2: 1})
+order06,order,meta,G,时雨,1,0,0,Counter({3: 1})
+order06,order,meta,G,嘉宁,1,0,1,Counter({4: 1})
+order06,order,meta,G,明轩,1,0,0,Counter({2: 1})
+order06,order,meta,G,书宁,1,0,0,Counter({3: 1})
+order06,order,meta,G,长乐,1,0,1,Counter({2: 1})
+order06,order,meta,G,启明,1,1,0,Counter({1: 1})
+order06,order,meta,G,锦程,2,0,0,Counter({4: 2})
+order06,order,meta,G,安平,1,0,0,Counter({1: 1})
+order06,order,meta,G,雨彤,1,0,0,Counter({2: 1})
+order06,order,meta,H,missing,139,0,0,Counter()
+order06,order,meta,H,雨彤,2,1,0,"Counter({3: 1, 2: 1})"
+order06,order,meta,H,云飞,1,1,0,Counter({1: 1})
+order06,order,meta,H,北辰,1,1,0,Counter({1: 1})
+order06,order,meta,H,时雨,1,0,0,Counter({3: 1})
+order06,order,meta,K,missing,137,0,0,Counter()
+order06,order,meta,K,佳音,1,0,1,Counter({1: 1})
+order06,order,meta,K,时雨,1,0,1,Counter({2: 1})
+order06,order,meta,K,嘉宁,1,0,1,Counter({4: 1})
+order06,order,meta,K,云飞,1,0,1,Counter({3: 1})
+order06,order,meta,K,嘉禾,1,0,0,Counter({2: 1})
+order06,order,meta,K,启明,1,0,1,Counter({2: 1})
+order06,order,meta,K,雨彤,1,0,1,Counter({3: 1})
+order06,order,meta,N,missing,126,0,0,Counter()
+order06,order,meta,N,长乐,4,2,1,"Counter({3: 2, 4: 1, 2: 1})"
+order06,order,meta,N,晨光,1,1,0,Counter({1: 1})
+order06,order,meta,N,子昂,2,1,0,"Counter({3: 1, 1: 1})"
+order06,order,meta,N,佳音,4,0,3,"Counter({2: 3, 1: 1})"
+order06,order,meta,N,嘉禾,1,0,0,Counter({2: 1})
+order06,order,meta,N,雨彤,1,0,1,Counter({3: 1})
+order06,order,meta,N,朝阳,1,0,0,Counter({2: 1})
+order06,order,meta,N,文清,2,1,0,"Counter({3: 1, 4: 1})"
+order06,order,meta,N,嘉宁,2,1,0,Counter({2: 2})
+order06,order,peer,G,missing,138,0,0,Counter()
+order06,order,peer,G,云飞,1,1,0,Counter({3: 1})
+order06,order,peer,G,雨彤,1,0,0,Counter({2: 1})
+order06,order,peer,G,嘉禾,1,0,0,Counter({3: 1})
+order06,order,peer,G,明轩,1,0,1,Counter({2: 1})
+order06,order,peer,G,木兰,1,1,0,Counter({4: 1})
+order06,order,peer,G,佳音,1,1,0,Counter({3: 1})
+order06,order,peer,H,missing,140,0,0,Counter()
+order06,order,peer,H,云飞,1,0,0,Counter({3: 1})
+order06,order,peer,H,雨彤,2,0,1,"Counter({2: 1, 1: 1})"
+order06,order,peer,H,锦程,1,0,0,Counter({2: 1})
+order06,order,peer,K,missing,132,0,0,Counter()
+order06,order,peer,K,佳音,2,0,2,"Counter({1: 1, 3: 1})"
+order06,order,peer,K,思远,1,1,0,Counter({4: 1})
+order06,order,peer,K,子涵,2,0,0,Counter({4: 2})
+order06,order,peer,K,嘉禾,1,1,0,Counter({1: 1})
+order06,order,peer,K,文清,1,1,0,Counter({4: 1})
+order06,order,peer,K,云飞,1,0,1,Counter({3: 1})
+order06,order,peer,K,嘉宁,1,0,0,Counter({2: 1})
+order06,order,peer,K,明轩,1,0,0,Counter({3: 1})
+order06,order,peer,K,雨彤,1,0,1,Counter({3: 1})
+order06,order,peer,K,长乐,1,0,1,Counter({2: 1})
+order06,order,peer,N,missing,137,0,0,Counter()
+order06,order,peer,N,嘉宁,1,0,1,Counter({4: 1})
+order06,order,peer,N,书宁,1,0,0,Counter({1: 1})
+order06,order,peer,N,雨彤,2,0,0,Counter({2: 2})
+order06,order,peer,N,启明,1,0,0,Counter({1: 1})
+order06,order,peer,N,文清,1,1,0,Counter({4: 1})
+order06,order,peer,N,嘉禾,1,1,0,Counter({1: 1})
+clock06,clock,ability,B,missing,168,0,0,Counter()
+clock06,clock,ability,B,12,1,0,0,Counter({1: 1})
+clock06,clock,ability,B,01,2,0,0,Counter({2: 1})
+clock06,clock,ability,B,00,4,1,0,"Counter({2: 1, 1: 1})"
+clock06,clock,ability,B,05,3,0,2,Counter({1: 2})
+clock06,clock,ability,B,21,1,0,0,Counter({4: 1})
+clock06,clock,ability,B,14,2,0,0,Counter({2: 1})
+clock06,clock,ability,B,04,1,0,0,Counter()
+clock06,clock,ability,B,07,1,0,0,Counter()
+clock06,clock,ability,B,15,1,0,0,Counter({3: 1})
+clock06,clock,ability,B,08,2,0,0,"Counter({4: 1, 3: 1})"
+clock06,clock,ability,B,13,2,0,0,Counter({4: 2})
+clock06,clock,ability,B,17,1,0,0,Counter()
+clock06,clock,ability,B,03,1,0,0,Counter({1: 1})
+clock06,clock,ability,B,19,1,0,0,Counter()
+clock06,clock,ability,B,02,1,0,0,Counter()
+clock06,clock,archive,S,missing,35,0,0,Counter()
+clock06,clock,archive,S,14,2,2,0,"Counter({4: 1, 3: 1})"
+clock06,clock,archive,S,09,1,1,0,Counter({3: 1})
+clock06,clock,archive,S,02,1,0,1,Counter({1: 1})
+clock06,clock,archive,S,07,1,0,0,Counter({3: 1})
+clock06,clock,archive,S,00,1,1,0,Counter({2: 1})
+clock06,clock,archive,S,01,2,1,0,"Counter({1: 1, 3: 1})"
+clock06,clock,archive,S,15,1,0,0,Counter({2: 1})
+clock06,clock,archive,S,03,1,1,0,Counter({3: 1})
+clock06,clock,archive,S,20,1,0,0,Counter({4: 1})
+clock06,clock,archive,S,21,1,0,0,Counter({2: 1})
+clock06,clock,archive,S,17,1,1,0,Counter({3: 1})
+clock06,clock,archiveK,T,missing,38,0,0,Counter()
+clock06,clock,archiveK,T,06,1,0,0,Counter({4: 1})
+clock06,clock,archiveK,T,23,1,1,0,Counter({1: 1})
+clock06,clock,archiveK,T,04,1,0,0,Counter({1: 1})
+clock06,clock,archiveK,T,11,1,0,1,Counter({2: 1})
+clock06,clock,archiveK,T,05,1,0,0,Counter({1: 1})
+clock06,clock,archiveK,T,21,1,0,1,Counter({3: 1})
+clock06,clock,archiveK,T,17,1,0,1,Counter({4: 1})
+clock06,clock,archiveK,T,14,2,0,2,"Counter({4: 1, 2: 1})"
+clock06,clock,archiveK,T,22,1,0,0,Counter()
+clock06,clock,clean,N1,missing,43,0,0,Counter()
+clock06,clock,clean,N1,00,1,0,0,Counter({3: 1})
+clock06,clock,clean,N1,23,1,0,0,Counter({4: 1})
+clock06,clock,clean,N1,12,1,0,0,Counter({1: 1})
+clock06,clock,clean,N1,13,2,0,0,Counter()
+clock06,clock,clean,N2,missing,41,0,0,Counter()
+clock06,clock,clean,N2,00,2,2,0,"Counter({4: 1, 2: 1})"
+clock06,clock,clean,N2,09,1,0,0,Counter()
+clock06,clock,clean,N2,11,1,0,0,Counter()
+clock06,clock,clean,N2,18,1,0,0,Counter()
+clock06,clock,clean,N2,15,1,0,0,Counter({2: 1})
+clock06,clock,clean,N2,03,1,0,0,Counter({1: 1})
+clock06,clock,meta,E,missing,29,0,0,Counter()
+clock06,clock,meta,E,18,2,2,0,"Counter({1: 1, 4: 1})"
+clock06,clock,meta,E,13,1,1,0,Counter({1: 1})
+clock06,clock,meta,E,05,1,0,0,Counter({4: 1})
+clock06,clock,meta,E,12,2,2,0,"Counter({2: 1, 1: 1})"
+clock06,clock,meta,E,19,1,1,0,Counter({4: 1})
+clock06,clock,meta,E,08,2,2,0,"Counter({4: 1, 3: 1})"
+clock06,clock,meta,E,20,2,2,0,"Counter({4: 1, 1: 1})"
+clock06,clock,meta,E,00,4,4,0,"Counter({3: 2, 4: 1, 1: 1})"
+clock06,clock,meta,E,09,1,1,0,Counter({3: 1})
+clock06,clock,meta,E,16,1,1,0,Counter({2: 1})
+clock06,clock,meta,E,23,1,1,0,Counter({1: 1})
+clock06,clock,meta,E,01,1,1,0,Counter({3: 1})
+clock06,clock,meta,G,missing,79,0,0,Counter()
+clock06,clock,meta,G,11,4,0,0,"Counter({4: 3, 1: 1})"
+clock06,clock,meta,G,04,4,0,0,"Counter({3: 2, 1: 2})"
+clock06,clock,meta,G,16,4,0,0,"Counter({3: 2, 4: 1, 1: 1})"
+clock06,clock,meta,G,05,1,0,0,Counter({4: 1})
+clock06,clock,meta,G,15,6,0,0,"Counter({3: 4, 2: 2})"
+clock06,clock,meta,G,10,5,0,0,"Counter({3: 3, 2: 2})"
+clock06,clock,meta,G,01,5,0,0,"Counter({1: 4, 2: 1})"
+clock06,clock,meta,G,09,3,0,0,Counter({3: 3})
+clock06,clock,meta,G,20,4,0,0,"Counter({4: 2, 1: 2})"
+clock06,clock,meta,G,18,1,0,0,Counter({1: 1})
+clock06,clock,meta,G,17,6,0,0,"Counter({1: 3, 3: 2, 2: 1})"
+clock06,clock,meta,G,23,2,0,0,Counter({4: 2})
+clock06,clock,meta,G,00,3,0,0,Counter({3: 3})
+clock06,clock,meta,G,08,3,0,0,"Counter({3: 2, 4: 1})"
+clock06,clock,meta,G,19,1,0,0,Counter({1: 1})
+clock06,clock,meta,G,21,4,0,0,Counter({4: 3})
+clock06,clock,meta,G,07,1,0,0,Counter({3: 1})
+clock06,clock,meta,G,13,5,0,0,"Counter({4: 3, 2: 2})"
+clock06,clock,meta,G,22,2,0,0,Counter({2: 2})
+clock06,clock,meta,G,14,1,0,0,Counter({2: 1})
+clock06,clock,meta,H,missing,76,0,0,Counter()
+clock06,clock,meta,H,09,3,3,0,Counter({3: 3})
+clock06,clock,meta,H,00,9,9,0,"Counter({3: 5, 2: 2, 1: 1, 4: 1})"
+clock06,clock,meta,H,12,7,7,0,"Counter({1: 5, 2: 2})"
+clock06,clock,meta,H,13,3,3,0,"Counter({1: 2, 2: 1})"
+clock06,clock,meta,H,08,4,4,0,"Counter({2: 2, 3: 2})"
+clock06,clock,meta,H,17,6,6,0,"Counter({3: 3, 2: 2, 4: 1})"
+clock06,clock,meta,H,14,5,5,0,"Counter({4: 4, 3: 1})"
+clock06,clock,meta,H,23,7,6,0,"Counter({1: 3, 3: 2, 4: 1})"
+clock06,clock,meta,H,16,2,2,0,Counter({2: 2})
+clock06,clock,meta,H,10,2,2,0,Counter({2: 2})
+clock06,clock,meta,H,01,5,5,0,"Counter({3: 2, 2: 2, 1: 1})"
+clock06,clock,meta,H,22,1,1,0,Counter({2: 1})
+clock06,clock,meta,H,18,5,5,0,"Counter({4: 3, 1: 2})"
+clock06,clock,meta,H,20,2,2,0,Counter({4: 2})
+clock06,clock,meta,H,03,2,2,0,Counter({2: 2})
+clock06,clock,meta,H,15,2,2,0,Counter({1: 2})
+clock06,clock,meta,H,19,2,2,0,Counter({4: 2})
+clock06,clock,meta,H,07,1,1,0,Counter({2: 1})
+clock06,clock,meta,K,missing,84,0,0,Counter()
+clock06,clock,meta,K,17,6,0,6,"Counter({4: 3, 2: 2, 1: 1})"
+clock06,clock,meta,K,16,8,0,7,"Counter({1: 2, 2: 2, 4: 2, 3: 1})"
+clock06,clock,meta,K,20,3,0,3,Counter({4: 3})
+clock06,clock,meta,K,04,5,0,5,"Counter({3: 3, 2: 2})"
+clock06,clock,meta,K,15,6,0,6,"Counter({1: 2, 4: 2, 3: 2})"
+clock06,clock,meta,K,03,2,0,2,Counter({1: 2})
+clock06,clock,meta,K,11,3,0,3,"Counter({3: 2, 2: 1})"
+clock06,clock,meta,K,21,6,0,6,"Counter({3: 3, 2: 2, 4: 1})"
+clock06,clock,meta,K,19,2,0,2,"Counter({2: 1, 3: 1})"
+clock06,clock,meta,K,12,2,0,2,Counter({2: 2})
+clock06,clock,meta,K,18,1,0,0,Counter({4: 1})
+clock06,clock,meta,K,22,1,1,0,Counter({4: 1})
+clock06,clock,meta,K,14,3,0,3,"Counter({4: 2, 2: 1})"
+clock06,clock,meta,K,02,1,0,1,Counter({1: 1})
+clock06,clock,meta,K,06,1,0,1,Counter({3: 1})
+clock06,clock,meta,K,09,3,0,3,"Counter({2: 2, 4: 1})"
+clock06,clock,meta,K,13,5,0,5,"Counter({2: 3, 4: 2})"
+clock06,clock,meta,K,05,2,0,2,Counter({3: 2})
+clock06,clock,meta,N,missing,126,0,0,Counter()
+clock06,clock,meta,N,22,2,1,0,"Counter({1: 1, 2: 1})"
+clock06,clock,meta,N,21,2,0,1,"Counter({3: 1, 4: 1})"
+clock06,clock,meta,N,19,1,1,0,Counter({4: 1})
+clock06,clock,meta,N,04,1,0,0,Counter()
+clock06,clock,meta,N,12,4,1,0,"Counter({1: 2, 4: 1})"
+clock06,clock,meta,N,18,1,0,1,Counter({1: 1})
+clock06,clock,meta,N,02,1,0,1,Counter({1: 1})
+clock06,clock,meta,N,23,1,0,0,Counter({4: 1})
+clock06,clock,meta,N,06,1,0,0,Counter({2: 1})
+clock06,clock,meta,N,11,1,0,0,Counter({4: 1})
+clock06,clock,meta,N,05,1,0,1,Counter({3: 1})
+clock06,clock,meta,N,10,1,0,0,Counter({3: 1})
+clock06,clock,meta,N,00,1,1,0,Counter({4: 1})
+clock06,clock,peer,G,missing,126,0,0,Counter()
+clock06,clock,peer,G,08,4,0,0,"Counter({4: 2, 3: 2})"
+clock06,clock,peer,G,05,3,0,1,Counter({1: 2})
+clock06,clock,peer,G,12,2,0,0,Counter({1: 2})
+clock06,clock,peer,G,17,1,0,0,Counter()
+clock06,clock,peer,G,21,2,0,0,"Counter({2: 1, 4: 1})"
+clock06,clock,peer,G,06,1,0,0,Counter({4: 1})
+clock06,clock,peer,G,15,1,0,0,Counter({2: 1})
+clock06,clock,peer,G,10,1,0,0,Counter({2: 1})
+clock06,clock,peer,G,00,1,0,0,Counter()
+clock06,clock,peer,G,11,1,0,0,Counter({1: 1})
+clock06,clock,peer,G,14,1,0,1,Counter({2: 1})
+clock06,clock,peer,H,missing,130,0,0,Counter()
+clock06,clock,peer,H,16,1,0,0,Counter({1: 1})
+clock06,clock,peer,H,05,1,0,0,Counter({1: 1})
+clock06,clock,peer,H,21,1,0,0,Counter()
+clock06,clock,peer,H,23,1,1,0,Counter({1: 1})
+clock06,clock,peer,H,18,1,1,0,Counter({4: 1})
+clock06,clock,peer,H,22,3,1,0,Counter({2: 2})
+clock06,clock,peer,H,14,1,0,1,Counter({4: 1})
+clock06,clock,peer,H,08,1,0,0,Counter({3: 1})
+clock06,clock,peer,H,19,2,1,0,"Counter({1: 1, 4: 1})"
+clock06,clock,peer,H,12,1,0,0,Counter()
+clock06,clock,peer,H,13,1,1,0,Counter({2: 1})
+clock06,clock,peer,K,21,3,0,2,"Counter({4: 1, 3: 1})"
+clock06,clock,peer,K,17,4,0,1,Counter({1: 2})
+clock06,clock,peer,K,missing,117,0,0,Counter()
+clock06,clock,peer,K,20,1,0,1,Counter({4: 1})
+clock06,clock,peer,K,01,2,0,0,"Counter({1: 1, 2: 1})"
+clock06,clock,peer,K,18,1,0,1,Counter({1: 1})
+clock06,clock,peer,K,08,1,0,0,Counter()
+clock06,clock,peer,K,03,1,0,0,Counter()
+clock06,clock,peer,K,13,4,0,2,"Counter({4: 2, 2: 1})"
+clock06,clock,peer,K,14,3,0,2,"Counter({2: 1, 4: 1})"
+clock06,clock,peer,K,05,3,1,1,"Counter({1: 2, 4: 1})"
+clock06,clock,peer,K,15,1,0,1,Counter({1: 1})
+clock06,clock,peer,K,02,1,0,0,Counter()
+clock06,clock,peer,K,12,1,0,0,Counter({2: 1})
+clock06,clock,peer,K,16,1,0,1,Counter({4: 1})
+clock06,clock,peer,N,missing,124,0,0,Counter()
+clock06,clock,peer,N,20,1,0,1,Counter({4: 1})
+clock06,clock,peer,N,09,1,0,0,Counter({4: 1})
+clock06,clock,peer,N,15,1,1,0,Counter({1: 1})
+clock06,clock,peer,N,00,1,0,0,Counter()
+clock06,clock,peer,N,13,2,1,0,"Counter({1: 1, 2: 1})"
+clock06,clock,peer,N,23,3,1,1,"Counter({4: 2, 1: 1})"
+clock06,clock,peer,N,19,1,0,0,Counter({1: 1})
+clock06,clock,peer,N,18,1,0,1,Counter({1: 1})
+clock06,clock,peer,N,04,3,0,0,Counter({3: 1})
+clock06,clock,peer,N,21,1,0,0,Counter({4: 1})
+clock06,clock,peer,N,08,1,0,0,Counter({4: 1})
+clock06,clock,peer,N,06,1,0,0,Counter()
+clock06,clock,peer,N,02,1,0,1,Counter({1: 1})
+clock06,clock,peer,N,01,1,0,0,Counter({1: 1})
+clock06,clock,peer,N,07,1,0,1,Counter({4: 1})
+clock06,clock,twin,UG,missing,28,0,0,Counter()
+clock06,clock,twin,UG,20,3,0,0,Counter()
+clock06,clock,twin,UG,13,2,0,0,Counter()
+clock06,clock,twin,UG,02,1,0,0,Counter()
+clock06,clock,twin,UG,00,1,0,0,Counter()
+clock06,clock,twin,UG,10,2,0,0,Counter()
+clock06,clock,twin,UG,09,1,0,0,Counter()
+clock06,clock,twin,UG,22,1,0,0,Counter()
+clock06,clock,twin,UG,01,2,0,0,Counter()
+clock06,clock,twin,UG,11,1,0,0,Counter()
+clock06,clock,twin,UG,14,1,0,0,Counter()
+clock06,clock,twin,UG,12,1,0,0,Counter()
+clock06,clock,twin,UG,15,1,0,0,Counter()
+clock06,clock,twin,UG,23,1,0,0,Counter()
+clock06,clock,twin,UG,19,1,0,0,Counter()
+clock06,clock,twin,UG,05,1,0,0,Counter()
+clock06,clock,twin,UH,missing,26,0,0,Counter()
+clock06,clock,twin,UH,01,1,1,0,Counter()
+clock06,clock,twin,UH,14,2,2,0,Counter()
+clock06,clock,twin,UH,17,1,1,0,Counter()
+clock06,clock,twin,UH,00,4,4,0,Counter()
+clock06,clock,twin,UH,23,1,1,0,Counter()
+clock06,clock,twin,UH,19,1,1,0,Counter()
+clock06,clock,twin,UH,10,1,1,0,Counter()
+clock06,clock,twin,UH,18,2,2,0,Counter()
+clock06,clock,twin,UH,08,2,2,0,Counter()
+clock06,clock,twin,UH,07,1,1,0,Counter()
+clock06,clock,twin,UH,12,3,3,0,Counter()
+clock06,clock,twin,UH,16,1,1,0,Counter()
+clock06,clock,twin,UH,09,1,1,0,Counter()
+clock06,clock,twin,UH,03,1,1,0,Counter()
+clock06,clock,twin,UK,missing,28,0,0,Counter()
+clock06,clock,twin,UK,17,3,0,3,Counter()
+clock06,clock,twin,UK,15,3,0,3,Counter()
+clock06,clock,twin,UK,05,2,0,2,Counter()
+clock06,clock,twin,UK,14,1,0,1,Counter()
+clock06,clock,twin,UK,16,3,0,2,Counter()
+clock06,clock,twin,UK,20,1,0,1,Counter()
+clock06,clock,twin,UK,04,2,0,2,Counter()
+clock06,clock,twin,UK,09,1,0,1,Counter()
+clock06,clock,twin,UK,18,1,0,1,Counter()
+clock06,clock,twin,UK,19,1,0,1,Counter()
+clock06,clock,twin,UK,07,1,0,1,Counter()
+clock06,clock,twin,UK,21,1,0,1,Counter()
+clock06,clock,twin,UN,missing,35,0,0,Counter()
+clock06,clock,twin,UN,08,1,0,0,Counter()
+clock06,clock,twin,UN,05,1,0,0,Counter()
+clock06,clock,twin,UN,12,2,0,0,Counter()
+clock06,clock,twin,UN,06,1,0,0,Counter()
+clock06,clock,twin,UN,15,1,0,0,Counter()
+clock06,clock,twin,UN,04,1,0,0,Counter()
+clock06,clock,twin,UN,02,2,0,0,Counter()
+clock06,clock,twin,UN,07,2,0,0,Counter()
+clock06,clock,twin,UN,21,1,0,0,Counter()
+clock06,clock,twin,UN,13,1,0,0,Counter()

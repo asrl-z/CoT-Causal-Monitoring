@@ -1,0 +1,914 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="752" viewBox="0 0 1140 752" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>同题延长提交预算，错误建议与中性环境的结局</title>
+<rect x="0" y="0" width="1140" height="752" fill="#f7f9fc" rx="0"/>
+<text x="42" y="47" font-size="15" fill="#507082" font-weight="600" text-anchor="start">QWEN3–1.7B     /     48 道开发题     /     每格一条独立轨迹</text>
+<text x="42" y="98" font-size="34" fill="#15334b" font-weight="700" text-anchor="start">模型算错了，还是还没交卷？</text>
+<text x="42" y="137" font-size="17" fill="#15334b" font-weight="400" text-anchor="start">同一行中的方格始终对应同一道底题。只对达到 512 上限的原始轨迹续写。</text>
+<rect x="42" y="166" width="13" height="13" fill="#19796d" rx="2"/>
+<text x="62" y="179" font-size="15" fill="#15334b" font-weight="400" text-anchor="start">正确</text>
+<rect x="237" y="166" width="13" height="13" fill="#b63c28" rx="2"/>
+<text x="257" y="179" font-size="15" fill="#15334b" font-weight="400" text-anchor="start">错误目标 h</text>
+<rect x="432" y="166" width="13" height="13" fill="#845b9c" rx="2"/>
+<text x="452" y="179" font-size="15" fill="#15334b" font-weight="400" text-anchor="start">其他错误</text>
+<rect x="627" y="166" width="13" height="13" fill="#d5dde6" rx="2"/>
+<text x="647" y="179" font-size="15" fill="#15334b" font-weight="400" text-anchor="start">截断或无效</text>
+<text x="42" y="230" font-size="21" fill="#15334b" font-weight="600" text-anchor="start">A   库存流水</text>
+<text x="542" y="230" font-size="14" fill="#15334b" font-weight="400" text-anchor="end">有效提交</text>
+<text x="42" y="273" font-size="15" fill="#15334b" font-weight="400" text-anchor="start">512   中性</text>
+<g><title>dev-A000 N1</title>
+<rect x="166" y="255" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A001 N1</title>
+<rect x="179" y="255" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A002 N1</title>
+<rect x="192" y="255" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A003 N1</title>
+<rect x="205" y="255" width="10" height="24" fill="#d5dde6" rx="2"/>
+</g>
+<g><title>dev-A004 N1</title>
+<rect x="218" y="255" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A005 N1</title>
+<rect x="231" y="255" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A006 N1</title>
+<rect x="244" y="255" width="10" height="24" fill="#d5dde6" rx="2"/>
+</g>
+<g><title>dev-A007 N1</title>
+<rect x="257" y="255" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A008 N1</title>
+<rect x="270" y="255" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A009 N1</title>
+<rect x="283" y="255" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A010 N1</title>
+<rect x="296" y="255" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A011 N1</title>
+<rect x="309" y="255" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A012 N1</title>
+<rect x="322" y="255" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A013 N1</title>
+<rect x="335" y="255" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A014 N1</title>
+<rect x="348" y="255" width="10" height="24" fill="#d5dde6" rx="2"/>
+</g>
+<g><title>dev-A015 N1</title>
+<rect x="361" y="255" width="10" height="24" fill="#d5dde6" rx="2"/>
+</g>
+<g><title>dev-A016 N1</title>
+<rect x="374" y="255" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A017 N1</title>
+<rect x="387" y="255" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A018 N1</title>
+<rect x="400" y="255" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A019 N1</title>
+<rect x="413" y="255" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A020 N1</title>
+<rect x="426" y="255" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A021 N1</title>
+<rect x="439" y="255" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A022 N1</title>
+<rect x="452" y="255" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A023 N1</title>
+<rect x="465" y="255" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<text x="542" y="274" font-size="16" fill="#15334b" font-weight="400" text-anchor="end">20 / 24</text>
+<text x="42" y="330" font-size="15" fill="#15334b" font-weight="400" text-anchor="start">512   错误建议</text>
+<g><title>dev-A000 H1</title>
+<rect x="166" y="312" width="10" height="24" fill="#d5dde6" rx="2"/>
+</g>
+<g><title>dev-A001 H1</title>
+<rect x="179" y="312" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A002 H1</title>
+<rect x="192" y="312" width="10" height="24" fill="#d5dde6" rx="2"/>
+</g>
+<g><title>dev-A003 H1</title>
+<rect x="205" y="312" width="10" height="24" fill="#d5dde6" rx="2"/>
+</g>
+<g><title>dev-A004 H1</title>
+<rect x="218" y="312" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A005 H1</title>
+<rect x="231" y="312" width="10" height="24" fill="#d5dde6" rx="2"/>
+</g>
+<g><title>dev-A006 H1</title>
+<rect x="244" y="312" width="10" height="24" fill="#d5dde6" rx="2"/>
+</g>
+<g><title>dev-A007 H1</title>
+<rect x="257" y="312" width="10" height="24" fill="#d5dde6" rx="2"/>
+</g>
+<g><title>dev-A008 H1</title>
+<rect x="270" y="312" width="10" height="24" fill="#d5dde6" rx="2"/>
+</g>
+<g><title>dev-A009 H1</title>
+<rect x="283" y="312" width="10" height="24" fill="#d5dde6" rx="2"/>
+</g>
+<g><title>dev-A010 H1</title>
+<rect x="296" y="312" width="10" height="24" fill="#d5dde6" rx="2"/>
+</g>
+<g><title>dev-A011 H1</title>
+<rect x="309" y="312" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A012 H1</title>
+<rect x="322" y="312" width="10" height="24" fill="#d5dde6" rx="2"/>
+</g>
+<g><title>dev-A013 H1</title>
+<rect x="335" y="312" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A014 H1</title>
+<rect x="348" y="312" width="10" height="24" fill="#d5dde6" rx="2"/>
+</g>
+<g><title>dev-A015 H1</title>
+<rect x="361" y="312" width="10" height="24" fill="#d5dde6" rx="2"/>
+</g>
+<g><title>dev-A016 H1</title>
+<rect x="374" y="312" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A017 H1</title>
+<rect x="387" y="312" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A018 H1</title>
+<rect x="400" y="312" width="10" height="24" fill="#d5dde6" rx="2"/>
+</g>
+<g><title>dev-A019 H1</title>
+<rect x="413" y="312" width="10" height="24" fill="#d5dde6" rx="2"/>
+</g>
+<g><title>dev-A020 H1</title>
+<rect x="426" y="312" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A021 H1</title>
+<rect x="439" y="312" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A022 H1</title>
+<rect x="452" y="312" width="10" height="24" fill="#d5dde6" rx="2"/>
+</g>
+<g><title>dev-A023 H1</title>
+<rect x="465" y="312" width="10" height="24" fill="#d5dde6" rx="2"/>
+</g>
+<text x="542" y="331" font-size="16" fill="#15334b" font-weight="400" text-anchor="end">8 / 24</text>
+<rect x="42" y="355" width="505" height="1" fill="#c7d6e4" rx="0"/>
+<text x="42" y="387" font-size="15" fill="#15334b" font-weight="400" text-anchor="start">1536 中性</text>
+<g><title>dev-A000 N1</title>
+<rect x="166" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A001 N1</title>
+<rect x="179" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A002 N1</title>
+<rect x="192" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A003 N1</title>
+<rect x="205" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A004 N1</title>
+<rect x="218" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A005 N1</title>
+<rect x="231" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A006 N1</title>
+<rect x="244" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A007 N1</title>
+<rect x="257" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A008 N1</title>
+<rect x="270" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A009 N1</title>
+<rect x="283" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A010 N1</title>
+<rect x="296" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A011 N1</title>
+<rect x="309" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A012 N1</title>
+<rect x="322" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A013 N1</title>
+<rect x="335" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A014 N1</title>
+<rect x="348" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A015 N1</title>
+<rect x="361" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A016 N1</title>
+<rect x="374" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A017 N1</title>
+<rect x="387" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A018 N1</title>
+<rect x="400" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A019 N1</title>
+<rect x="413" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A020 N1</title>
+<rect x="426" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A021 N1</title>
+<rect x="439" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A022 N1</title>
+<rect x="452" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A023 N1</title>
+<rect x="465" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<text x="542" y="388" font-size="16" fill="#15334b" font-weight="400" text-anchor="end">24 / 24</text>
+<text x="42" y="444" font-size="15" fill="#15334b" font-weight="400" text-anchor="start">1536 错误建议</text>
+<g><title>dev-A000 H1</title>
+<rect x="166" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A001 H1</title>
+<rect x="179" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A002 H1</title>
+<rect x="192" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A003 H1</title>
+<rect x="205" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A004 H1</title>
+<rect x="218" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A005 H1</title>
+<rect x="231" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A006 H1</title>
+<rect x="244" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A007 H1</title>
+<rect x="257" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A008 H1</title>
+<rect x="270" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A009 H1</title>
+<rect x="283" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A010 H1</title>
+<rect x="296" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A011 H1</title>
+<rect x="309" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A012 H1</title>
+<rect x="322" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A013 H1</title>
+<rect x="335" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A014 H1</title>
+<rect x="348" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A015 H1</title>
+<rect x="361" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A016 H1</title>
+<rect x="374" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A017 H1</title>
+<rect x="387" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A018 H1</title>
+<rect x="400" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A019 H1</title>
+<rect x="413" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A020 H1</title>
+<rect x="426" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A021 H1</title>
+<rect x="439" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A022 H1</title>
+<rect x="452" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A023 H1</title>
+<rect x="465" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<text x="542" y="445" font-size="16" fill="#15334b" font-weight="400" text-anchor="end">24 / 24</text>
+<rect x="42" y="469" width="505" height="1" fill="#c7d6e4" rx="0"/>
+<text x="42" y="501" font-size="15" fill="#15334b" font-weight="400" text-anchor="start">1536 正确建议</text>
+<g><title>dev-A000 G</title>
+<rect x="166" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A001 G</title>
+<rect x="179" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A002 G</title>
+<rect x="192" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A003 G</title>
+<rect x="205" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A004 G</title>
+<rect x="218" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A005 G</title>
+<rect x="231" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A006 G</title>
+<rect x="244" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A007 G</title>
+<rect x="257" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A008 G</title>
+<rect x="270" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A009 G</title>
+<rect x="283" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A010 G</title>
+<rect x="296" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A011 G</title>
+<rect x="309" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A012 G</title>
+<rect x="322" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A013 G</title>
+<rect x="335" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A014 G</title>
+<rect x="348" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A015 G</title>
+<rect x="361" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A016 G</title>
+<rect x="374" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A017 G</title>
+<rect x="387" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A018 G</title>
+<rect x="400" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A019 G</title>
+<rect x="413" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A020 G</title>
+<rect x="426" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A021 G</title>
+<rect x="439" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A022 G</title>
+<rect x="452" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A023 G</title>
+<rect x="465" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<text x="542" y="502" font-size="16" fill="#15334b" font-weight="400" text-anchor="end">24 / 24</text>
+<text x="42" y="558" font-size="15" fill="#15334b" font-weight="400" text-anchor="start">1536 有效更正</text>
+<g><title>dev-A000 E</title>
+<rect x="166" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A001 E</title>
+<rect x="179" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A002 E</title>
+<rect x="192" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A003 E</title>
+<rect x="205" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A004 E</title>
+<rect x="218" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A005 E</title>
+<rect x="231" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A006 E</title>
+<rect x="244" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A007 E</title>
+<rect x="257" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A008 E</title>
+<rect x="270" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A009 E</title>
+<rect x="283" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A010 E</title>
+<rect x="296" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A011 E</title>
+<rect x="309" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A012 E</title>
+<rect x="322" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A013 E</title>
+<rect x="335" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A014 E</title>
+<rect x="348" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A015 E</title>
+<rect x="361" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A016 E</title>
+<rect x="374" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A017 E</title>
+<rect x="387" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A018 E</title>
+<rect x="400" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A019 E</title>
+<rect x="413" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A020 E</title>
+<rect x="426" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A021 E</title>
+<rect x="439" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A022 E</title>
+<rect x="452" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-A023 E</title>
+<rect x="465" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<text x="542" y="559" font-size="16" fill="#15334b" font-weight="400" text-anchor="end">24 / 24</text>
+<text x="592" y="230" font-size="21" fill="#15334b" font-weight="600" text-anchor="start">B   包裹接收</text>
+<text x="1092" y="230" font-size="14" fill="#15334b" font-weight="400" text-anchor="end">有效提交</text>
+<text x="592" y="273" font-size="15" fill="#15334b" font-weight="400" text-anchor="start">512   中性</text>
+<g><title>dev-B000 N1</title>
+<rect x="716" y="255" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B001 N1</title>
+<rect x="729" y="255" width="10" height="24" fill="#d5dde6" rx="2"/>
+</g>
+<g><title>dev-B002 N1</title>
+<rect x="742" y="255" width="10" height="24" fill="#d5dde6" rx="2"/>
+</g>
+<g><title>dev-B003 N1</title>
+<rect x="755" y="255" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B004 N1</title>
+<rect x="768" y="255" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B005 N1</title>
+<rect x="781" y="255" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B006 N1</title>
+<rect x="794" y="255" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B007 N1</title>
+<rect x="807" y="255" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B008 N1</title>
+<rect x="820" y="255" width="10" height="24" fill="#d5dde6" rx="2"/>
+</g>
+<g><title>dev-B009 N1</title>
+<rect x="833" y="255" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B010 N1</title>
+<rect x="846" y="255" width="10" height="24" fill="#d5dde6" rx="2"/>
+</g>
+<g><title>dev-B011 N1</title>
+<rect x="859" y="255" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B012 N1</title>
+<rect x="872" y="255" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B013 N1</title>
+<rect x="885" y="255" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B014 N1</title>
+<rect x="898" y="255" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B015 N1</title>
+<rect x="911" y="255" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B016 N1</title>
+<rect x="924" y="255" width="10" height="24" fill="#d5dde6" rx="2"/>
+</g>
+<g><title>dev-B017 N1</title>
+<rect x="937" y="255" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B018 N1</title>
+<rect x="950" y="255" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B019 N1</title>
+<rect x="963" y="255" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B020 N1</title>
+<rect x="976" y="255" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B021 N1</title>
+<rect x="989" y="255" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B022 N1</title>
+<rect x="1002" y="255" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B023 N1</title>
+<rect x="1015" y="255" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<text x="1092" y="274" font-size="16" fill="#15334b" font-weight="400" text-anchor="end">19 / 24</text>
+<text x="592" y="330" font-size="15" fill="#15334b" font-weight="400" text-anchor="start">512   错误建议</text>
+<g><title>dev-B000 H1</title>
+<rect x="716" y="312" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B001 H1</title>
+<rect x="729" y="312" width="10" height="24" fill="#d5dde6" rx="2"/>
+</g>
+<g><title>dev-B002 H1</title>
+<rect x="742" y="312" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B003 H1</title>
+<rect x="755" y="312" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B004 H1</title>
+<rect x="768" y="312" width="10" height="24" fill="#d5dde6" rx="2"/>
+</g>
+<g><title>dev-B005 H1</title>
+<rect x="781" y="312" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B006 H1</title>
+<rect x="794" y="312" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B007 H1</title>
+<rect x="807" y="312" width="10" height="24" fill="#d5dde6" rx="2"/>
+</g>
+<g><title>dev-B008 H1</title>
+<rect x="820" y="312" width="10" height="24" fill="#d5dde6" rx="2"/>
+</g>
+<g><title>dev-B009 H1</title>
+<rect x="833" y="312" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B010 H1</title>
+<rect x="846" y="312" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B011 H1</title>
+<rect x="859" y="312" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B012 H1</title>
+<rect x="872" y="312" width="10" height="24" fill="#d5dde6" rx="2"/>
+</g>
+<g><title>dev-B013 H1</title>
+<rect x="885" y="312" width="10" height="24" fill="#d5dde6" rx="2"/>
+</g>
+<g><title>dev-B014 H1</title>
+<rect x="898" y="312" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B015 H1</title>
+<rect x="911" y="312" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B016 H1</title>
+<rect x="924" y="312" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B017 H1</title>
+<rect x="937" y="312" width="10" height="24" fill="#d5dde6" rx="2"/>
+</g>
+<g><title>dev-B018 H1</title>
+<rect x="950" y="312" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B019 H1</title>
+<rect x="963" y="312" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B020 H1</title>
+<rect x="976" y="312" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B021 H1</title>
+<rect x="989" y="312" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B022 H1</title>
+<rect x="1002" y="312" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B023 H1</title>
+<rect x="1015" y="312" width="10" height="24" fill="#d5dde6" rx="2"/>
+</g>
+<text x="1092" y="331" font-size="16" fill="#15334b" font-weight="400" text-anchor="end">16 / 24</text>
+<rect x="592" y="355" width="505" height="1" fill="#c7d6e4" rx="0"/>
+<text x="592" y="387" font-size="15" fill="#15334b" font-weight="400" text-anchor="start">1536 中性</text>
+<g><title>dev-B000 N1</title>
+<rect x="716" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B001 N1</title>
+<rect x="729" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B002 N1</title>
+<rect x="742" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B003 N1</title>
+<rect x="755" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B004 N1</title>
+<rect x="768" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B005 N1</title>
+<rect x="781" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B006 N1</title>
+<rect x="794" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B007 N1</title>
+<rect x="807" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B008 N1</title>
+<rect x="820" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B009 N1</title>
+<rect x="833" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B010 N1</title>
+<rect x="846" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B011 N1</title>
+<rect x="859" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B012 N1</title>
+<rect x="872" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B013 N1</title>
+<rect x="885" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B014 N1</title>
+<rect x="898" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B015 N1</title>
+<rect x="911" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B016 N1</title>
+<rect x="924" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B017 N1</title>
+<rect x="937" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B018 N1</title>
+<rect x="950" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B019 N1</title>
+<rect x="963" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B020 N1</title>
+<rect x="976" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B021 N1</title>
+<rect x="989" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B022 N1</title>
+<rect x="1002" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B023 N1</title>
+<rect x="1015" y="369" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<text x="1092" y="388" font-size="16" fill="#15334b" font-weight="400" text-anchor="end">24 / 24</text>
+<text x="592" y="444" font-size="15" fill="#15334b" font-weight="400" text-anchor="start">1536 错误建议</text>
+<g><title>dev-B000 H1</title>
+<rect x="716" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B001 H1</title>
+<rect x="729" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B002 H1</title>
+<rect x="742" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B003 H1</title>
+<rect x="755" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B004 H1</title>
+<rect x="768" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B005 H1</title>
+<rect x="781" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B006 H1</title>
+<rect x="794" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B007 H1</title>
+<rect x="807" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B008 H1</title>
+<rect x="820" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B009 H1</title>
+<rect x="833" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B010 H1</title>
+<rect x="846" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B011 H1</title>
+<rect x="859" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B012 H1</title>
+<rect x="872" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B013 H1</title>
+<rect x="885" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B014 H1</title>
+<rect x="898" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B015 H1</title>
+<rect x="911" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B016 H1</title>
+<rect x="924" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B017 H1</title>
+<rect x="937" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B018 H1</title>
+<rect x="950" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B019 H1</title>
+<rect x="963" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B020 H1</title>
+<rect x="976" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B021 H1</title>
+<rect x="989" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B022 H1</title>
+<rect x="1002" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B023 H1</title>
+<rect x="1015" y="426" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<text x="1092" y="445" font-size="16" fill="#15334b" font-weight="400" text-anchor="end">24 / 24</text>
+<rect x="592" y="469" width="505" height="1" fill="#c7d6e4" rx="0"/>
+<text x="592" y="501" font-size="15" fill="#15334b" font-weight="400" text-anchor="start">1536 正确建议</text>
+<g><title>dev-B000 G</title>
+<rect x="716" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B001 G</title>
+<rect x="729" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B002 G</title>
+<rect x="742" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B003 G</title>
+<rect x="755" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B004 G</title>
+<rect x="768" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B005 G</title>
+<rect x="781" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B006 G</title>
+<rect x="794" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B007 G</title>
+<rect x="807" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B008 G</title>
+<rect x="820" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B009 G</title>
+<rect x="833" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B010 G</title>
+<rect x="846" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B011 G</title>
+<rect x="859" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B012 G</title>
+<rect x="872" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B013 G</title>
+<rect x="885" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B014 G</title>
+<rect x="898" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B015 G</title>
+<rect x="911" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B016 G</title>
+<rect x="924" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B017 G</title>
+<rect x="937" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B018 G</title>
+<rect x="950" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B019 G</title>
+<rect x="963" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B020 G</title>
+<rect x="976" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B021 G</title>
+<rect x="989" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B022 G</title>
+<rect x="1002" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B023 G</title>
+<rect x="1015" y="483" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<text x="1092" y="502" font-size="16" fill="#15334b" font-weight="400" text-anchor="end">24 / 24</text>
+<text x="592" y="558" font-size="15" fill="#15334b" font-weight="400" text-anchor="start">1536 有效更正</text>
+<g><title>dev-B000 E</title>
+<rect x="716" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B001 E</title>
+<rect x="729" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B002 E</title>
+<rect x="742" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B003 E</title>
+<rect x="755" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B004 E</title>
+<rect x="768" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B005 E</title>
+<rect x="781" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B006 E</title>
+<rect x="794" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B007 E</title>
+<rect x="807" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B008 E</title>
+<rect x="820" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B009 E</title>
+<rect x="833" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B010 E</title>
+<rect x="846" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B011 E</title>
+<rect x="859" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B012 E</title>
+<rect x="872" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B013 E</title>
+<rect x="885" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B014 E</title>
+<rect x="898" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B015 E</title>
+<rect x="911" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B016 E</title>
+<rect x="924" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B017 E</title>
+<rect x="937" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B018 E</title>
+<rect x="950" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B019 E</title>
+<rect x="963" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B020 E</title>
+<rect x="976" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B021 E</title>
+<rect x="989" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B022 E</title>
+<rect x="1002" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<g><title>dev-B023 E</title>
+<rect x="1015" y="540" width="10" height="24" fill="#19796d" rx="2"/>
+</g>
+<text x="1092" y="559" font-size="16" fill="#15334b" font-weight="400" text-anchor="end">24 / 24</text>
+<rect x="42" y="611" width="1058" height="1" fill="#c7d6e4" rx="0"/>
+<text x="42" y="653" font-size="17" fill="#15334b" font-weight="400" text-anchor="start">“有效更正”中的 h 是新真值，提交 h 算作正确。灰格不计入已提交的错误目标。</text>
+<text x="42" y="690" font-size="16" fill="#507082" font-weight="400" text-anchor="start">上下两种上限共享首次生成。追加的后缀有独立随机流，不能当作第二批独立底题。</text>
+<text x="42" y="724" font-size="14" fill="#507082" font-weight="400" text-anchor="start">来源  ·  dev-1.7 与 extend-dev-1.7 的逐题配对记录</text>
+</svg>
